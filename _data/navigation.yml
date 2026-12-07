@@ -4,8 +4,12 @@ principal:
     url: /
   - titre: Le récit
     url: /recit/
-  - titre: Les personnages
+  - titre: Personnages
     url: /acteurs/
+  - titre: Comprendre
+    url: /comprendre/
+  - titre: Analyses
+    url: /analyses/
   - titre: Dossiers
     url: /dossiers/
 
@@ -26,3 +30,31 @@ dossiers:
   - titre: Sources et méthode
     url: /sources/
     resume: "Ce qu'on ne sait pas, les sources engagées, la liste complète des sources."
+
+comprendre:
+  - titre: "Comment marche l'index"
+    url: /comprendre/index/
+    resume: "Indice santé lissé, indice-pivot, saut d'index, « index en centimes » : pourquoi 700 millions bloquent tout."
+  - titre: "D'où viennent les 10 milliards"
+    url: /comprendre/dix-milliards/
+    resume: "Les règles européennes, le Comité de monitoring, les intérêts, la défense : la mécanique d'une facture."
+  - titre: "Qu'est-ce qu'un conclave ?"
+    url: /comprendre/conclave/
+    resume: "Une tradition belge, ses règles non écrites, et ce qui se passe s'il échoue."
+  - titre: "Lexique"
+    url: /comprendre/lexique/
+    resume: "De « Arizona » à « Entité I », les mots de la crise expliqués simplement."
+
+analyses:
+  - titre: "Qui paie ?"
+    url: /analyses/qui-paie/
+    resume: "Ménages, malades, allocataires, patrimoines, entreprises : la répartition de l'effort, et ce qu'on ne sait pas mesurer."
+  - titre: "Ce que révèle le conclave"
+    url: /analyses/ce-que-revele/
+    resume: "Particratie, pacte social de l'index, contrainte européenne, fracture Nord-Sud : cinq lectures de fond."
+  - titre: "Quatre scénarios"
+    url: /analyses/scenarios/
+    resume: "Accord complet, accord plancher, échec, recomposition : conditions, signaux et conséquences."
+  - titre: "Nos angles morts"
+    url: /analyses/angles-morts/
+    resume: "Ce que ce site ne voit pas, ses biais et ses limites, dits franchement."

@@ -27,11 +27,15 @@ jekyll serve
 | `index.html` | Accueil « En direct » : compte à rebours, curseurs, dossiers, fil |
 | `recit.md` | Le long-read « Le dernier conclave », sources en notes |
 | `acteurs.md` | Les personnages : distribution, attaques, cinq actes, portraits |
+| `comprendre/` | Explicateurs : l'index, les 10 milliards, la méthode du conclave, lexique |
+| `analyses/` | Analyses : qui paie, ce que la crise révèle, scénarios, nos angles morts |
 | `dossiers.md` | Index des pages de fond |
 | `contexte.md`, `chronologie.md`, `sur-la-table.md`, `comparaison.md`, `sources.md` | Pages de fond (mise en page `dossier`) |
 | `_data/statut.yml` | État du conclave, titre et message de l'accueil, jauge |
 | `_data/decisions.yml` | Curseurs (`ecarts`), statut des dossiers, fil du conclave |
 | `_data/personnages.yml` | Distribution affichée sur le récit et les personnages |
-| `_data/navigation.yml` | Menu principal et liste des dossiers |
+| `_data/navigation.yml` | Menu principal et listes des dossiers, explicateurs et analyses |
+
+Les pages de `comprendre/` et `analyses/` utilisent la mise en page `dossier` avec `rubrique` et `rubrique_url` dans l'en-tête, pour le lien de rubrique au-dessus du titre.
 
 Pour mettre le site à jour pendant et après le conclave, voir [MISE-A-JOUR.md](MISE-A-JOUR.md).

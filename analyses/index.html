@@ -1,0 +1,16 @@
+---
+layout: default
+title: Analyses
+permalink: /analyses/
+description: "Prendre du recul : qui paie, ce que la crise révèle du pays, ce qui peut arriver, et ce que ce site ne voit pas."
+---
+<div class="cadre large">
+  <p class="surtitre">Analyses</p>
+  <h1>Analyses</h1>
+  <p class="chapo" style="max-width: 40rem">Prendre du recul : qui paie, ce que la crise révèle du pays, ce qui peut arriver, et ce que ce site ne voit pas.</p>
+  <div class="cartes">
+  {%- for d in site.data.navigation.analyses %}
+    <a class="carte" href="{{ d.url | relative_url }}"><strong>{{ d.titre }}</strong><span>{{ d.resume }}</span></a>
+  {%- endfor %}
+  </div>
+</div>

@@ -1,0 +1,43 @@
+---
+layout: dossier
+title: "Nos angles morts"
+permalink: /analyses/angles-morts/
+rubrique: Analyses
+rubrique_url: /analyses/
+description: "Ce que ce site ne voit pas, ses biais et ses limites, dits franchement."
+chapo: "Un site sur une crise politique n'est jamais neutre. Voici, aussi honnêtement que possible, ce que celui-ci ne voit pas, ce qu'il voit de travers, et pourquoi."
+---
+
+## D'où nous regardons
+
+**Un site francophone sur une crise surtout flamande.** Trois des cinq partis de la coalition sont flamands, le Premier ministre aussi, et le principal blocage vient de Vooruit. Or nos sources sont d'abord francophones : La Libre, L'Avenir, la DH, la RTBF, BX1, 21News. La presse flamande (De Standaard, HLN, De Morgen, De Tijd, Knack) est souvent payante, et la VRT a bloqué nos tentatives de lecture automatique. Nous n'avons parfois lu que des titres, et nous le signalons. Le débat flamand, ses nuances et ses intellectuels sont donc **sous-représentés**.
+
+**Un auteur engagé.** Une partie du contexte, de la chronologie et des chiffres vient de documents rédigés par l'auteur du site, qui publie aussi ses propres analyses (Ouaisfi·eu). Ces éléments sont signalés et n'ont pas tous été revérifiés.
+
+**Écrit au début du conclave.** L'essentiel de ce site a été rédigé le 7 décembre, avant et pendant les premières heures de négociation. Ce qui est présenté comme des « positions » peut changer d'heure en heure.
+
+## Ce que notre récit met en avant, et ce qu'il laisse dans l'ombre
+
+**La personnalisation.** Le récit et la page des personnages mettent en scène des individus, leurs répliques et leurs conflits. C'est vivant, et c'est en partie juste. Mais cela peut faire oublier que les positions de Rousseau ou de Bouchez reflètent des électorats, des intérêts et des idées, pas seulement des caractères. La presse elle-même raconte la crise comme une série d'affrontements personnels. En la suivant, nous reproduisons son cadrage.
+
+**Les propos anonymes.** Plusieurs citations viennent de sources non nommées, « dans la majorité » ou « une source libérale ». Elles sont presque toujours des armes : on fait fuiter ce qui affaiblit un adversaire. Nous les signalons, mais les citer, c'est déjà leur donner de l'écho.
+
+**Les grands absents.** Le site parle peu des personnes concernées par les mesures : allocataires, malades de longue durée, travailleurs du secteur public, petites entreprises. Il parle peu aussi des Régions et Communautés, qui ont leurs propres conclaves, et des communes, qui subissent les décisions des autres. Il ne dit presque rien de la dimension de genre (qui reçoit les allocations, qui travaille dans les soins) ni de la dimension environnementale.
+
+**Le prisme du conflit.** En se concentrant sur ce qui divise, on surestime peut-être le désaccord. Selon Bouchez, 7 à 8 milliards seraient « quasi approuvés ». Près de 150 lignes ont fait l'objet d'un accord de principe, et nous en parlons à peine.
+
+## Ce que nous ne savons pas faire
+
+- **Chiffrer l'effet sur les ménages.** Nous n'avons ni les tableaux budgétaires, ni de modèle de microsimulation. Nous n'avons pas inventé de chiffres que personne n'a publiés. Voir [Qui paie ?]({{ '/analyses/qui-paie/' | relative_url }}).
+- **Vérifier les tableaux de négociation.** Les montants (1,1 milliard, 400 millions, 600 millions…) viennent de la presse, qui les tient de fuites. Ils peuvent être partiels ou orientés.
+- **Juger de la qualité des mesures.** Une économie de 800 millions sur les malades de longue durée peut être une réforme utile ou une coupe brutale selon sa mise en œuvre. Nous n'avons pas l'expertise pour trancher, et le dire serait prétentieux.
+
+## Nos sources, et leurs biais
+
+- **21News** est cité souvent, parce que ses articles sont accessibles et détaillés. C'est un média récent, à la ligne éditoriale libérale, qui consacre une large place au MR. Nous avons croisé ses informations quand c'était possible.
+- **Les sources gouvernementales** (le cabinet Vandenbroucke) défendent un bilan. **Les sources militantes** (OECCBB, Doorbraak, les syndicats, le PTB) défendent une cause. Elles sont signalées comme telles.
+- **Les données mensuelles d'inflation** viennent d'un site tiers, indexsalaire.be, qui compile Statbel. Nous avons recoupé les mois cités par la presse, pas tous.
+
+## Comment nous corriger
+
+Une erreur, une source manquante, un point de vue absent ? Le site est public et modifiable sur [GitHub](https://github.com/ouaisfieu/conclaves). Chaque correction est datée dans l'historique.
