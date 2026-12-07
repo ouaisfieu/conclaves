@@ -1,8 +1,9 @@
 ---
-layout: default
+layout: dossier
 title: Ce qui a changé depuis septembre
 permalink: /comparaison/
 description: "Le conclave d'automne 2026, le choc d'inflation, l'accord de novembre 2025 et l'érosion des mesures."
+chapo: "Le conclave d'automne, le choc d'inflation, l'accord de 2025 et l'érosion des mesures : ce qui a changé, et pourquoi c'est plus dur cette fois."
 ---
 
 Le conclave de décembre est la reprise du conclave ouvert fin septembre, qui a échoué le 10 octobre. On passe d'un exercice de **construction** (14 milliards de pistes pour 10 visés) à un exercice de **clôture** (1 à 2 milliards en litige). Surtout, le veto a changé de camp : en octobre il venait du MR, en décembre il vient de Vooruit.

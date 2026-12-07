@@ -1,0 +1,152 @@
+---
+layout: default
+title: "Le dernier conclave"
+permalink: /recit/
+description: "Cinq présidents de parti, un lieu tenu secret, 24 jours avant l'ultimatum. Le récit de la crise budgétaire de l'Arizona."
+---
+
+<header class="une">
+  <div class="cadre">
+    <p class="surtitre">Récit · Belgique · Décembre 2026</p>
+    <h1>Le dernier conclave</h1>
+    <p class="chapo">Cinq présidents de parti, un lieu tenu secret, 24 jours avant l'ultimatum. Comment une coalition qui avait trouvé 8 milliards s'est déchirée pour les deux derniers.</p>
+    <p class="meta">Lecture : 12 minutes · Écrit le 7 décembre 2026, avant l'ouverture du conclave à 14h</p>
+  </div>
+</header>
+
+<div class="cadre recit" markdown="1">
+
+{: .lettrine}
+Le 16 novembre au soir, sur la VRT, Frank Vandenbroucke ne retient plus rien. Le ministre de la Santé, figure respectée des socialistes flamands, regrette que ses convictions soient « moins prises en compte que celles d'un belgicain ringard ». Il ajoute, pour que personne ne se trompe de cible : « Bouchez pèse beaucoup plus lourd et obtient beaucoup plus que moi »[^vdb]. Deux jours plus tard, Bart De Wever reçoit un à un ses vice-Premiers. Tous, sauf lui[^pm18].
+
+Ce soir-là, la crise budgétaire de l'Arizona cesse d'être une affaire de tableaux. Elle devient une affaire de personnes. Trois semaines plus tard, ce lundi 7 décembre à 14h, les cinq présidents de parti de la coalition s'enferment dans un lieu tenu secret à Bruxelles. Ils ont jusqu'au 31 décembre. Après, De Wever a prévenu : ce sera « la fin de ce gouvernement »[^lav312].
+
+<nav class="sommaire" aria-label="Chapitres">
+<strong>Chapitres</strong>
+<ol>
+<li><a href="#la-facture">La facture qui grimpe</a></li>
+<li><a href="#pyrrhus">La victoire à la Pyrrhus</a></li>
+<li><a href="#bromance">La bromance brisée</a></li>
+<li><a href="#inflation">Le prix de l'inflation</a></li>
+<li><a href="#porte-close">Porte close</a></li>
+</ol>
+</nav>
+
+## <span class="num">Chapitre I</span> La facture qui grimpe {#la-facture}
+
+Tout commence par un chiffre qui refuse de rester en place. En mars 2026, le Comité de monitoring estime qu'il faut trouver 4,9 milliards d'euros d'ici 2029 pour respecter la norme de dépense européenne. En juin, c'est 6,7. En juillet, 7,7. En décembre, 8,4[^bx1]. La guerre en Iran, la hausse des taux et des mesures qui rapportent moins que prévu ont fait le reste[^rtbf67].
+
+<figure class="graphe">
+  <p class="g-titre">La facture qui grimpe</p>
+  <p class="g-phrase">L'effort minimal exigé d'ici 2029 a presque doublé en neuf mois</p>
+  <div class="barres" role="img" aria-label="Effort requis selon le Comité de monitoring : 4,9 milliards en mars, 6,7 en juin, 7,7 en juillet, 8,4 en décembre ; objectif politique : 10 milliards">
+    <div class="barre"><b>4,9</b><i style="height:78px"></i><span>Mars</span></div>
+    <div class="barre"><b>6,7</b><i style="height:107px"></i><span>Juin</span></div>
+    <div class="barre"><b>7,7</b><i style="height:123px"></i><span>Juillet</span></div>
+    <div class="barre fort"><b>8,4</b><i style="height:134px"></i><span>Décembre</span></div>
+    <div class="barre cible"><b>10</b><i style="height:160px"></i><span>Objectif</span></div>
+  </div>
+  <figcaption>Milliards d'euros d'effort requis d'ici 2029, selon les rapports successifs du Comité de monitoring. Sources : BX1, RTBF.</figcaption>
+</figure>
+
+Le 10 juillet, le gouvernement voit plus large : il s'engage sur 10 milliards, au-dessus du minimum, pour atteindre deux ans plus tôt ce qu'exige la norme de 2031[^ll107]. Aucune mesure n'est alors arrêtée. On prévoit un conclave fin septembre.
+
+Autour, l'horizon s'assombrit. La dette atteint 110 % du PIB. La charge d'intérêts devrait passer d'environ 10 milliards en 2025 à plus de 18 en 2029. Fitch, Moody's et S&P ont toutes dégradé la Belgique en un an, et préviennent qu'une impasse politique pourrait coûter un cran de plus. La Commission européenne, elle, a laissé la procédure de déficit excessif « en suspens » le 24 novembre, et donne rendez-vous au printemps 2027[^21n2411].
+
+## <span class="num">Chapitre II</span> La victoire à la Pyrrhus {#pyrrhus}
+
+Le 21 septembre, De Wever pose sur la table sa « farde blanche » : environ 14 milliards de pistes pour en retenir 10. Au cœur du paquet, une TVA portée de 21 à 22 %. Les ministres sortent du kern « un peu éberlués ». Maxime Prévot trouve la note « indigeste ». Le libéral David Clarinval : « Ce n'est pas équilibré ». Un membre de la majorité confie, sans se nommer : « Je ne suis pas certain que le Premier ministre ait la volonté d'aboutir »[^dh219] <span class="tag rumeur">anonyme</span>.
+
+Georges-Louis Bouchez dit non à la TVA. Il tient trois semaines. Le samedi 10 octobre, le kern se sépare sans accord après trois heures. Le discours de politique générale du 13 octobre est annulé, pour la deuxième année de suite. Le 15, De Wever retire sa hausse de TVA[^lav1510].
+
+Bouchez a gagné. Le politologue Carl Devos prévient aussitôt : ce pourrait être une victoire « à la Pyrrhus ». Sans TVA, « il faudra bien trouver ailleurs ». Et la N-VA « ne pardonnera pas de sitôt » cette défaite infligée au Premier ministre[^lav1510].
+
+Ailleurs, cela voudra dire l'index et la santé. Exactement là où Vooruit ne peut pas suivre.
+
+<p class="exergue" markdown="span">« Si je tombe, le gouvernement tombera aussi. »<cite>Conner Rousseau, Het Laatste Nieuws, 5 décembre[^hln]</cite></p>
+
+## <span class="num">Chapitre III</span> La bromance brisée {#bromance}
+
+Pendant des années, Conner Rousseau et Bart De Wever ont formé un tandem improbable : le socialiste et le nationaliste s'entendaient sur l'identité et la culture, et se partageaient le pouvoir à Anvers, en Flandre et au fédéral. La RTBF parle d'une « bromance » devenue « défiance »[^rtbfbro].
+
+Le 2 novembre, la « best and final offer » du Premier ministre échoue. De Wever remet sa démission au Roi, qui la tient en suspens[^dh211]. Le 16 vient la sortie de Vandenbroucke. Le ministre CD&V du Budget, Vincent Van Peteghem, dénonce « la bassesse de l'attaque contre Maxime et Bart » et des propos « très irrespectueux »[^vp1811]. Le 18, De Wever écarte Vandenbroucke des discussions.
+
+Le 25 novembre, Vooruit pose deux conditions, l'index et les millionnaires : sinon, « cherchez une autre majorité ». À droite, Frédéric De Gucht (Anders) se dit prêt à remplacer les socialistes. Les Engagés refusent : sans Vooruit, la majorité tiendrait à 76 sièges sur 150[^anders].
+
+Le 30 novembre, Rousseau ne vient pas à la réunion convoquée par le Premier ministre. Les quatre autres présidents publient un communiqué commun. Deux minutes plus tard, Vooruit réplique. Sammy Mahdi se dit « choqué ». Yvan Verougstraete parle d'une décision « incompréhensible et irresponsable ». Bouchez écrit sur X : « Vooruit ne dit pas la vérité »[^ll3011]. Le lendemain, dans la majorité, on ne comprend plus : « Quelle mouche a piqué Vooruit », « J'ai l'impression qu'il n'a plus envie »[^dh112] <span class="tag rumeur">anonyme</span>.
+
+{% include distribution.html %}
+
+Derrière Rousseau, une garde rapprochée de trois hommes : le porte-parole Niels Pattyn, qui a envoyé le communiqué du 30 novembre, le fiscaliste Inti Ghysels, consulté après chaque entretien avec De Wever, et le directeur politique Gorik Van Holen[^troika]. En toile de fond, des sondages où Vooruit recule et où Raoul Hedebouw (PTB) dépasse Rousseau en popularité[^rtbfbro].
+
+<div class="encadre analyse" markdown="1">
+<span class="tag analyse">Analyse</span> Le conflit est devenu personnel avant d'être budgétaire. L'écart restant, 1 à 2 milliards, est modeste à l'échelle de l'effort. Ce qui bloque, c'est la confiance : entre De Wever et Vandenbroucke depuis le 16 novembre, entre Rousseau et les quatre autres présidents depuis le 30. Et Vooruit applique en décembre la méthode qui a réussi au MR en octobre : bloquer.
+</div>
+
+[Tous les personnages et leurs répliques →]({{ '/acteurs/' | relative_url }})
+
+## <span class="num">Chapitre IV</span> Le prix de l'inflation {#inflation}
+
+Entre septembre et décembre, un autre acteur s'est invité à la table : l'inflation. Elle passe de 4,69 % en septembre à 5,26 % en octobre, portée par l'énergie, en hausse de 33,7 % sur un an en novembre[^inflation]. Le Bureau du Plan prévoit deux dépassements de l'indice-pivot, en décembre et en mars, donc deux hausses de 2 % des allocations et des salaires publics au premier semestre 2027[^pm112].
+
+<figure class="graphe">
+  <p class="g-titre">Les deux nœuds du conclave</p>
+  <p class="g-phrase">Sur l'index comme sur les millionnaires, 500 à 700 millions séparent les camps</p>
+  <div class="table-wrap">
+  <table>
+    <thead><tr><th>Dossier</th><th>De Wever / N-VA</th><th>Vooruit</th><th>Écart</th></tr></thead>
+    <tbody>
+      <tr><td>Économie sur l'indexation</td><td>1,1 milliard (500 millions évoqués fin novembre)</td><td>400 millions maximum</td><td><strong>700 M€</strong></td></tr>
+      <tr><td>Contribution des millionnaires</td><td>Taxe sur les comptes-titres dès 750.000 € : 600 millions</td><td>Impôt sur les grandes fortunes : 1,1 milliard</td><td><strong>500 M€</strong></td></tr>
+    </tbody>
+  </table>
+  </div>
+  <figcaption>Sources : La Libre (1er et 6 décembre), Business AM (20 novembre).</figcaption>
+</figure>
+
+C'est un effet ciseau. Pour l'État, chaque indexation coûte plus cher : De Wever et le MR veulent freiner. Pour Vooruit, toucher l'index en pleine flambée des factures d'énergie est un suicide politique. Rousseau le dit sans détour : il n'ira pas au-delà de 400 millions, « montant acceptable pour les partenaires sociaux », et préfère couper dans les subsides aux entreprises plutôt que dans la santé[^ll612].
+
+Sur les millionnaires, c'est la N-VA qui a bougé. En octobre, il n'y avait aucun impôt sur la fortune dans le paquet. En décembre, De Wever propose lui-même une taxe progressive sur les comptes-titres, calculée par personne. C'est la concession la plus nette depuis septembre. Pour Vooruit, ce n'est pas assez. Pour le MR, c'est déjà trop : « une recette ne règle pas les dépenses ».
+
+## <span class="num">Chapitre V</span> Porte close {#porte-close}
+
+Ce lundi, ce ne sont pas les ministres qui négocient, mais les présidents de parti : Valérie Van Peel (N-VA), Georges-Louis Bouchez (MR), Yvan Verougstraete (Les Engagés), Conner Rousseau (Vooruit) et Sammy Mahdi (CD&V), chacun avec un sherpa. Le lieu n'est pas communiqué. Ils rentreront dormir chez eux. Les vice-Premiers n'interviendront qu'à la fin[^ll712].
+
+L'essentiel du chemin est fait : 7 à 8 milliards seraient « quasi approuvés », selon Bouchez, qui veut qu'on « s'enferme » et qu'on ne fasse « que ça ». Lui a « toujours [sa] petite valise qui est prête »[^valise]. Restent 1 à 2 milliards. Et les lignes rouges de chacun.
+
+L'opposition, elle, a déjà choisi son registre. « Le château de la Star Ac n'est plus disponible », ironise Sarah Schlitz (Ecolo). Un député d'Anders parle de « shitshow »[^lav312]. Frédéric De Gucht dénonce un « conclave, sans que ce soit un conclave »[^ll712].
+
+<div class="encadre" markdown="1">
+**Ce qu'il faudra regarder.** L'arbitrage entre l'index et les millionnaires. L'endroit où seront trouvés les 600 à 700 millions manquants, dans les subsides aux entreprises ou dans la santé. Le sort de la marge au-delà de 8,4 milliards, que le CD&V et Les Engagés voudraient dépenser. La réaction des syndicats, qui ont défilé le 23 novembre, et de la FEB. Et, de toute façon, une entrée en 2027 sous douzièmes provisoires.
+
+Les décisions seront suivies [en direct sur l'accueil]({{ '/' | relative_url }}).
+</div>
+
+<div class="encadre prudence" markdown="1">
+**Comment ce récit a été écrit.** Il s'appuie sur la presse belge consultée le 7 décembre 2026, citée en notes. Les confidences non attribuées sont signalées comme telles : elles disent l'ambiance, mais servent aussi souvent à affaiblir un adversaire. Plusieurs articles flamands n'étaient pas accessibles en entier. Une partie du contexte vient de documents de l'auteur du site. [Sources et méthode]({{ '/sources/' | relative_url }}).
+</div>
+
+[^vdb]: Propos tenus sur la VRT le 16 novembre 2026, rapportés par [21News, 17/11](https://www.21news.be/rien-ne-va-plus-dans-larizona-vandenbroucke-traite-bouchez-de-belgicain-ringard/). En néerlandais : « oubollige belgicist ».
+[^pm18]: [Paris Match/Belga, 18/11](https://www.parismatch.be/actualites/politique/2026/11/18/crise-gouvernementale-bart-de-wever-suspend-les-discussions-avec-vooruit-et-frank-vandenbroucke-UIO2VJ653FEYVI6MJQG532U55Y/).
+[^lav312]: [L'Avenir/Belga, 3/12](https://lavenir.net/actu/belgique/politique/2026/12/03/crise-gouvernementale-la-reunion-a-demarre-tous-les-partis-de-larizona-ont-repondu-a-lappel-de-de-wever-57CTU6RLU5AFPHCEBIFS3QQ2MM).
+[^bx1]: [BX1, 2/12](https://bx1.be/categories/economie/budget-federal-le-comite-de-monitoring-plus-pessimiste-quen-juillet-mais-lobjectif-devrait-rester-a-10-milliards/) et [RTBF, 6/7](https://www.rtbf.be/article/budget-federal-7-7-milliards-d-euros-a-trouver-d-ici-2029-pour-garder-le-deficit-budgetaire-sous-controle-11753597).
+[^rtbf67]: [RTBF, 6/7](https://www.rtbf.be/article/budget-federal-7-7-milliards-d-euros-a-trouver-d-ici-2029-pour-garder-le-deficit-budgetaire-sous-controle-11753597).
+[^ll107]: [La Libre, 10/7](https://www.lalibre.be/belgique/politique-belge/2026/07/10/larizona-sengage-a-realiser-10-milliards-deuros-deffort-budgetaire-pour-2029-G6Y4IT4PDVHCDKARKEUC4233W4/).
+[^21n2411]: [21News, 24/11](https://www.21news.be/deficit-belge-la-commission-europeenne-fixe-le-prochain-rendez-vous-au-printemps-2027/). Dette et notations : Eurostat et agences, voir [le contexte]({{ '/contexte/' | relative_url }}).
+[^dh219]: [DH, 21/9](https://www.dhnet.be/actu/belgique/2026/09/21/coup-de-froid-dans-arizona-a-lamorce-des-negociations-budgetaires-on-se-demande-si-bart-de-wever-a-envie-daboutir-3DV3RIRDZZG7HOSE73MOIYXSO4/). La dernière citation est anonyme.
+[^lav1510]: [L'Avenir, 15/10](https://www.lavenir.net/actu/belgique/politique/2026/10/15/budget-federal-et-abandon-de-la-hausse-de-la-tva-les-dessous-du-revirement-de-bart-de-wever-et-les-risques-pour-larizona-PCL4AXB4CBEATONVX37LIBE4SI/) et [L'Avenir, 12/10](https://www.lavenir.net/actu/belgique/2026/10/12/une-rentree-parlementaire-sans-gouvernement-ce-mardi-pourquoi-larizona-est-toujours-dans-limpasse-budgetaire-2QMCD3V4U5B4JEMAIGWQDD3BP4/).
+[^hln]: Entretien à Het Laatste Nieuws, rapporté par [La Libre, 6/12](https://lalibre.be/belgique/politique-belge/2026/12/06/si-je-tombe-le-gouvernement-tombera-aussi-affirme-conner-rousseau-N3NDGXCOAJDVRLNXL3IOTNQMPA).
+[^rtbfbro]: [RTBF, « Vooruit – N-VA : de la bromance à la défiance »](https://www.rtbf.be/article/vooruit-n-va-de-la-bromance-a-la-defiance-11818030).
+[^dh211]: [DH/Belga, 2/11](https://www.dhnet.be/actu/belgique/2026/11/02/budget-federal-le-kern-ne-parvient-pas-a-degager-un-accord-bart-de-wever-va-remettre-sa-demission-au-roi-clone-LSUYZUFJ6BA3LADLSBJEMDTGPY/).
+[^vp1811]: Podcast de HLN, rapporté par [21News, 18/11](https://www.21news.be/jai-ete-choque-vincent-van-peteghem-recadre-vandenbroucke-en-pleine-crise-budgetaire/).
+[^anders]: [Paris Match, 25/11](https://www.parismatch.be/actualites/politique/2026/11/25/le-gouvernement-va-t-il-sauter-vooruit-a-pris-sa-decision-TK5REUBDWVH33AIZUX7NHE3YSY/) et [21News, 26/11](https://www.21news.be/arizona-les-engages-refusent-de-remplacer-vooruit-par-anders/).
+[^ll3011]: [La Libre, 30/11](https://www.lalibre.be/belgique/politique-belge/2026/11/30/direct-conner-rousseau-met-fin-au-suspense-il-ne-viendra-pas-a-la-reunion-convoquee-par-bart-de-wever-H7K6SPERONDJDJSMMHO6I3HKQQ/).
+[^dh112]: [DH, 1/12](https://www.dhnet.be/actu/belgique/2026/12/01/quelle-mouche-a-pique-vooruit-jai-limpression-quil-na-plus-envie-au-sein-de-larizona-plus-personne-ne-comprend-lattitude-de-conner-rousseau-RNEWHVVQXRF23DUJEFBRWC4KVQ/). Propos anonymes de membres de la majorité.
+[^troika]: [La Libre, 4/12](https://www.lalibre.be/belgique/politique-belge/2026/12/04/la-garde-rapprochee-de-conner-rousseau-une-troika-bien-rodee-JJ2L4A53CBFZ5GRAIH45FLIOMU/).
+[^inflation]: Statbel, via un document de l'auteur du site et [Business AM](https://fr.businessam.be/?p=302388).
+[^pm112]: [Paris Match/Belga, 1/12](https://www.parismatch.be/actualites/economie/2026/12/01/lindice-pivot-probablement-depasse-en-decembre-et-en-mars-une-double-indexation-des-salaires-attendue-en-2027-pour-de-nombreux-belges-IU6AIPVVXJEDPM7T3CZTZC4N6I/).
+[^ll612]: [La Libre, 6/12](https://lalibre.be/belgique/politique-belge/2026/12/06/si-je-tombe-le-gouvernement-tombera-aussi-affirme-conner-rousseau-N3NDGXCOAJDVRLNXL3IOTNQMPA).
+[^ll712]: [La Libre, 7/12](https://www.lalibre.be/belgique/politique-belge/2026/12/07/direct-le-conclave-de-la-derniere-chance-debute-ce-lundi-apres-une-nouvelle-mise-en-garde-de-conner-rousseau-je-vais-le-repeter-4YXLZBP3L5CWNL47OOMESQBCIY/).
+[^valise]: [21News, 3/12](https://www.21news.be/bouchez-pret-pour-le-conclave-de-larizona-jai-toujours-ma-petite-valise-qui-est-prete/) et [La Libre, 3/12](https://www.lalibre.be/belgique/politique-belge/2026/12/03/bart-de-wever-sort-un-pied-de-lorniere-politique-mais-le-crash-final-reste-possible-VAJJX6YHARAMZM2PP4V56Q7WXE/).
+
+</div>

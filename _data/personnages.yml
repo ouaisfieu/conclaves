@@ -1,0 +1,43 @@
+# Distribution : utilisée sur /recit/ et /acteurs/.
+- ini: BDW
+  nom: Bart De Wever
+  parti: nva
+  role: "N-VA · Premier ministre, démission en suspens"
+  replique: "« La fin de ce gouvernement » sans accord au 1er janvier."
+  source: "Chambre, 3 décembre"
+  url: "https://lavenir.net/actu/belgique/politique/2026/12/03/crise-gouvernementale-la-reunion-a-demarre-tous-les-partis-de-larizona-ont-repondu-a-lappel-de-de-wever-57CTU6RLU5AFPHCEBIFS3QQ2MM"
+- ini: CR
+  nom: Conner Rousseau
+  parti: vooruit
+  role: "Vooruit · président, l'allié devenu verrou"
+  replique: "« Si je tombe, le gouvernement tombera aussi. »"
+  source: "Het Laatste Nieuws, 5 décembre"
+  url: "https://lalibre.be/belgique/politique-belge/2026/12/06/si-je-tombe-le-gouvernement-tombera-aussi-affirme-conner-rousseau-N3NDGXCOAJDVRLNXL3IOTNQMPA"
+- ini: FV
+  nom: Frank Vandenbroucke
+  parti: vooruit
+  role: "Vooruit · vice-Premier, ministre de la Santé, tenu à l'écart"
+  replique: "« On ne m'écoute pas. »"
+  source: "RTBF, novembre"
+  url: "https://www.rtbf.be/article/vooruit-n-va-de-la-bromance-a-la-defiance-11818030"
+- ini: GLB
+  nom: Georges-Louis Bouchez
+  parti: mr
+  role: "MR · président, vainqueur de la bataille de la TVA"
+  replique: "« Vooruit ne dit pas la vérité. »"
+  source: "X, 30 novembre"
+  url: "https://www.lalibre.be/belgique/politique-belge/2026/11/30/direct-conner-rousseau-met-fin-au-suspense-il-ne-viendra-pas-a-la-reunion-convoquee-par-bart-de-wever-H7K6SPERONDJDJSMMHO6I3HKQQ/"
+- ini: SM
+  nom: Sammy Mahdi
+  parti: cdv
+  role: "CD&V · président, le « choqué »"
+  replique: "Une réaction « si virulente » de Vooruit, « deux minutes plus tard »."
+  source: "Instagram, 30 novembre"
+  url: "https://www.lalibre.be/belgique/politique-belge/2026/11/30/direct-conner-rousseau-met-fin-au-suspense-il-ne-viendra-pas-a-la-reunion-convoquee-par-bart-de-wever-H7K6SPERONDJDJSMMHO6I3HKQQ/"
+- ini: MP
+  nom: Maxime Prévot
+  parti: engages
+  role: "Les Engagés · vice-Premier, médiateur agacé"
+  replique: "« Une fois les abcès percés, on a un devoir de résultats. »"
+  source: "21News, 24 novembre"
+  url: "https://www.21news.be/maxime-prevot-une-fois-les-abces-perces-on-a-un-devoir-de-resultats/"

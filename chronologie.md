@@ -1,11 +1,12 @@
 ---
-layout: default
-title: Chronologie
+layout: dossier
+title: La chronologie
 permalink: /chronologie/
 description: "De l'engagement de juillet 2026 à l'ouverture du conclave du 7 décembre."
+chapo: "De l'engagement de juillet à la porte close du 7 décembre, les étapes de la crise. Les plus récentes en haut."
 ---
 
-Les événements les plus récents sont en haut. Pour ajouter une étape du conclave, insérez une ligne en tête du tableau (voir le guide de mise à jour du dépôt).
+Les événements les plus récents sont en haut. 
 
 <div class="table-wrap" markdown="1">
 

@@ -1,8 +1,9 @@
 ---
-layout: default
-title: Contexte
+layout: dossier
+title: Le contexte
 permalink: /contexte/
 description: "Trajectoire budgétaire, dette, notations, procédure européenne, défense et mouvement social."
+chapo: "Une facture qui double en neuf mois, une dette qui gonfle, des agences de notation qui menacent et une rue qui gronde : le décor de la crise."
 ---
 
 ## Une trajectoire qui se dégrade depuis mars

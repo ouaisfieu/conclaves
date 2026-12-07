@@ -24,15 +24,14 @@ jekyll serve
 
 | Fichier | Contenu |
 |---|---|
-| `_data/statut.yml` | Bandeau d'état affiché sur toutes les pages |
-| `_data/decisions.yml` | Suivi des décisions et journal du conclave |
-| `index.md` | Accueil et synthèse |
-| `contexte.md` | Trajectoire budgétaire, dette, Europe, défense, mouvement social |
-| `chronologie.md` | Chronologie de juillet à décembre 2026 |
-| `sur-la-table.md` | Format, points de blocage, mesures discutées |
-| `acteurs.md` | Les personnages, leurs relations, clashs et propos anonymes |
-| `comparaison.md` | Ce qui a changé depuis septembre, inflation, accord de 2025 |
-| `decisions.md` | Page de suivi (alimentée par `_data/decisions.yml`) |
-| `sources.md` | Incertitudes, sources engagées, liste des sources |
+| `index.html` | Accueil « En direct » : compte à rebours, curseurs, dossiers, fil |
+| `recit.md` | Le long-read « Le dernier conclave », sources en notes |
+| `acteurs.md` | Les personnages : distribution, attaques, cinq actes, portraits |
+| `dossiers.md` | Index des pages de fond |
+| `contexte.md`, `chronologie.md`, `sur-la-table.md`, `comparaison.md`, `sources.md` | Pages de fond (mise en page `dossier`) |
+| `_data/statut.yml` | État du conclave, titre et message de l'accueil, jauge |
+| `_data/decisions.yml` | Curseurs (`ecarts`), statut des dossiers, fil du conclave |
+| `_data/personnages.yml` | Distribution affichée sur le récit et les personnages |
+| `_data/navigation.yml` | Menu principal et liste des dossiers |
 
 Pour mettre le site à jour pendant et après le conclave, voir [MISE-A-JOUR.md](MISE-A-JOUR.md).

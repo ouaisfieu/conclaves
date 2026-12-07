@@ -3,9 +3,11 @@
   {%- when "en_cours" -%}{%- assign libelle = "Conclave en cours" -%}
   {%- when "accord" -%}{%- assign libelle = "Accord conclu" -%}
   {%- when "echec" -%}{%- assign libelle = "Échec du conclave" -%}
-  {%- else -%}{%- assign libelle = "Avant le conclave" -%}
+  {%- else -%}{%- assign libelle = "Avant l'ouverture" -%}
 {%- endcase -%}
-<div class="statut statut-{{ s.etat }}" role="status">
-  <strong>{{ libelle }}.</strong> {{ s.message }}
-  <span class="maj">Mis à jour : {{ s.mis_a_jour }}. <a href="{{ '/decisions/' | relative_url }}">Suivre les décisions</a></span>
-</div>
+<a class="fil statut-{{ s.etat }}" href="{{ '/' | relative_url }}">
+  <span class="pastille" aria-hidden="true"></span>
+  <strong>{{ libelle }}</strong>
+  <span class="fil-msg">{{ s.message }}</span>
+  <span class="fil-lien">Suivre en direct</span>
+</a>

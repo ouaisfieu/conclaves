@@ -1,0 +1,114 @@
+---
+layout: default
+title: En direct
+theme: sombre
+description: "Le conclave budgétaire de l'Arizona en direct : compte à rebours, points de blocage, dossiers et fil des négociations."
+---
+{%- assign s = site.data.statut -%}
+{%- assign d = site.data.decisions -%}
+{%- case s.etat -%}
+  {%- when "en_cours" -%}{%- assign libelle = "Conclave en cours" -%}
+  {%- when "accord" -%}{%- assign libelle = "Accord conclu" -%}
+  {%- when "echec" -%}{%- assign libelle = "Échec du conclave" -%}
+  {%- else -%}{%- assign libelle = "Avant l'ouverture" -%}
+{%- endcase -%}
+{%- assign tranches = 0 -%}
+{%- for x in d.dossiers -%}{%- if x.statut != "ouvert" -%}{%- assign tranches = tranches | plus: 1 -%}{%- endif -%}{%- endfor -%}
+{%- assign pct = s.identifie | times: 100 | divided_by: s.objectif -%}
+{%- assign fin = "2026-12-31 23:59:59 +0100" | date: "%s" | plus: 0 -%}
+{%- assign maintenant = site.time | date: "%s" | plus: 0 -%}
+{%- assign jours = fin | minus: maintenant | divided_by: 86400 | plus: 1 -%}
+<div class="cadre large direct">
+  <div class="d-etat statut-{{ s.etat }}">
+    <span class="lab"><span class="pastille" aria-hidden="true"></span>{{ libelle }}</span>
+    <time>Mis à jour : {{ s.mis_a_jour }}</time>
+  </div>
+  <h1>{{ s.titre }}</h1>
+  <p class="d-msg">{{ s.message }}</p>
+
+  <div class="tuiles">
+    <div class="tuile">
+      <p class="t-lab">Avant l'ultimatum du 31 décembre</p>
+      <p class="t-val"><span id="jours" data-fin="2026-12-31T23:59:59+01:00">{{ jours }}</span> <small>jours</small></p>
+    </div>
+    <div class="tuile">
+      <p class="t-lab">Déjà identifié sur {{ s.objectif }} milliards</p>
+      <p class="t-val">~{{ s.identifie }} <small>Md€</small></p>
+      <div class="jauge" role="img" aria-label="{{ pct }} % de l'objectif identifié"><i style="width: {{ pct }}%"></i></div>
+    </div>
+    <div class="tuile">
+      <p class="t-lab">Dossiers tranchés</p>
+      <p class="t-val">{{ tranches }} <small>/ {{ d.dossiers.size }}</small></p>
+    </div>
+  </div>
+
+  <h2>Les deux nœuds : qui tire où</h2>
+  <div class="noeuds">
+  {%- for e in d.ecarts %}
+    {%- assign pa = e.a_val | times: 100.0 | divided_by: e.max -%}
+    {%- assign pb = e.b_val | times: 100.0 | divided_by: e.max -%}
+    {%- if pa < pb -%}{%- assign lo = pa -%}{%- assign hi = pb -%}{%- else -%}{%- assign lo = pb -%}{%- assign hi = pa -%}{%- endif -%}
+    {%- assign ecart = e.a_val | minus: e.b_val | abs %}
+    <div class="noeud">
+      <h3>{{ e.titre }}</h3>
+      <div class="curseur" role="img" aria-label="{{ e.a_nom }} : {{ e.a_val }} millions ; {{ e.b_nom }} : {{ e.b_val }} millions">
+        <div class="rail"></div>
+        <div class="zone" style="left: {{ lo }}%; width: {{ hi | minus: lo }}%"></div>
+        <div class="pt a" style="left: {{ pa }}%">{{ e.a_nom }} · {{ e.a_val }} M€<i></i></div>
+        <div class="pt b" style="left: {{ pb }}%">{{ e.b_nom }} · {{ e.b_val }} M€<i></i></div>
+        {%- if e.compromis != "" %}
+        {%- assign pc = e.compromis | times: 100.0 | divided_by: e.max %}
+        <div class="pt c" style="left: {{ pc }}%">Accord · {{ e.compromis }} M€<i></i></div>
+        {%- endif %}
+      </div>
+      <p class="n-note">Écart : <b>{{ ecart }} millions d'euros</b>. {{ e.note }}</p>
+    </div>
+  {%- endfor %}
+  </div>
+
+  <div class="d-cols">
+    <div>
+      <h2>Les cinq dossiers</h2>
+      <div class="dossiers-liste">
+      {%- for x in d.dossiers %}
+        {%- case x.statut -%}
+          {%- when "accord" -%}{%- assign lib = "Tranché" -%}
+          {%- when "abandonne" -%}{%- assign lib = "Abandonné" -%}
+          {%- when "reporte" -%}{%- assign lib = "Reporté" -%}
+          {%- else -%}{%- assign lib = "Ouvert" -%}
+        {%- endcase %}
+        <details{% if forloop.first %} open{% endif %}>
+          <summary>{{ x.nom }} <span class="badge {{ x.statut }}">{{ lib }}</span></summary>
+          <div class="d-corps">
+            <p><strong>Au départ.</strong> {{ x.au_depart }}</p>
+            {% if x.decision != "" %}<p><strong>Décision.</strong> {{ x.decision }}{% if x.source != "" %} <a href="{{ x.source }}">Source</a>{% endif %}</p>{% endif %}
+          </div>
+        </details>
+      {%- endfor %}
+      </div>
+    </div>
+    <div>
+      <h2>Le fil</h2>
+      <ol class="journal">
+      {%- for e in d.journal %}
+        <li><span class="quand">{{ e.quand }}</span>{{ e.quoi }}{% if e.source and e.source != "" %} <a href="{{ e.source }}">Source</a>{% endif %}</li>
+      {%- endfor %}
+      </ol>
+    </div>
+  </div>
+
+  <div class="d-suite">
+    <a href="{{ '/recit/' | relative_url }}"><span class="k">Le récit · 12 min</span><strong>Le dernier conclave</strong><span>Comment une coalition qui avait trouvé 8 milliards s'est déchirée pour les deux derniers.</span></a>
+    <a href="{{ '/acteurs/' | relative_url }}"><span class="k">Les personnages</span><strong>Qui s'en prend à qui</strong><span>Distribution, répliques et les cinq actes de la crise.</span></a>
+    <a href="{{ '/dossiers/' | relative_url }}"><span class="k">Dossiers</span><strong>Tout le détail</strong><span>Contexte, chronologie, mesures sur la table, comparaison avec septembre, sources.</span></a>
+  </div>
+</div>
+<script>
+(function () {
+  var el = document.getElementById('jours');
+  if (!el) return;
+  var fin = new Date(el.getAttribute('data-fin'));
+  var j = Math.ceil((fin - new Date()) / 86400000);
+  el.textContent = j > 0 ? j : 0;
+})();
+</script>
