@@ -31,6 +31,7 @@ Ces sources ne sont pas neutres. Elles sont citées parce qu'elles apportent des
 - **[OECCBB](https://blog.oeccbb.be/fr/article/budget-federal-2026-ce-que-la-cour-des-comptes-remet-en-question-dans-la-copie-de-larizona/30217)** <span class="tag engagee">blog militant</span> : blog d'un observatoire citoyen, cité pour sa lecture du rapport de la Cour des comptes.
 - **[Cabinet Vandenbroucke](https://vandenbroucke.belgium.be/nl/de-voorspellingen-sinds-de-start-van-arizona-het-beleid-buigt-de-trend-om)** <span class="tag engagee">source gouvernementale</span> : communication d'un ministre (Vooruit) défendant son bilan.
 - **Front commun syndical** <span class="tag engagee">chiffre syndical</span> : le montant de 21 milliards de mesures alternatives est une revendication syndicale.
+- **Propos anonymes** <span class="tag rumeur">propos anonymes</span> : confidences de « membres de la majorité » ou de « sources libérales » rapportées par la presse. Elles servent souvent à affaiblir un partenaire et ne sont pas vérifiables.
 - Les déclarations de responsables politiques (De Wever, Bouchez, Rousseau, Prévot, etc.) rapportées par la presse sont, par nature, des positions de négociation.
 
 ## Presse et institutions
@@ -62,6 +63,22 @@ Pages consultées le 7 décembre 2026.
 - [RTBF, 6/7/2026 : 7,7 milliards à trouver d'ici 2029](https://www.rtbf.be/article/budget-federal-7-7-milliards-d-euros-a-trouver-d-ici-2029-pour-garder-le-deficit-budgetaire-sous-controle-11753597)
 - [BX1, 24/11/2025 : le gouvernement fédéral a conclu un accord](https://bx1.be/categories/news/budget-federal-le-gouvernement-federal-a-conclu-un-accord/)
 - [Business AM, 24/11/2025 : la Belgique parvient à un accord budgétaire](https://fr.businessam.be/belgique-parvient-a-un-accord-budgetaire-hausses-dimpots-ciblees-mesures-dausterite-et-maintien-de-lindexation-des-salaires/)
+
+### Sur les acteurs et leurs relations
+
+- [La Libre, 30/11/2026 : Bouchez s'emporte après les déclarations de Rousseau](https://www.lalibre.be/belgique/politique-belge/2026/11/30/direct-conner-rousseau-met-fin-au-suspense-il-ne-viendra-pas-a-la-reunion-convoquee-par-bart-de-wever-H7K6SPERONDJDJSMMHO6I3HKQQ/)
+- [La Libre, 4/12/2026 : la garde rapprochée de Conner Rousseau](https://www.lalibre.be/belgique/politique-belge/2026/12/04/la-garde-rapprochee-de-conner-rousseau-une-troika-bien-rodee-JJ2L4A53CBFZ5GRAIH45FLIOMU/)
+- [DH, 1/12/2026 : « Quelle mouche a piqué Vooruit »](https://www.dhnet.be/actu/belgique/2026/12/01/quelle-mouche-a-pique-vooruit-jai-limpression-quil-na-plus-envie-au-sein-de-larizona-plus-personne-ne-comprend-lattitude-de-conner-rousseau-RNEWHVVQXRF23DUJEFBRWC4KVQ/)
+- [L'Avenir/Belga, 3/12/2026 : la réunion a démarré](https://lavenir.net/actu/belgique/politique/2026/12/03/crise-gouvernementale-la-reunion-a-demarre-tous-les-partis-de-larizona-ont-repondu-a-lappel-de-de-wever-57CTU6RLU5AFPHCEBIFS3QQ2MM)
+- [21News, 3/12/2026 : Bouchez prêt pour le conclave](https://www.21news.be/bouchez-pret-pour-le-conclave-de-larizona-jai-toujours-ma-petite-valise-qui-est-prete/)
+- [21News, 26/11/2026 : Les Engagés refusent de remplacer Vooruit par Anders](https://www.21news.be/arizona-les-engages-refusent-de-remplacer-vooruit-par-anders/)
+- [21News, 24/11/2026 : Maxime Prévot, « une fois les abcès percés »](https://www.21news.be/maxime-prevot-une-fois-les-abces-perces-on-a-un-devoir-de-resultats/)
+- [21News, 18/11/2026 : Van Peteghem recadre Vandenbroucke](https://www.21news.be/jai-ete-choque-vincent-van-peteghem-recadre-vandenbroucke-en-pleine-crise-budgetaire/)
+- [21News, 17/11/2026 : Vandenbroucke traite Bouchez de « belgicain ringard »](https://www.21news.be/rien-ne-va-plus-dans-larizona-vandenbroucke-traite-bouchez-de-belgicain-ringard/)
+- [Paris Match/Belga, 18/11/2026 : De Wever suspend les discussions avec Vooruit](https://www.parismatch.be/actualites/politique/2026/11/18/crise-gouvernementale-bart-de-wever-suspend-les-discussions-avec-vooruit-et-frank-vandenbroucke-UIO2VJ653FEYVI6MJQG532U55Y/)
+- [RTBF, novembre 2026 : Vooruit–N-VA, de la bromance à la défiance](https://www.rtbf.be/article/vooruit-n-va-de-la-bromance-a-la-defiance-11818030)
+- [Moustique, 16/10/2026 : pourquoi l'Arizona ne parvient pas à tomber d'accord](https://www.moustique.be/notre-epoque/opinions/2026/10/16/negociations-budgetaires-pourquoi-larizona-ne-parvient-pour-linstant-pas-a-tomber-daccord-V4A6IKIX7NDSPBDW26S66754W4/)
+- VRT, 16/11, 23/11, 24/11 et 3/12/2026 : articles dont seuls les titres ont pu être consultés (accès refusé aux robots), cités comme tels sur la page [Les acteurs]({{ '/acteurs/' | relative_url }}).
 
 ### Sur le conclave de fin septembre 2026
 

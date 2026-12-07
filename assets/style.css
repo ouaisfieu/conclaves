@@ -67,6 +67,7 @@ th { background: var(--fond); }
 .tag.fait { color: var(--fait); }
 .tag.analyse { color: var(--analyse); }
 .tag.engagee { color: var(--engagee); }
+.tag.rumeur { color: #b26b00; border-style: dashed; }
 
 .encadre { background: var(--carte); border: 1px solid var(--ligne); border-radius: 6px; padding: .2rem 1.1rem; margin: 1.2rem 0; }
 .encadre.analyse { border-left: 4px solid var(--analyse); }

@@ -30,6 +30,7 @@ jekyll serve
 | `contexte.md` | Trajectoire budgétaire, dette, Europe, défense, mouvement social |
 | `chronologie.md` | Chronologie de juillet à décembre 2026 |
 | `sur-la-table.md` | Format, points de blocage, mesures discutées |
+| `acteurs.md` | Les personnages, leurs relations, clashs et propos anonymes |
 | `comparaison.md` | Ce qui a changé depuis septembre, inflation, accord de 2025 |
 | `decisions.md` | Page de suivi (alimentée par `_data/decisions.yml`) |
 | `sources.md` | Incertitudes, sources engagées, liste des sources |
