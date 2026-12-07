@@ -1,16 +1,28 @@
-- titre: Accueil
-  url: /
-- titre: Contexte
-  url: /contexte/
-- titre: Chronologie
-  url: /chronologie/
-- titre: Sur la table
-  url: /sur-la-table/
-- titre: Les acteurs
-  url: /acteurs/
-- titre: Depuis septembre
-  url: /comparaison/
-- titre: Décisions
-  url: /decisions/
-- titre: Incertitudes et sources
-  url: /sources/
+# Menu principal (en haut de chaque page)
+principal:
+  - titre: En direct
+    url: /
+  - titre: Le récit
+    url: /recit/
+  - titre: Les personnages
+    url: /acteurs/
+  - titre: Dossiers
+    url: /dossiers/
+
+# Pages de fond, listées sur /dossiers/ et en pied de page
+dossiers:
+  - titre: Le contexte
+    url: /contexte/
+    resume: "Une facture qui double en neuf mois, la dette, les agences de notation, l'Europe, la défense, la rue."
+  - titre: La chronologie
+    url: /chronologie/
+    resume: "Dix-huit étapes, de l'engagement de juillet à la porte close du 7 décembre."
+  - titre: Ce qui est sur la table
+    url: /sur-la-table/
+    resume: "Le format du conclave, les cinq points de blocage et les mesures déjà discutées."
+  - titre: Depuis septembre
+    url: /comparaison/
+    resume: "Le conclave d'automne, le choc d'inflation, l'accord de 2025 et l'érosion des mesures."
+  - titre: Sources et méthode
+    url: /sources/
+    resume: "Ce qu'on ne sait pas, les sources engagées, la liste complète des sources."

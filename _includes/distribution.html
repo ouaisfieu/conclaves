@@ -1,0 +1,11 @@
+<div class="distribution">
+{%- for p in site.data.personnages %}
+  <article class="perso {{ p.parti }}">
+    <div class="perso-in">
+      <div class="perso-tete"><span class="mono" aria-hidden="true">{{ p.ini }}</span><div><p class="perso-nom">{{ p.nom }}</p><p class="perso-role">{{ p.role }}</p></div></div>
+      <blockquote>{{ p.replique }}</blockquote>
+      <a class="src" href="{{ p.url }}">{{ p.source }}</a>
+    </div>
+  </article>
+{%- endfor %}
+</div>

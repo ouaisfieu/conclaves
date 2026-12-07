@@ -1,17 +1,54 @@
 ---
 layout: default
-title: Les acteurs et leurs relations
+title: Les personnages
 permalink: /acteurs/
-description: "Bromances brisées, ultimatums, insultes et propos anonymes : le côté humain de la crise budgétaire."
+description: "Distribution, répliques, attaques et les cinq actes de la crise budgétaire de l'Arizona."
 ---
 
-Derrière les tableaux budgétaires, la crise de l'Arizona est aussi une histoire de personnes : une alliance N-VA–Vooruit qui se défait, un ministre qui s'en prend publiquement à ses collègues, des présidents de parti qui se parlent par communiqués et réseaux sociaux. Cette page raconte ces relations.
+<header class="une rideau">
+  <div class="cadre">
+    <p class="surtitre">Une tragédie budgétaire en cinq actes</p>
+    <h1>L'Arizona</h1>
+    <p class="chapo">Cinq partis, un Premier ministre sous ultimatum, et deux milliards qui empoisonnent tout. Distribution, répliques et intrigues.</p>
+  </div>
+</header>
 
-<div class="encadre prudence" markdown="1">
-**Comment lire cette page.** Les propos cités nommément sont marqués <span class="tag fait">Faits</span> : quelqu'un les a tenus publiquement et un média les rapporte. Les confidences de sources non nommées (« un membre du kern », « une source libérale ») sont marquées <span class="tag rumeur">propos anonymes</span> : elles disent quelque chose de l'ambiance, mais servent souvent aussi à affaiblir un adversaire. Plusieurs articles flamands (VRT, HLN, De Standaard) n'ont pas pu être lus en entier ; quand seul leur titre est connu, c'est indiqué.
+<div class="cadre large">
+
+<h2>Distribution</h2>
+{% include distribution.html %}
+
+<h2>Qui s'en prend à qui</h2>
+<p style="color: var(--doux); margin-top: -.4rem">Les attaques publiques et nommées depuis novembre.</p>
+<div class="attaques">
+  <div class="attaque"><span class="de">Frank Vandenbroucke</span><span class="fleche" aria-label="vise">→</span><span class="vers">G.-L. Bouchez</span><q>un belgicain ringard</q><small>16 novembre, VRT · <a href="https://www.21news.be/rien-ne-va-plus-dans-larizona-vandenbroucke-traite-bouchez-de-belgicain-ringard/">source</a></small></div>
+  <div class="attaque"><span class="de">Vincent Van Peteghem</span><span class="fleche" aria-label="vise">→</span><span class="vers">F. Vandenbroucke</span><q>la bassesse de l'attaque contre Maxime et Bart</q><small>18 novembre, HLN · <a href="https://www.21news.be/jai-ete-choque-vincent-van-peteghem-recadre-vandenbroucke-en-pleine-crise-budgetaire/">source</a></small></div>
+  <div class="attaque"><span class="de">Maxime Prévot</span><span class="fleche" aria-label="vise">→</span><span class="vers">Vooruit</span><q>aucune mesure spécifique ne vise les enseignants</q><small>24 novembre · <a href="https://www.21news.be/maxime-prevot-une-fois-les-abces-perces-on-a-un-devoir-de-resultats/">source</a></small></div>
+  <div class="attaque"><span class="de">G.-L. Bouchez</span><span class="fleche" aria-label="vise">→</span><span class="vers">C. Rousseau</span><q>Vooruit ne dit pas la vérité</q><small>30 novembre, X · <a href="https://www.lalibre.be/belgique/politique-belge/2026/11/30/direct-conner-rousseau-met-fin-au-suspense-il-ne-viendra-pas-a-la-reunion-convoquee-par-bart-de-wever-H7K6SPERONDJDJSMMHO6I3HKQQ/">source</a></small></div>
+  <div class="attaque"><span class="de">Yvan Verougstraete</span><span class="fleche" aria-label="vise">→</span><span class="vers">C. Rousseau</span><q>incompréhensible et irresponsable</q><small>30 novembre, X · <a href="https://www.lalibre.be/belgique/politique-belge/2026/11/30/direct-conner-rousseau-met-fin-au-suspense-il-ne-viendra-pas-a-la-reunion-convoquee-par-bart-de-wever-H7K6SPERONDJDJSMMHO6I3HKQQ/">source</a></small></div>
+  <div class="attaque"><span class="de">Steven Vandeput (N-VA)</span><span class="fleche" aria-label="vise">→</span><span class="vers">Vooruit</span><q>l'entière responsabilité</q><small>3 décembre, Chambre · <a href="https://lavenir.net/actu/belgique/politique/2026/12/03/crise-gouvernementale-la-reunion-a-demarre-tous-les-partis-de-larizona-ont-repondu-a-lappel-de-de-wever-57CTU6RLU5AFPHCEBIFS3QQ2MM">source</a></small></div>
+  <div class="attaque"><span class="de">Frédéric De Gucht (Anders)</span><span class="fleche" aria-label="vise">→</span><span class="vers">La coalition</span><q>Honteux</q><small>7 décembre, X · <a href="https://www.lalibre.be/belgique/politique-belge/2026/12/07/direct-le-conclave-de-la-derniere-chance-debute-ce-lundi-apres-une-nouvelle-mise-en-garde-de-conner-rousseau-je-vais-le-repeter-4YXLZBP3L5CWNL47OOMESQBCIY/">source</a></small></div>
 </div>
 
-## Les personnages
+<h2>Les cinq actes</h2>
+<div class="actes">
+  <div class="acte"><b>I</b><strong>La farde blanche</strong><small>21 sept. – 15 oct.</small><p>De Wever propose 14 milliards de pistes. Bouchez fait tomber la TVA.</p></div>
+  <div class="acte"><b>II</b><strong>La démission</strong><small>2 – 6 nov.</small><p>L'offre finale échoue. Le Roi tient la démission en suspens.</p></div>
+  <div class="acte"><b>III</b><strong>Le belgicain ringard</strong><small>16 – 18 nov.</small><p>Vandenbroucke attaque. De Wever l'écarte des discussions.</p></div>
+  <div class="acte"><b>IV</b><strong>La chaise vide</strong><small>25 – 30 nov.</small><p>Vooruit pose ses conditions, Rousseau boycotte la réunion.</p></div>
+  <div class="acte maintenant"><b>V</b><strong>Porte close</strong><small>7 déc. →</small><p>Cinq présidents, un lieu secret, 24 jours avant l'ultimatum.</p></div>
+</div>
+<p><a href="{{ '/recit/' | relative_url }}">Lire le récit complet →</a></p>
+
+</div>
+
+<div class="cadre dossier" markdown="1">
+
+<div class="encadre prudence" markdown="1">
+**Comment lire la suite.** Les propos cités nommément ont été tenus publiquement et sont rapportés par un média. Les confidences de sources non nommées sont marquées <span class="tag rumeur">propos anonymes</span> : elles disent l'ambiance, mais servent souvent aussi à affaiblir un adversaire. Quand seul le titre d'un article de la VRT a pu être lu, c'est indiqué.
+</div>
+
+## Les portraits
 
 ### Bart De Wever (N-VA), le Premier ministre sous ultimatum
 
@@ -51,7 +88,7 @@ Le président Sammy Mahdi se dit « choqué » par la « réaction si virulente 
 
 Le président des libéraux flamands, dans l'opposition, se dit prêt fin novembre à remplacer Vooruit au gouvernement ([21News, 26/11](https://www.21news.be/arizona-les-engages-refusent-de-remplacer-vooruit-par-anders/)). L'offre tourne court : sans Vooruit, l'Arizona n'aurait plus que 76 sièges sur 150, et Les Engagés préfèrent continuer avec les socialistes. Ismaël Nuino (Les Engagés) le résume sur la RTBF : « La majorité, elle est à 81 sièges ». À la veille du conclave, De Gucht raille sur X un « conclave, sans que ce soit un conclave » : « Honteux » ([La Libre, 7/12](https://www.lalibre.be/belgique/politique-belge/2026/12/07/direct-le-conclave-de-la-derniere-chance-debute-ce-lundi-apres-une-nouvelle-mise-en-garde-de-conner-rousseau-je-vais-le-repeter-4YXLZBP3L5CWNL47OOMESQBCIY/)). Son député Kjell Vander Elst parle de « shitshow » et accuse De Wever d'être devenu le « torchon des socialistes ».
 
-## Les épisodes qui ont envenimé la crise
+## Les épisodes en détail
 
 <div class="table-wrap" markdown="1">
 
@@ -81,3 +118,5 @@ Le 3 décembre à la Chambre, Sophie Thémont (PS) s'étonne qu'il ait fallu deu
 - **Une rivalité Bouchez–Vooruit en miroir.** Bouchez a gagné en octobre en bloquant ; Vooruit applique la même méthode en décembre. Le « belgicain ringard » de Vandenbroucke exprime ce ressentiment : l'impression que le MR obtient tout.
 - **La communication remplace la négociation.** Communiqués à deux minutes d'intervalle, piques sur X, interviews du week-end : chaque président parle d'abord à sa base. C'est aussi pour cela que le conclave se tient à huis clos, entre présidents seulement.
 - **Les propos anonymes sont des armes.** Les confidences sur l'humeur de Rousseau ou la volonté de De Wever viennent de partenaires qui ont intérêt à faire porter la responsabilité d'un éventuel échec à l'autre. Elles renseignent sur le climat, pas sur les intentions réelles.
+
+</div>

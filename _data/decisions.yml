@@ -5,6 +5,26 @@
 # statut possibles : ouvert | accord | abandonne | reporte
 # ─────────────────────────────────────────────────────────────
 
+# Les deux nœuds affichés en curseurs sur l'accueil (montants en millions d'euros).
+# Quand un compromis tombe, renseigner `compromis` (montant) : un troisième point apparaît.
+ecarts:
+  - titre: "Économie sur l'indexation"
+    max: 1300
+    a_nom: "De Wever"
+    a_val: 1100
+    b_nom: "Vooruit"
+    b_val: 400
+    compromis: ""
+    note: "De Wever a évoqué un plafond de 500 M€ fin novembre."
+  - titre: "Contribution des millionnaires"
+    max: 1300
+    a_nom: "N-VA"
+    a_val: 600
+    b_nom: "Vooruit"
+    b_val: 1100
+    compromis: ""
+    note: "Et la forme : taxe sur les comptes-titres ou impôt sur la fortune."
+
 dossiers:
   - nom: Économie sur l'indexation
     au_depart: "De Wever : 1,1 milliard, ramené vers 500 millions. Vooruit : 400 millions maximum."
@@ -42,6 +62,18 @@ dossiers:
 #    quoi: "Les présidents se séparent sans accord, reprise mardi à 10h."
 #    source: "https://..."
 journal:
-  - quand: "7 décembre, 14h"
-    quoi: "Ouverture prévue du conclave des cinq présidents de parti à Bruxelles."
+  - quand: "7 décembre, 14h · prévu"
+    quoi: "Ouverture du conclave à huis clos, dans un lieu tenu secret à Bruxelles."
     source: "https://www.lalibre.be/belgique/politique-belge/2026/12/07/direct-le-conclave-de-la-derniere-chance-debute-ce-lundi-apres-une-nouvelle-mise-en-garde-de-conner-rousseau-je-vais-le-repeter-4YXLZBP3L5CWNL47OOMESQBCIY/"
+  - quand: "6 décembre"
+    quoi: "Conner Rousseau : « Si je tombe, le gouvernement tombera aussi. »"
+    source: "https://lalibre.be/belgique/politique-belge/2026/12/06/si-je-tombe-le-gouvernement-tombera-aussi-affirme-conner-rousseau-N3NDGXCOAJDVRLNXL3IOTNQMPA"
+  - quand: "3 décembre"
+    quoi: "De Wever annonce un conclave « au finish » et prévient : sans accord au 1er janvier, « la fin de ce gouvernement »."
+    source: "https://lavenir.net/actu/belgique/politique/2026/12/03/crise-gouvernementale-la-reunion-a-demarre-tous-les-partis-de-larizona-ont-repondu-a-lappel-de-de-wever-57CTU6RLU5AFPHCEBIFS3QQ2MM"
+  - quand: "2 décembre"
+    quoi: "Le Comité de monitoring chiffre l'effort minimal à 8,4 milliards. L'objectif de 10 milliards est maintenu."
+    source: "https://bx1.be/categories/economie/budget-federal-le-comite-de-monitoring-plus-pessimiste-quen-juillet-mais-lobjectif-devrait-rester-a-10-milliards/"
+  - quand: "30 novembre"
+    quoi: "Rousseau boycotte la réunion des présidents. Bouchez : « Vooruit ne dit pas la vérité. »"
+    source: "https://www.lalibre.be/belgique/politique-belge/2026/11/30/direct-conner-rousseau-met-fin-au-suspense-il-ne-viendra-pas-a-la-reunion-convoquee-par-bart-de-wever-H7K6SPERONDJDJSMMHO6I3HKQQ/"

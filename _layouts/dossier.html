@@ -1,0 +1,10 @@
+---
+layout: default
+dossier: true
+---
+<div class="cadre dossier">
+  <p class="surtitre"><a href="{{ '/dossiers/' | relative_url }}">Dossiers</a></p>
+  <h1>{{ page.title }}</h1>
+  {% if page.chapo %}<p class="chapo">{{ page.chapo }}</p>{% endif %}
+  {{ content }}
+</div>

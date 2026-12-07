@@ -2,14 +2,16 @@
 
 Tout se modifie directement sur GitHub (bouton crayon sur le fichier), sans rien installer. Chaque modification enregistrée sur `main` republie le site en une ou deux minutes.
 
-## 1. Le bandeau d'état : `_data/statut.yml`
+## 1. L'état du conclave : `_data/statut.yml`
 
-C'est le premier fichier à toucher. Il change le bandeau en haut de toutes les pages.
+C'est le premier fichier à toucher. Il change l'en-tête de l'accueil « En direct » et le bandeau des autres pages.
 
 ```yaml
 etat: en_cours          # en_attente | en_cours | accord | echec
+titre: "Conclave Arizona : nuit blanche à Bruxelles"
 message: >-
   Les présidents se sont séparés à 23h sans accord. Reprise mardi à 10h.
+identifie: 9            # milliards déjà identifiés (jauge)
 mis_a_jour: "7 décembre 2026, 23h30"
 ```
 
@@ -17,6 +19,9 @@ La couleur du bandeau suit `etat` : jaune (en attente), bleu (en cours), vert (a
 
 ## 2. Les décisions : `_data/decisions.yml`
 
+**Curseurs de l'accueil** (`ecarts`) : quand un compromis est annoncé sur l'index ou les millionnaires, inscrire le montant en millions dans `compromis` (par exemple `compromis: 600`). Un point vert « Accord » apparaît sur le curseur.
+
+**Dossiers** : 
 Pour chaque dossier, quand une source fiable rapporte un arbitrage :
 
 ```yaml
@@ -48,13 +53,16 @@ Ajouter une ligne **en tête** du tableau, sous la ligne `|---|---|` :
 
 ## 4. Après le conclave
 
-- Mettre à jour la synthèse de l'accueil (`index.md`), en particulier la section « L'essentiel ».
+- Ajouter un chapitre VI au récit (`recit.md`) sur l'issue du conclave, et mettre à jour son chapeau.
+- Si un nouveau personnage s'impose, l'ajouter dans `_data/personnages.yml`.
 - Dans `comparaison.md`, remplacer « En cours » par l'issue dans la ligne **Issue** du tableau.
 - Dans `sources.md`, ajouter les nouvelles sources et signaler avec `<span class="tag engagee">source engagée</span>` celles qui sont militantes, partisanes, gouvernementales ou liées à l'auteur.
 
 ## Conventions
 
-- `<span class="tag fait">Faits</span>` : ce que disent les sources.
+- `<span class="tag fait">Faits</span>` : ce que disent les sources (étiquette masquée à l'affichage).
 - `<span class="tag analyse">Analyse</span>` : une interprétation.
 - `<span class="tag engagee">source engagée</span>` : une source non neutre.
+- `<span class="tag rumeur">anonyme</span>` : une confidence non attribuée.
+- Dans le récit, les sources vont en notes de bas de page : `texte[^cle]`, puis `[^cle]: [Média, date](url)` en fin de fichier.
 - Une décision n'entre dans `decisions.yml` que si une source identifiée la rapporte.

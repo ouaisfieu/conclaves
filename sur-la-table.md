@@ -1,8 +1,9 @@
 ---
-layout: default
+layout: dossier
 title: Ce qui est sur la table
 permalink: /sur-la-table/
 description: "Format du conclave, points de blocage et mesures déjà discutées."
+chapo: "Le format du conclave, les cinq points de blocage et les mesures déjà discutées. Rien n'est adopté tant que tout n'est pas adopté."
 ---
 
 Aucune mesure n'est formellement adoptée à l'ouverture du conclave : tout reste lié à un accord global. Les sources décrivent toutefois un paquet largement identifié (près de 150 lignes selon [La Libre, 29/10](https://www.lalibre.be/belgique/politique-belge/2026/10/29/budget-federal-larizona-proche-dun-accord-ou-de-la-crise-HEDOYTQB2NB7LIPFZZJDER4HO4/)) et quelques points ouverts.
@@ -36,7 +37,7 @@ Le lieu, à Bruxelles, n'est pas communiqué et les participants rentrent dormir
 Sources : [La Libre, 6/12](https://lalibre.be/belgique/politique-belge/2026/12/06/si-je-tombe-le-gouvernement-tombera-aussi-affirme-conner-rousseau-N3NDGXCOAJDVRLNXL3IOTNQMPA), [La Libre, 1/12](https://www.lalibre.be/belgique/politique-belge/2026/12/01/que-veut-exactement-conner-rousseau-ce-nest-pas-clair-et-cela-pousse-les-partenaires-de-vooruit-a-bout-TXXIUPBR4VE2VDQDHHZGETAKJU/), [Business AM, 20/11](https://fr.businessam.be/le-vooruit-et-la-n-va-ont-repris-les-discussions-mais-restent-divises-sur-la-question-de-limpot-sur-les-grandes-fortunes), [21News, 3/12](https://www.21news.be/que-peut-on-attendre-du-sommet-de-larizona-un-compromis-a-10-milliards-ou-un-enterrement-de-premiere-classe/), [BX1, 2/12](https://bx1.be/categories/news/crise-au-federal-qui-va-payer-laddition-les-travailleurs-ou-les-epaules-les-plus-larges/).
 {: .sources-tableau}
 
-Le sort de chacun de ces dossiers est suivi sur la page [Décisions]({{ '/decisions/' | relative_url }}).
+Le sort de chacun de ces dossiers est suivi sur la page [l'accueil en direct]({{ '/' | relative_url }}).
 
 ## Mesures déjà discutées dans le paquet
 

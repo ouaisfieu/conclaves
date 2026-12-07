@@ -1,16 +1,23 @@
 # ─────────────────────────────────────────────────────────────
-# STATUT DU CONCLAVE : ce fichier alimente le bandeau affiché
-# en haut de chaque page. C'est le premier endroit à modifier
-# quand la situation évolue (voir MISE-A-JOUR.md).
+# STATUT DU CONCLAVE : alimente l'accueil « En direct » et le
+# bandeau des autres pages. Premier fichier à modifier quand la
+# situation évolue (voir MISE-A-JOUR.md).
 # ─────────────────────────────────────────────────────────────
 
 # en_attente | en_cours | accord | echec
 etat: en_attente
 
-# Texte court du bandeau (une ou deux phrases).
-message: >-
-  Le conclave des cinq présidents de parti s'ouvre le lundi 7 décembre 2026 à 14h.
-  Aucune décision n'est encore prise : ce site décrit les positions de départ.
+# Titre de l'accueil : la question du moment.
+titre: "Conclave Arizona : où en est-on ?"
 
-# Date et heure de la dernière mise à jour du contenu (heure de Bruxelles).
-mis_a_jour: "7 décembre 2026, 11h"
+# Texte court (une ou deux phrases).
+message: >-
+  Les cinq présidents de parti se retrouvent à 14h, dans un lieu tenu secret à Bruxelles.
+  Aucune décision n'est encore prise.
+
+# Montant déjà identifié sur l'objectif, en milliards (affiché en jauge).
+identifie: 8
+objectif: 10
+
+# Date et heure de la dernière mise à jour (heure de Bruxelles).
+mis_a_jour: "7 décembre 2026, 12h"

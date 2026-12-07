@@ -1,8 +1,9 @@
 ---
-layout: default
-title: Incertitudes et sources
+layout: dossier
+title: Sources et méthode
 permalink: /sources/
 description: "Ce que l'on ne sait pas encore, et d'où viennent les informations du site."
+chapo: "Ce qu'on ne sait pas encore, d'où viennent les informations, et quelles sources ne sont pas neutres."
 ---
 
 ## Incertitudes
