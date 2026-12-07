@@ -5,8 +5,8 @@ permalink: /acteurs/
 description: "Distribution, répliques, attaques et les cinq actes de la crise budgétaire de l'Arizona."
 ---
 
-<header class="une rideau">
-  <div class="cadre">
+<header class="une">
+  <div class="cadre large">
     <p class="surtitre">Une tragédie budgétaire en cinq actes</p>
     <h1>L'Arizona</h1>
     <p class="chapo">Cinq partis, un Premier ministre sous ultimatum, et deux milliards qui empoisonnent tout. Distribution, répliques et intrigues.</p>
