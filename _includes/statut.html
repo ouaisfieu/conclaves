@@ -1,0 +1,11 @@
+{%- assign s = site.data.statut -%}
+{%- case s.etat -%}
+  {%- when "en_cours" -%}{%- assign libelle = "Conclave en cours" -%}
+  {%- when "accord" -%}{%- assign libelle = "Accord conclu" -%}
+  {%- when "echec" -%}{%- assign libelle = "Échec du conclave" -%}
+  {%- else -%}{%- assign libelle = "Avant le conclave" -%}
+{%- endcase -%}
+<div class="statut statut-{{ s.etat }}" role="status">
+  <strong>{{ libelle }}.</strong> {{ s.message }}
+  <span class="maj">Mis à jour : {{ s.mis_a_jour }}. <a href="{{ '/decisions/' | relative_url }}">Suivre les décisions</a></span>
+</div>

@@ -1,0 +1,85 @@
+---
+layout: default
+title: Incertitudes et sources
+permalink: /sources/
+description: "Ce que l'on ne sait pas encore, et d'où viennent les informations du site."
+---
+
+## Incertitudes
+
+Ce site est rédigé avant l'ouverture du conclave : il décrit les positions de départ, pas le résultat.
+
+- **Chiffres mouvants.** Le montant de l'économie sur l'index varie selon les sources (1,1 ou 1,14 milliard au départ, 500 millions dans une version de fin novembre). Le montant total visé oscille entre 10, 13 et 14 milliards selon les partis. L'écart restant est estimé à 1 à 2 milliards (Bouchez) ou 2 à 3 milliards (document de l'auteur). Les documents de l'auteur divergent aussi sur le nombre d'années d'affilée sous douzièmes provisoires (deuxième ou troisième). Enfin, le « conclave de fin septembre » a surtout pris la forme de réunions du kern et de bilatérales : un enfermement formel avait été annoncé mais pas vraiment tenu.
+- **Sources partielles.** Plusieurs articles clés (De Standaard, HLN, VRT, Trends) étaient payants ou inaccessibles. Certains détails, comme le « dossier rouge » de Rousseau ou le contenu exact de la dernière offre de De Wever, viennent de reprises de seconde main.
+- **Déficit en % du PIB.** Les chiffres de la Commission (déficit de l'ensemble des pouvoirs publics) et ceux du Comité de monitoring (Entité I : fédéral et sécurité sociale) ne mesurent pas le même périmètre. Les sources divergent aussi sur l'année du déficit de 5,2 % (2025 ou 2026), sur la défense (2 % du PIB au sens OTAN, 1,6 % en 2026 selon la Commission) et sur le rendement du gel partiel de l'index de 2025 (800 ou 883 millions pour l'État).
+
+### À surveiller
+
+- l'arbitrage index contre millionnaires ;
+- l'endroit où sont trouvés les 600 à 700 millions manquants (subsides aux entreprises ou santé) ;
+- le sort de la marge au-delà de 8,4 milliards ;
+- la réaction des syndicats et de la FEB ;
+- la traduction de l'accord en textes votés, la Belgique entrant de toute façon en 2027 sous douzièmes provisoires (premier trimestre déjà approuvé en commission le 1er décembre) ;
+- l'évaluation européenne du printemps 2027.
+
+## Sources engagées ou liées à l'auteur
+
+Ces sources ne sont pas neutres. Elles sont citées parce qu'elles apportent des chiffres ou des faits utiles, mais leur point de vue doit être pris en compte. Elles sont marquées <span class="tag engagee">source engagée</span> là où elles apparaissent.
+
+- **Ouaisfi·eu** <span class="tag engagee">liée à l'auteur</span> : la chronologie publiée par l'auteur de ce site, et deux documents rédigés par l’auteur, ont servi de base à une partie de la chronologie, aux chiffres d'inflation de la commission paritaire 200, aux « autres évolutions depuis septembre » et à la section sur l'érosion des mesures de 2025. Ces éléments n'ont pas tous été revérifiés de façon indépendante.
+- **[Doorbraak](https://doorbraak.be/hoeveel-heeft-arizona-nu-al-echt-bespaard)** <span class="tag engagee">média d'opinion</span> : site d'opinion flamand, cité pour son estimation du rendement réel des économies.
+- **[OECCBB](https://blog.oeccbb.be/fr/article/budget-federal-2026-ce-que-la-cour-des-comptes-remet-en-question-dans-la-copie-de-larizona/30217)** <span class="tag engagee">blog militant</span> : blog d'un observatoire citoyen, cité pour sa lecture du rapport de la Cour des comptes.
+- **[Cabinet Vandenbroucke](https://vandenbroucke.belgium.be/nl/de-voorspellingen-sinds-de-start-van-arizona-het-beleid-buigt-de-trend-om)** <span class="tag engagee">source gouvernementale</span> : communication d'un ministre (Vooruit) défendant son bilan.
+- **Front commun syndical** <span class="tag engagee">chiffre syndical</span> : le montant de 21 milliards de mesures alternatives est une revendication syndicale.
+- Les déclarations de responsables politiques (De Wever, Bouchez, Rousseau, Prévot, etc.) rapportées par la presse sont, par nature, des positions de négociation.
+
+## Presse et institutions
+
+Pages consultées le 7 décembre 2026.
+
+- [La Libre, 7/12/2026 : le conclave de la dernière chance débute ce lundi](https://www.lalibre.be/belgique/politique-belge/2026/12/07/direct-le-conclave-de-la-derniere-chance-debute-ce-lundi-apres-une-nouvelle-mise-en-garde-de-conner-rousseau-je-vais-le-repeter-4YXLZBP3L5CWNL47OOMESQBCIY/)
+- [La Libre, 6/12/2026 : « Si je tombe, le gouvernement tombera aussi »](https://lalibre.be/belgique/politique-belge/2026/12/06/si-je-tombe-le-gouvernement-tombera-aussi-affirme-conner-rousseau-N3NDGXCOAJDVRLNXL3IOTNQMPA)
+- [La Libre, 3/12/2026 : De Wever sort un pied de l'ornière](https://www.lalibre.be/belgique/politique-belge/2026/12/03/bart-de-wever-sort-un-pied-de-lorniere-politique-mais-le-crash-final-reste-possible-VAJJX6YHARAMZM2PP4V56Q7WXE/)
+- [21News, 3/12/2026 : que peut-on attendre du sommet de l'Arizona ?](https://www.21news.be/que-peut-on-attendre-du-sommet-de-larizona-un-compromis-a-10-milliards-ou-un-enterrement-de-premiere-classe/)
+- [BX1, 2/12/2026 : le comité de monitoring plus pessimiste qu'en juillet](https://bx1.be/categories/economie/budget-federal-le-comite-de-monitoring-plus-pessimiste-quen-juillet-mais-lobjectif-devrait-rester-a-10-milliards/)
+- [BX1, 2/12/2026 : qui va payer l'addition ?](https://bx1.be/categories/news/crise-au-federal-qui-va-payer-laddition-les-travailleurs-ou-les-epaules-les-plus-larges/)
+- [Paris Match/Belga, 1/12/2026 : l'indice-pivot probablement dépassé en décembre et en mars](https://www.parismatch.be/actualites/economie/2026/12/01/lindice-pivot-probablement-depasse-en-decembre-et-en-mars-une-double-indexation-des-salaires-attendue-en-2027-pour-de-nombreux-belges-IU6AIPVVXJEDPM7T3CZTZC4N6I/)
+- [La Libre, 1/12/2026 : que veut exactement Conner Rousseau ?](https://www.lalibre.be/belgique/politique-belge/2026/12/01/que-veut-exactement-conner-rousseau-ce-nest-pas-clair-et-cela-pousse-les-partenaires-de-vooruit-a-bout-TXXIUPBR4VE2VDQDHHZGETAKJU/)
+- [RTBF, 28/11/2026 : 14 milliards d'efforts et exigences européennes](https://www.rtbf.be/article/budget-federal-realiser-14-milliards-d-efforts-rapprocherait-il-la-belgique-des-exigences-europeennes-11822187)
+- [Paris Match, 25/11/2026 : Vooruit a pris sa décision](https://www.parismatch.be/actualites/politique/2026/11/25/le-gouvernement-va-t-il-sauter-vooruit-a-pris-sa-decision-TK5REUBDWVH33AIZUX7NHE3YSY/)
+- [21News, 24/11/2026 : la Commission fixe le prochain rendez-vous au printemps 2027](https://www.21news.be/deficit-belge-la-commission-europeenne-fixe-le-prochain-rendez-vous-au-printemps-2027/)
+- [BRUZZ, 23/11/2026 : kernkabinet uiteen zonder akkoord](https://www.bruzz.be/actua/politiek/federaal-kernkabinet-komt-bijeen-voor-crisisoverleg-2026-11-23)
+- [Paris Match, 23/11/2026 : mobilisation nationale à Bruxelles](https://www.parismatch.be/actualites/societe/2026/11/23/mobilisation-nationale-a-bruxelles-les-rues-de-la-capitale-remplie-de-manifestants-photos-RBQVL5HXARB6JBGTFB635YOME4/)
+- [L'Avenir, 20/11/2026 : la N-VA et Vooruit renouent le contact](https://www.lavenir.net/actu/belgique/politique/2026/11/20/crise-budgetaire-la-n-va-et-vooruit-renouent-le-contact-mais-bart-de-wever-laisse-encore-vandenbroucke-dans-lattente-OHQ7LQBN4RCAXH64PZYERDKVWM/)
+- [Business AM, 20/11/2026 : Vooruit et N-VA divisés sur l'impôt sur les grandes fortunes](https://fr.businessam.be/le-vooruit-et-la-n-va-ont-repris-les-discussions-mais-restent-divises-sur-la-question-de-limpot-sur-les-grandes-fortunes)
+- [DH/Belga, 2/11/2026 : De Wever remet sa démission au Roi](https://www.dhnet.be/actu/belgique/2026/11/02/budget-federal-le-kern-ne-parvient-pas-a-degager-un-accord-bart-de-wever-va-remettre-sa-demission-au-roi-clone-LSUYZUFJ6BA3LADLSBJEMDTGPY/)
+- [L'Avenir, 2/11/2026 : la démission mise en suspens par le Roi](https://www.lavenir.net/actu/belgique/politique/2026/11/02/la-demission-de-bart-de-wever-mise-en-suspens-par-le-roi-pourquoi-larizona-na-pas-encore-pousse-son-dernier-soupir-U2YWRIR2TZF6PHZYFSOC2GM62U/)
+- [La Libre, 29/10/2026 : l'Arizona proche d'un accord ou de la crise](https://www.lalibre.be/belgique/politique-belge/2026/10/29/budget-federal-larizona-proche-dun-accord-ou-de-la-crise-HEDOYTQB2NB7LIPFZZJDER4HO4/)
+- [Business AM, 19/10/2026 : De Wever affaiblit la réforme de la TVA](https://businessam.be/bart-de-wever-schakelt-opnieuw-over-op-bilaterale-gesprekken-en-zwakt-btw-hervorming-fors-af)
+- [21News, 18/7/2026 : le grand accord de l'été](https://www.21news.be/travail-prisons-police-fiscalite-voici-les-mesures-phares-du-grand-accord-de-lete-de-larizona/)
+- [La Libre, 10/7/2026 : l'Arizona s'engage sur 10 milliards](https://www.lalibre.be/belgique/politique-belge/2026/07/10/larizona-sengage-a-realiser-10-milliards-deuros-deffort-budgetaire-pour-2029-G6Y4IT4PDVHCDKARKEUC4233W4/)
+- [VRT, 8/7/2026 : défense à 2 % du PIB jusqu'en 2029](https://www.vrt.be/vrtnws/en/2026/07/08/belgium-to-keep-defence-spending-at-2-of-gdp-till-2029-commitm/)
+- [RTBF, 6/7/2026 : 7,7 milliards à trouver d'ici 2029](https://www.rtbf.be/article/budget-federal-7-7-milliards-d-euros-a-trouver-d-ici-2029-pour-garder-le-deficit-budgetaire-sous-controle-11753597)
+- [BX1, 24/11/2025 : le gouvernement fédéral a conclu un accord](https://bx1.be/categories/news/budget-federal-le-gouvernement-federal-a-conclu-un-accord/)
+- [Business AM, 24/11/2025 : la Belgique parvient à un accord budgétaire](https://fr.businessam.be/belgique-parvient-a-un-accord-budgetaire-hausses-dimpots-ciblees-mesures-dausterite-et-maintien-de-lindexation-des-salaires/)
+
+### Sur le conclave de fin septembre 2026
+
+- [L'Avenir, 15/10/2026 : abandon de la hausse de la TVA](https://www.lavenir.net/actu/belgique/politique/2026/10/15/budget-federal-et-abandon-de-la-hausse-de-la-tva-les-dessous-du-revirement-de-bart-de-wever-et-les-risques-pour-larizona-PCL4AXB4CBEATONVX37LIBE4SI/)
+- [La Libre, 13/10/2026 : l'opposition se déchaîne contre l'Arizona](https://www.lalibre.be/belgique/politique-belge/2026/10/13/lopposition-se-dechaine-contre-larizona-bart-de-wever-na-pas-le-leadership-necessaire-pour-presenter-un-budget-en-temps-et-en-heure-PVNA7AXIOJEFXE525AGIHA2NP4/)
+- [L'Avenir, 12/10/2026 : une rentrée parlementaire sans gouvernement](https://www.lavenir.net/actu/belgique/2026/10/12/une-rentree-parlementaire-sans-gouvernement-ce-mardi-pourquoi-larizona-est-toujours-dans-limpasse-budgetaire-2QMCD3V4U5B4JEMAIGWQDD3BP4/)
+- [RTBF, 11/10/2026 : les pistes qui tétanisent l'Arizona](https://www.rtbf.be/article/tva-soins-de-sante-indexation-croissance-ces-pistes-budgetaires-qui-tetanisent-l-arizona-11798403)
+- [La Libre, 4/10/2026 : pourquoi la coalition devrait survivre au conclave](https://www.lalibre.be/belgique/politique-belge/2026/10/04/crash-de-larizona-sur-le-budget-les-cinq-partis-ont-tous-une-bonne-raison-de-sauver-la-coalition-VBSEUTPVMVHHZEWFNNH7AIIPMQ/)
+- [21News, 29/9/2026 : une nouvelle note et deux jours de conclave](https://www.21news.be/une-nouvelle-note-et-deux-jours-de-conclave-le-plan-de-de-wever-pour-sortir-de-limpasse/)
+- [21News, 22/9/2026 : pourquoi le conclave s'ouvre au pire moment](https://www.21news.be/pourquoi-le-conclave-budgetaire-souvre-au-pire-moment-pour-la-majorite-arizona-analyse/)
+- [DH, 21/9/2026 : coup de froid dans l'Arizona](https://www.dhnet.be/actu/belgique/2026/09/21/coup-de-froid-dans-arizona-a-lamorce-des-negociations-budgetaires-on-se-demande-si-bart-de-wever-a-envie-daboutir-3DV3RIRDZZG7HOSE73MOIYXSO4/)
+- [La Libre, 17/9/2026 : le lieu mystère du futur conclave](https://www.lalibre.be/belgique/politique-belge/2026/09/17/le-lieu-mystere-du-futur-conclave-budgetaire-de-larizona-DQDSU5KBBVDZVMYM4AUZ7DYJQM/)
+
+### Autres
+
+- [Business AM : inflation de novembre 2026](https://fr.businessam.be/?p=302388)
+- Statbel (inflation), Eurostat (dette), Bureau fédéral du Plan (indice-pivot), Comité de monitoring, Commission européenne, via les articles ci-dessus.
+
+## À propos de ce site
+
+Ce site est une synthèse. Il distingue les faits rapportés par les sources (<span class="tag fait">Faits</span>) des interprétations (<span class="tag analyse">Analyse</span>). Une erreur ou une source manquante ? Le code et le contenu sont sur [GitHub](https://github.com/ouaisfieu/conclaves).

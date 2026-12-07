@@ -1,0 +1,86 @@
+:root {
+  --fond: #fbfaf7;
+  --texte: #1d1d1f;
+  --doux: #5b5b62;
+  --ligne: #e3e0d8;
+  --accent: #8a4b0f;
+  --carte: #ffffff;
+  --attente: #fff4d6; --attente-bord: #d9a400;
+  --cours: #e4efff;   --cours-bord: #2f6fd6;
+  --accord: #e3f5e6;  --accord-bord: #2e8b3d;
+  --echec: #fde6e4;   --echec-bord: #c0392b;
+  --fait: #2f6fd6; --analyse: #7a4fb8; --engagee: #c0392b;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fond: #16161a; --texte: #ececef; --doux: #a3a3ad; --ligne: #34343b;
+    --accent: #f0a560; --carte: #1f1f24;
+    --attente: #3a3016; --cours: #1a2a44; --accord: #17331d; --echec: #3e1a17;
+  }
+}
+* { box-sizing: border-box; }
+html { font-size: 17px; }
+body {
+  margin: 0; background: var(--fond); color: var(--texte);
+  font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+  line-height: 1.6;
+}
+.cadre { max-width: 52rem; margin: 0 auto; padding: 0 1.25rem; }
+a { color: var(--accent); }
+.sauter { position: absolute; left: -999px; }
+.sauter:focus { left: 1rem; top: 1rem; background: var(--carte); padding: .5rem; z-index: 9; }
+
+.entete { border-bottom: 1px solid var(--ligne); background: var(--carte); }
+.entete .cadre { display: flex; flex-wrap: wrap; align-items: baseline; gap: .5rem 1.5rem; padding-top: .9rem; padding-bottom: .9rem; }
+.marque { font-weight: bold; text-decoration: none; color: var(--texte); font-size: 1.05rem; }
+nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .25rem 1rem; }
+nav a { text-decoration: none; font-family: system-ui, sans-serif; font-size: .88rem; color: var(--doux); }
+nav a:hover, nav a[aria-current="page"] { color: var(--accent); text-decoration: underline; }
+
+.statut {
+  margin: 1.25rem 0 0; padding: .8rem 1rem; border-left: 4px solid;
+  font-family: system-ui, sans-serif; font-size: .92rem; border-radius: 4px;
+}
+.statut .maj { display: block; color: var(--doux); font-size: .82rem; margin-top: .25rem; }
+.statut-en_attente { background: var(--attente); border-color: var(--attente-bord); }
+.statut-en_cours { background: var(--cours); border-color: var(--cours-bord); }
+.statut-accord { background: var(--accord); border-color: var(--accord-bord); }
+.statut-echec { background: var(--echec); border-color: var(--echec-bord); }
+
+.contenu { padding-top: 1rem; padding-bottom: 3rem; }
+h1 { font-size: 2rem; line-height: 1.2; margin: 1.5rem 0 1rem; }
+h2 { font-size: 1.4rem; margin-top: 2.5rem; border-bottom: 1px solid var(--ligne); padding-bottom: .3rem; }
+h3 { font-size: 1.12rem; margin-top: 1.8rem; }
+.chapo { font-size: 1.15rem; color: var(--doux); }
+
+.table-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-family: system-ui, sans-serif; font-size: .86rem; background: var(--carte); }
+th, td { border: 1px solid var(--ligne); padding: .5rem .6rem; text-align: left; vertical-align: top; }
+th { background: var(--fond); }
+.sources-tableau { font-size: .85rem; color: var(--doux); }
+
+.tag {
+  display: inline-block; font-family: system-ui, sans-serif; font-size: .7rem; font-weight: 600;
+  text-transform: uppercase; letter-spacing: .04em; padding: .05rem .45rem; border-radius: 3px;
+  border: 1px solid currentColor; vertical-align: middle;
+}
+.tag.fait { color: var(--fait); }
+.tag.analyse { color: var(--analyse); }
+.tag.engagee { color: var(--engagee); }
+
+.encadre { background: var(--carte); border: 1px solid var(--ligne); border-radius: 6px; padding: .2rem 1.1rem; margin: 1.2rem 0; }
+.encadre.analyse { border-left: 4px solid var(--analyse); }
+.encadre.prudence { border-left: 4px solid var(--engagee); }
+
+.cartes { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; margin: 1.5rem 0; }
+.carte { background: var(--carte); border: 1px solid var(--ligne); border-radius: 6px; padding: 1rem; text-decoration: none; color: var(--texte); }
+.carte:hover { border-color: var(--accent); }
+.carte strong { display: block; color: var(--accent); margin-bottom: .3rem; }
+.carte span { font-size: .9rem; color: var(--doux); }
+
+.chiffres { display: grid; grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); gap: .8rem; margin: 1.5rem 0; }
+.chiffre { background: var(--carte); border: 1px solid var(--ligne); border-radius: 6px; padding: .8rem; font-family: system-ui, sans-serif; }
+.chiffre b { display: block; font-size: 1.5rem; color: var(--accent); }
+.chiffre small { color: var(--doux); }
+
+.pied { border-top: 1px solid var(--ligne); font-family: system-ui, sans-serif; font-size: .82rem; color: var(--doux); padding: 1rem 0 2rem; }

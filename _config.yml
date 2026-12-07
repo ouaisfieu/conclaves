@@ -1,0 +1,12 @@
+title: "Conclave budgétaire Arizona"
+description: "Contexte, chronologie et enjeux du conclave budgétaire de la coalition Arizona (décembre 2026)."
+lang: fr
+baseurl: "/conclaves"
+url: "https://ouaisfieu.github.io"
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+exclude:
+  - README.md
+  - MISE-A-JOUR.md

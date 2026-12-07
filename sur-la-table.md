@@ -1,0 +1,52 @@
+---
+layout: default
+title: Ce qui est sur la table
+permalink: /sur-la-table/
+description: "Format du conclave, points de blocage et mesures déjà discutées."
+---
+
+Aucune mesure n'est formellement adoptée à l'ouverture du conclave : tout reste lié à un accord global. Les sources décrivent toutefois un paquet largement identifié (près de 150 lignes selon [La Libre, 29/10](https://www.lalibre.be/belgique/politique-belge/2026/10/29/budget-federal-larizona-proche-dun-accord-ou-de-la-crise-HEDOYTQB2NB7LIPFZZJDER4HO4/)) et quelques points ouverts.
+
+## Format
+
+Les cinq présidents siègent, chacun avec un sherpa :
+
+- Valérie Van Peel (N-VA)
+- Georges-Louis Bouchez (MR)
+- Yvan Verougstraete (Les Engagés)
+- Conner Rousseau (Vooruit)
+- Sammy Mahdi (CD&V)
+
+Le lieu, à Bruxelles, n'est pas communiqué et les participants rentrent dormir chez eux ([La Libre, 7/12](https://www.lalibre.be/belgique/politique-belge/2026/12/07/direct-le-conclave-de-la-derniere-chance-debute-ce-lundi-apres-une-nouvelle-mise-en-garde-de-conner-rousseau-je-vais-le-repeter-4YXLZBP3L5CWNL47OOMESQBCIY/)). Le fait que ce soient les présidents, et non le kern des vice-Premiers, qui négocient est en soi inhabituel.
+
+## Points de blocage
+
+<div class="table-wrap" markdown="1">
+
+| Dossier | Proposition De Wever | Position Vooruit | Autres partis | Écart |
+|---|---|---|---|---|
+| **Économie sur l'indexation** | 1,1 à 1,14 milliard dans le tableau initial ; plafond de 500 millions évoqué fin novembre | 400 millions maximum, montant acceptable pour les partenaires sociaux | Les Engagés : jamais question d'un saut d'index | 600 à 700 millions |
+| **Contribution des millionnaires** | Taxe sur les comptes-titres calculée par personne, dès 750.000 € au lieu de 1 million, progressive : environ 600 millions | Impôt global sur les plus grandes fortunes : environ 1,1 milliard | MR : une recette ne règle pas les dépenses | Environ 500 millions et la forme de l'impôt |
+| **Précompte mobilier** | Piste de 30 à 33 % sur certains revenus d'un patrimoine investi de plus d'un million | Non précisé | Périmètre à trancher | Ouvert |
+| **Compensation des 700 millions** | Plus d'économies sur les malades de longue durée ou la santé | Couper dans les subsides aux entreprises, pas dans la santé | Non précisé | Ouvert |
+| **Marge au-delà de 8,4 milliards** | Garder 10 milliards | Non précisé | Les Engagés et CD&V : utiliser la marge pour de nouvelles dépenses ; Les Engagés ont aussi évoqué 14 milliards | Ouvert |
+
+</div>
+
+Sources : [La Libre, 6/12](https://lalibre.be/belgique/politique-belge/2026/12/06/si-je-tombe-le-gouvernement-tombera-aussi-affirme-conner-rousseau-N3NDGXCOAJDVRLNXL3IOTNQMPA), [La Libre, 1/12](https://www.lalibre.be/belgique/politique-belge/2026/12/01/que-veut-exactement-conner-rousseau-ce-nest-pas-clair-et-cela-pousse-les-partenaires-de-vooruit-a-bout-TXXIUPBR4VE2VDQDHHZGETAKJU/), [Business AM, 20/11](https://fr.businessam.be/le-vooruit-et-la-n-va-ont-repris-les-discussions-mais-restent-divises-sur-la-question-de-limpot-sur-les-grandes-fortunes), [21News, 3/12](https://www.21news.be/que-peut-on-attendre-du-sommet-de-larizona-un-compromis-a-10-milliards-ou-un-enterrement-de-premiere-classe/), [BX1, 2/12](https://bx1.be/categories/news/crise-au-federal-qui-va-payer-laddition-les-travailleurs-ou-les-epaules-les-plus-larges/).
+{: .sources-tableau}
+
+Le sort de chacun de ces dossiers est suivi sur la page [Décisions]({{ '/decisions/' | relative_url }}).
+
+## Mesures déjà discutées dans le paquet
+
+Ces pistes figuraient dans les rounds d'octobre et novembre. Leur sort final dépend du conclave.
+
+- **Recettes :** doublement de la taxe sur les comptes-titres, taxe sur les plus-values, taxation des actions nominatives cotées (sensible pour le MR), hausses ciblées de TVA, pistes sur les sociétés de management. Environ 2 milliards de recettes nouvelles étaient évoqués ; le MR dénonçait plus de 3 milliards.
+- **Sécurité sociale :** plus de 800 millions d'économies sur les malades de longue durée, limite de deux ans pour les indemnités en cas de burn-out (rejetée par Vooruit), limitation de la norme de croissance des soins de santé (plus de 3 milliards selon [L'Avenir, 2/11](https://www.lavenir.net/actu/belgique/politique/2026/11/02/la-demission-de-bart-de-wever-mise-en-suspens-par-le-roi-pourquoi-larizona-na-pas-encore-pousse-son-dernier-soupir-U2YWRIR2TZF6PHZYFSOC2GM62U/)).
+- **Indexation :** gel de l'indexation de certaines dépenses et allocations ; selon Prévot, il ne visait que les allocations.
+- **Divers :** réduction de l'avantage fiscal des footballeurs professionnels (70 millions selon Les Engagés, refusée par le MR), baisse de TVA sur les constructions neuves (critiquée par Vooruit), baisse du salaire des ministres.
+- **Flexi-jobs :** le MR veut interdire le cumul avec l'incapacité de travail ; Vandenbroucke veut le permettre six mois avec l'accord du médecin-conseil ([L'Avenir, 20/11](https://www.lavenir.net/actu/belgique/politique/2026/11/20/crise-budgetaire-la-n-va-et-vooruit-renouent-le-contact-mais-bart-de-wever-laisse-encore-vandenbroucke-dans-lattente-OHQ7LQBN4RCAXH64PZYERDKVWM/)).
+
+Sources : [La Libre, 29/10](https://www.lalibre.be/belgique/politique-belge/2026/10/29/budget-federal-larizona-proche-dun-accord-ou-de-la-crise-HEDOYTQB2NB7LIPFZZJDER4HO4/), [DH/Belga, 2/11](https://www.dhnet.be/actu/belgique/2026/11/02/budget-federal-le-kern-ne-parvient-pas-a-degager-un-accord-bart-de-wever-va-remettre-sa-demission-au-roi-clone-LSUYZUFJ6BA3LADLSBJEMDTGPY/), [L'Avenir, 2/11](https://www.lavenir.net/actu/belgique/politique/2026/11/02/la-demission-de-bart-de-wever-mise-en-suspens-par-le-roi-pourquoi-larizona-na-pas-encore-pousse-son-dernier-soupir-U2YWRIR2TZF6PHZYFSOC2GM62U/).
+{: .sources-tableau}

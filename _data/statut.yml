@@ -1,0 +1,16 @@
+# ─────────────────────────────────────────────────────────────
+# STATUT DU CONCLAVE : ce fichier alimente le bandeau affiché
+# en haut de chaque page. C'est le premier endroit à modifier
+# quand la situation évolue (voir MISE-A-JOUR.md).
+# ─────────────────────────────────────────────────────────────
+
+# en_attente | en_cours | accord | echec
+etat: en_attente
+
+# Texte court du bandeau (une ou deux phrases).
+message: >-
+  Le conclave des cinq présidents de parti s'ouvre le lundi 7 décembre 2026 à 14h.
+  Aucune décision n'est encore prise : ce site décrit les positions de départ.
+
+# Date et heure de la dernière mise à jour du contenu (heure de Bruxelles).
+mis_a_jour: "7 décembre 2026, 11h"

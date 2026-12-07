@@ -1,0 +1,47 @@
+# ─────────────────────────────────────────────────────────────
+# SUIVI DES DÉCISIONS : alimente la page /decisions/.
+# Pour chaque dossier, changer `statut` et remplir `decision`
+# et `source` quand une information fiable tombe.
+# statut possibles : ouvert | accord | abandonne | reporte
+# ─────────────────────────────────────────────────────────────
+
+dossiers:
+  - nom: Économie sur l'indexation
+    au_depart: "De Wever : 1,1 milliard, ramené vers 500 millions. Vooruit : 400 millions maximum."
+    statut: ouvert
+    decision: ""
+    source: ""
+
+  - nom: Contribution des millionnaires
+    au_depart: "N-VA : taxe comptes-titres progressive dès 750.000 € (environ 600 millions). Vooruit : impôt sur les grandes fortunes (environ 1,1 milliard)."
+    statut: ouvert
+    decision: ""
+    source: ""
+
+  - nom: Précompte mobilier
+    au_depart: "Piste de 30 à 33 % sur certains revenus d'un patrimoine investi de plus d'un million."
+    statut: ouvert
+    decision: ""
+    source: ""
+
+  - nom: Compensation des 700 millions
+    au_depart: "Santé et malades de longue durée (De Wever) ou subsides aux entreprises (Vooruit)."
+    statut: ouvert
+    decision: ""
+    source: ""
+
+  - nom: Montant total et marge au-delà de 8,4 milliards
+    au_depart: "10 milliards visés ; CD&V et Les Engagés évoquent 13 à 14 milliards pour financer de nouvelles dépenses."
+    statut: ouvert
+    decision: ""
+    source: ""
+
+# Journal du conclave : ajouter les entrées les plus récentes EN HAUT.
+# Exemple :
+#  - quand: "8 décembre, 23h"
+#    quoi: "Les présidents se séparent sans accord, reprise mardi à 10h."
+#    source: "https://..."
+journal:
+  - quand: "7 décembre, 14h"
+    quoi: "Ouverture prévue du conclave des cinq présidents de parti à Bruxelles."
+    source: "https://www.lalibre.be/belgique/politique-belge/2026/12/07/direct-le-conclave-de-la-derniere-chance-debute-ce-lundi-apres-une-nouvelle-mise-en-garde-de-conner-rousseau-je-vais-le-repeter-4YXLZBP3L5CWNL47OOMESQBCIY/"
