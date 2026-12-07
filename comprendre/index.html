@@ -1,0 +1,16 @@
+---
+layout: default
+title: Comprendre
+permalink: /comprendre/
+description: "Les mécanismes derrière les gros titres : l'index, la facture européenne, la méthode du conclave et les mots pour en parler."
+---
+<div class="cadre large">
+  <p class="surtitre">Comprendre</p>
+  <h1>Comprendre</h1>
+  <p class="chapo" style="max-width: 40rem">Les mécanismes derrière les gros titres : l'index, la facture européenne, la méthode du conclave et les mots pour en parler.</p>
+  <div class="cartes">
+  {%- for d in site.data.navigation.comprendre %}
+    <a class="carte" href="{{ d.url | relative_url }}"><strong>{{ d.titre }}</strong><span>{{ d.resume }}</span></a>
+  {%- endfor %}
+  </div>
+</div>

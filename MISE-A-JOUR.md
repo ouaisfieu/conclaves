@@ -58,6 +58,15 @@ Ajouter une ligne **en tête** du tableau, sous la ligne `|---|---|` :
 - Dans `comparaison.md`, remplacer « En cours » par l'issue dans la ligne **Issue** du tableau.
 - Dans `sources.md`, ajouter les nouvelles sources et signaler avec `<span class="tag engagee">source engagée</span>` celles qui sont militantes, partisanes, gouvernementales ou liées à l'auteur.
 
+## 5. Les analyses et explicateurs
+
+- **Scénarios** (`analyses/scenarios.md`) : chaque scénario est un bloc `<section class="scenario">`. Quand l'issue est connue, ajouter en tête de page un encadré qui dit lequel s'est réalisé, et ce que nous avions mal anticipé. Ne pas réécrire les scénarios après coup.
+- **Qui paie** (`analyses/qui-paie.md`) : remplacer les mesures « sur la table » par les mesures décidées, avec leur montant officiel.
+- **Nos angles morts** (`analyses/angles-morts.md`) : y consigner toute erreur corrigée, avec sa date.
+- **Index** (`comprendre/index-salaires.md`) : ajouter chaque mois le chiffre d'inflation de Statbel dans le graphique en colonnes (hauteur en px proportionnelle).
+- **Lexique** (`comprendre/lexique.md`) : un terme = un `<dt>` et un `<dd>`, dans l'ordre alphabétique.
+- Une nouvelle page de ces rubriques s'ajoute aussi dans `_data/navigation.yml` (listes `comprendre` ou `analyses`) pour apparaître dans l'index de la rubrique.
+
 ## Conventions
 
 - `<span class="tag fait">Faits</span>` : ce que disent les sources (étiquette masquée à l'affichage).

@@ -2,14 +2,14 @@
 layout: default
 title: "Le dernier conclave"
 permalink: /recit/
-description: "Cinq présidents de parti, un lieu tenu secret, 24 jours avant l'ultimatum. Le récit de la crise budgétaire de l'Arizona."
+description: "Cinq présidents de parti, un huis clos, 24 jours avant l'ultimatum. Le récit de la crise budgétaire de l'Arizona."
 ---
 
 <header class="une">
   <div class="cadre">
     <p class="surtitre">Récit · Belgique · Décembre 2026</p>
     <h1>Le dernier conclave</h1>
-    <p class="chapo">Cinq présidents de parti, un lieu tenu secret, 24 jours avant l'ultimatum. Comment une coalition qui avait trouvé 8 milliards s'est déchirée pour les deux derniers.</p>
+    <p class="chapo">Cinq présidents de parti, un huis clos, 24 jours avant l'ultimatum. Comment une coalition qui avait trouvé 8 milliards s'est déchirée pour les deux derniers.</p>
     <p class="meta">Lecture : 12 minutes · Écrit le 7 décembre 2026, avant l'ouverture du conclave à 14h</p>
   </div>
 </header>
@@ -19,7 +19,7 @@ description: "Cinq présidents de parti, un lieu tenu secret, 24 jours avant l'u
 {: .lettrine}
 Le 16 novembre au soir, sur la VRT, Frank Vandenbroucke ne retient plus rien. Le ministre de la Santé, figure respectée des socialistes flamands, regrette que ses convictions soient « moins prises en compte que celles d'un belgicain ringard ». Il ajoute, pour que personne ne se trompe de cible : « Bouchez pèse beaucoup plus lourd et obtient beaucoup plus que moi »[^vdb]. Deux jours plus tard, Bart De Wever reçoit un à un ses vice-Premiers. Tous, sauf lui[^pm18].
 
-Ce soir-là, la crise budgétaire de l'Arizona cesse d'être une affaire de tableaux. Elle devient une affaire de personnes. Trois semaines plus tard, ce lundi 7 décembre à 14h, les cinq présidents de parti de la coalition s'enferment dans un lieu tenu secret à Bruxelles. Ils ont jusqu'au 31 décembre. Après, De Wever a prévenu : ce sera « la fin de ce gouvernement »[^lav312].
+Ce soir-là, la crise budgétaire de l'Arizona cesse d'être une affaire de tableaux. Elle devient une affaire de personnes. Trois semaines plus tard, ce lundi 7 décembre à 14h, les cinq présidents de parti de la coalition s'enferment au Lambermont, la résidence du Premier ministre à Bruxelles. Ils ont jusqu'au 31 décembre. Après, De Wever a prévenu : ce sera « la fin de ce gouvernement »[^lav312].
 
 <nav class="sommaire" aria-label="Chapitres">
 <strong>Chapitres</strong>

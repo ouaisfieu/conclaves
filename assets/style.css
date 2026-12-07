@@ -209,3 +209,43 @@ th { font-size: .75rem; font-weight: 600; text-transform: uppercase; letter-spac
 .pied ul { list-style: none; margin: 0; padding: 0; }
 .pied li { margin: .15rem 0; }
 .pied a { color: var(--doux); }
+
+/* Notes de bas de page dans les pages de fond */
+.dossier sup { font-size: .65em; line-height: 0; }
+.dossier sup a { text-decoration: none; color: var(--doux); padding: 0 .1em; }
+.dossier .footnotes { border-top: 1px solid var(--ligne); margin-top: 3rem; padding-top: 1rem; }
+.dossier .footnotes ol { padding-left: 1.2rem; }
+
+/* Barres horizontales et colonnes de données */
+.hbarres { display: flex; flex-direction: column; gap: .5rem; margin: .5rem 0; }
+.hbarre { display: grid; grid-template-columns: 7.5rem 1fr 4rem; align-items: center; gap: .8rem; font-size: .88rem; }
+.hbarre .lib { color: var(--encre); }
+.hbarre .piste { height: 14px; background: transparent; position: relative; }
+.hbarre .piste i { display: block; height: 100%; background: #cdc5b8; }
+.hbarre.fort .piste i { background: var(--accent); }
+.hbarre .val { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+.colonnes { display: flex; align-items: flex-end; gap: 4px; height: 180px; border-bottom: 1px solid var(--encre); position: relative; }
+.colonnes .col { flex: 1; background: #cdc5b8; position: relative; min-width: 0; }
+.colonnes .col.fort { background: var(--accent); }
+.colonnes .col b { position: absolute; bottom: 100%; left: 50%; transform: translateX(-50%); font-size: .68rem; font-weight: 600; padding-bottom: 2px; white-space: nowrap; }
+.colonnes-lib { display: flex; gap: 4px; margin-top: .3rem; }
+.colonnes-lib span { flex: 1; text-align: center; font-size: .68rem; color: var(--doux); min-width: 0; }
+.ligne-ref { position: absolute; left: 0; right: 0; border-top: 1px dashed var(--encre); }
+.ligne-ref span { position: absolute; right: 0; top: -1.2rem; font-size: .7rem; color: var(--doux); background: var(--fond); padding-left: .3rem; }
+.scenario { border-top: 1px solid var(--encre); padding: .4rem 0 1rem; margin: 2rem 0; }
+.scenario h2 { margin-top: .6rem; }
+.scenario dl { display: grid; grid-template-columns: 9rem 1fr; gap: .5rem 1.2rem; margin: 1rem 0 0; font-size: .95rem; }
+.scenario dt { font-weight: 600; color: var(--doux); font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; padding-top: .2rem; }
+.scenario dd { margin: 0; }
+@media (max-width: 600px) { .scenario dl { grid-template-columns: 1fr; } .scenario dt { padding-top: .6rem; } }
+.lexique dt { font-family: var(--serif); font-weight: 600; font-size: 1.12rem; margin-top: 1.4rem; }
+.lexique dd { margin: .2rem 0 0; }
+.pour-contre { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 0 2rem; margin: 1.2rem 0; }
+.pour-contre > div { border-top: 1px solid var(--encre); padding-top: .4rem; }
+.pour-contre h3 { margin-top: .4rem; font-size: 1.05rem; }
+
+/* Tableaux Markdown sur mobile : défilement horizontal plutôt que colonnes écrasées */
+@media (max-width: 640px) {
+  .dossier table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .dossier th, .dossier td { min-width: 8.5rem; }
+}
