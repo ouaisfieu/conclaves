@@ -18,7 +18,7 @@ Les cinq présidents siègent, chacun avec un sherpa :
 - Conner Rousseau (Vooruit)
 - Sammy Mahdi (CD&V)
 
-Le lieu, à Bruxelles, n'est pas communiqué et les participants rentrent dormir chez eux ([La Libre, 7/12](https://www.lalibre.be/belgique/politique-belge/2026/12/07/direct-le-conclave-de-la-derniere-chance-debute-ce-lundi-apres-une-nouvelle-mise-en-garde-de-conner-rousseau-je-vais-le-repeter-4YXLZBP3L5CWNL47OOMESQBCIY/)). Le fait que ce soient les présidents, et non le kern des vice-Premiers, qui négocient est en soi inhabituel.
+Le conclave se tient au Lambermont, la résidence du Premier ministre, et les participants rentrent dormir chez eux ([La Libre, 7/12](https://www.lalibre.be/belgique/politique-belge/2026/12/07/direct-le-conclave-de-la-derniere-chance-debute-ce-lundi-apres-une-nouvelle-mise-en-garde-de-conner-rousseau-je-vais-le-repeter-4YXLZBP3L5CWNL47OOMESQBCIY/)). Le fait que ce soient les présidents, et non le kern des vice-Premiers, qui négocient est en soi inhabituel.
 
 ## Points de blocage
 

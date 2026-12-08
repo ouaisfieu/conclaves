@@ -10,7 +10,7 @@ description: "Cinq présidents de parti, un huis clos, 24 jours avant l'ultimatu
     <p class="surtitre">Récit · Belgique · Décembre 2026</p>
     <h1>Le dernier conclave</h1>
     <p class="chapo">Cinq présidents de parti, un huis clos, 24 jours avant l'ultimatum. Comment une coalition qui avait trouvé 8 milliards s'est déchirée pour les deux derniers.</p>
-    <p class="meta">Lecture : 14 minutes · Écrit le 7 décembre 2026 avant l'ouverture du conclave, chapitre VI ajouté le 8 décembre à 9h30</p>
+    <p class="meta">Lecture : 14 minutes · Écrit le 7 décembre 2026 avant l'ouverture du conclave, chapitre VI ajouté le 8 décembre, corrigé à 10h</p>
   </div>
 </header>
 
@@ -119,14 +119,16 @@ L'opposition, elle, a déjà choisi son registre. « Le château de la Star Ac n
 
 ## <span class="num">Chapitre VI</span> Sept heures et demie {#premiere-journee}
 
-Lundi, peu avant 14h, Georges-Louis Bouchez se donne « 100 % » de chances de réussite : personne, dit-il, n'entre en conclave pour ne pas aboutir. Un budget, ajoute-t-il, est « un exercice politique, pas comptable ». Sammy Mahdi, lui, lâche en entrant : « Cela a duré assez longtemps »[^lav712]. Une heure plus tôt, le président du MR a pris le temps d'une conférence de presse pour accueillir Mustapha Akouz, député bruxellois venu du PS. Ce n'est pas un geste de négociateur. C'est un geste de chef de parti, qui rappelle que la campagne ne s'arrête pas aux portes du Lambermont.
+Lundi matin, une dépêche passe presque inaperçue : Maxime Prévot, vice-Premier ministre et figure principale des Engagés, s'envole pour cinq jours en Amérique centrale. Une mission contre le narcotrafic, « programmée de longue date » et confirmée « en concertation avec le Premier ministre ». Il rentrera samedi. D'ici là, son chef de cabinet suit les négociations et il reste « en contact permanent » avec Yvan Verougstraete[^prevot].
 
-La porte se referme. Elle se rouvre vers 21h30, sept heures et demie plus tard. Conner Rousseau sort le premier, sans un mot. Mahdi annonce la reprise le lendemain à 10h : « Rien n'a encore été gagné ou perdu. » Yvan Verougstraete constate qu'il reste « beaucoup de travail ». Les vice-Premiers, eux, n'ont toujours pas été appelés. Ils ne le seront, dit Mahdi, « qu'une fois que le tableau budgétaire sera plus clair »[^bx1812]. Selon les premiers témoignages, l'ambiance était bonne[^21n812].
+Peu avant 14h, les présidents arrivent. Georges-Louis Bouchez : « On doit réussir donc on va tout faire pour. » Il se dit sûr de réussir, mais regrette qu'on rentre dormir chez soi : il aurait voulu qu'on « s'enferme ». Sammy Mahdi : « J'y vais en partant du principe que tout le monde souhaite un accord. » Il demande que « les épaules les plus larges » contribuent, sans viser les pensionnés[^arrivees]. Une heure plus tôt, le président du MR a pris le temps d'une conférence de presse pour accueillir Mustapha Akouz, député bruxellois venu du PS. Ce n'est pas un geste de négociateur. C'est un geste de chef de parti, qui rappelle que la campagne ne s'arrête pas aux portes du Lambermont.
+
+La porte se referme. Elle se rouvre vers 21h30, sept heures et demie plus tard. Conner Rousseau sort le premier, sans un mot. Mahdi annonce la reprise le lendemain à 10h : « Rien n'a encore été gagné ou perdu. » Yvan Verougstraete constate qu'il reste « beaucoup de travail ». Les vice-Premiers, eux, n'ont toujours pas été appelés. Ils ne le seront, dit Mahdi, « qu'une fois que le tableau budgétaire sera plus clair »[^bx1812]. Dans l'après-midi, la VRT décrivait une atmosphère « sereine » et des participants « discrets »[^arrivees].
 
 Rien n'a fuité sur le fond, ni sur l'index, ni sur les millionnaires. Pour un gouvernement dont chaque réunion de novembre avait fini en communiqués assassins, ce silence est en soi une information. Il ne dit pas que l'accord est proche. Il dit que les cinq ont, pour une fois, respecté la règle du huis clos.
 
 <div class="encadre" markdown="1">
-**Notre lecture du premier jour.** Trois signaux, à prendre avec prudence. Rousseau est resté jusqu'au bout et revient : le scénario d'une rupture immédiate s'éloigne. Les vice-Premiers ne sont pas encore à la table : on discute encore des grandes lignes, pas des chiffres. Et personne ne parle : c'est la condition d'un compromis, mais aussi ce qui nous empêche de savoir où il en est. Notre analyse détaillée : [Ce que dit la première journée]({{ '/analyses/premiere-journee/' | relative_url }}).
+**Notre lecture du premier jour.** Trois signaux, à prendre avec prudence. Rousseau est resté jusqu'au bout et revient : le scénario d'une rupture immédiate s'éloigne. Les vice-Premiers ne sont pas encore à la table : on discute encore des grandes lignes, pas des chiffres. Et l'un d'eux, Prévot, ne sera pas disponible avant samedi : personne ne semble attendre une conclusion dans les tout prochains jours. Et personne ne parle : c'est la condition d'un compromis, mais aussi ce qui nous empêche de savoir où il en est. Notre analyse détaillée : [Ce que dit la première journée]({{ '/analyses/premiere-journee/' | relative_url }}).
 </div>
 
 <div class="encadre" markdown="1">
@@ -162,8 +164,8 @@ Les décisions seront suivies [en direct sur l'accueil]({{ '/' | relative_url }}
 [^ll712]: [La Libre, 7/12](https://www.lalibre.be/belgique/politique-belge/2026/12/07/direct-le-conclave-de-la-derniere-chance-debute-ce-lundi-apres-une-nouvelle-mise-en-garde-de-conner-rousseau-je-vais-le-repeter-4YXLZBP3L5CWNL47OOMESQBCIY/).
 [^valise]: [21News, 3/12](https://www.21news.be/bouchez-pret-pour-le-conclave-de-larizona-jai-toujours-ma-petite-valise-qui-est-prete/) et [La Libre, 3/12](https://www.lalibre.be/belgique/politique-belge/2026/12/03/bart-de-wever-sort-un-pied-de-lorniere-politique-mais-le-crash-final-reste-possible-VAJJX6YHARAMZM2PP4V56Q7WXE/).
 
-[^lav712]: [L'Avenir/Belga, 7/12](https://www.lavenir.net/actu/belgique/politique/2026/12/07/crise-gouvernementale-le-conclave-budgetaire-se-deroule-au-lambermont-avec-les-presidents-de-partis-JW4AF7ZOOVEJZPXHD2K542U4KI/).
 [^bx1812]: [BX1/Belga, 8/12](https://bx1.be/categories/news/crise-gouvernementale-la-premiere-reunion-du-conclave-sest-terminee/) et [BRUZZ, 8/12](https://www.bruzz.be/actua/politiek/begrotingsconclaaf-arizona-partijvoorzitters-hervatten-overleg-na-lange-eerste-dag-2026-12-08).
-[^21n812]: [21News, 8/12](https://www.21news.be/il-reste-beaucoup-de-travail-le-conclave-budgetaire-reprend-mardi-a-10-heures/).
+[^prevot]: [L'Avenir/Belga, 7/12, 10h41](https://www.lavenir.net/actu/belgique/politique/2026/12/07/debut-du-conclave-budgetaire-maxime-prevot-absent-cette-semaine-un-voyage-valide-par-bart-de-wever-EIG366XN5BFEXL74LCMBUDTA54/) et [DH/Belga, 7/12](https://www.dhnet.be/actu/belgique/2026/12/07/alors-que-le-conclave-budgetaire-debute-ce-lundi-maxime-prevot-part-en-mission-en-amerique-centrale-YBANIQJ5XBGGZFFE5WS6KFNHXU/).
+[^arrivees]: [La Libre, direct du 7/12](https://www.lalibre.be/belgique/politique-belge/2026/12/07/direct-le-conclave-de-la-derniere-chance-debute-ce-lundi-apres-une-nouvelle-mise-en-garde-de-conner-rousseau-je-vais-le-repeter-4YXLZBP3L5CWNL47OOMESQBCIY/), [BX1, 7/12](https://bx1.be/categories/news/crise-gouvernementale-le-conclave-budgetaire-de-la-derniere-chance-a-lieu-au-lambermont/) et [L'Avenir, 7/12](https://www.lavenir.net/actu/2026/12/07/quand-georges-louis-bouchez-fait-mousser-toute-la-presse-belge-les-francs-borains-continuent-a-jouer-meme-quand-on-est-en-conclave-video-ZLXDA2OLAVH6REV7TLB4KBBZSM/).
 
 </div>

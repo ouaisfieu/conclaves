@@ -13,7 +13,7 @@ chapo: "Le conclave peut finir de plusieurs façons. Plutôt que de jouer aux pr
 </div>
 
 <div class="encadre" markdown="1">
-**Point au 8 décembre, 9h30.** Après la première journée, l'échec rapide (C) paraît moins plausible : le format tient et Rousseau revient. L'accord plancher (B) gagne un peu, faute de temps et de marge. Rien ne bouge pour A et D. Notre raisonnement : [Ce que dit la première journée]({{ '/analyses/premiere-journee/' | relative_url }}).
+**Point au 8 décembre, 10h.** Après la première journée, l'échec rapide (C) paraît moins plausible : le format tient et Rousseau revient. L'accord plancher (B) gagne un peu, faute de temps et de marge. Rien ne bouge pour A et D. Quelle que soit l'issue, elle ne viendra probablement pas avant le week-end : Maxime Prévot, vice-Premier des Engagés, est en Amérique centrale jusqu'au samedi 12 décembre. Notre raisonnement : [Ce que dit la première journée]({{ '/analyses/premiere-journee/' | relative_url }}).
 </div>
 
 <section class="scenario" markdown="1">
