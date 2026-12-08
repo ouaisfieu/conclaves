@@ -8,7 +8,7 @@ description: "Sept heures et demie de huis clos, aucune fuite, une reprise à 10
 chapo: "Sept heures et demie de huis clos, aucune fuite, une reprise le lendemain. Peu de faits, donc beaucoup de place pour l'interprétation. Voici la nôtre, avec ses limites."
 ---
 
-<p class="meta">Écrit le mardi 8 décembre 2026 à 9h30, corrigé et complété à 10h.</p>
+<p class="meta">Écrit le mardi 8 décembre 2026 à 9h30, corrigé et complété à 10h et 10h30.</p>
 
 <div class="encadre prudence" markdown="1">
 **Correction.** La première version de cette page omettait un fait important : l'absence de Maxime Prévot, vice-Premier des Engagés, parti lundi pour cinq jours en Amérique centrale. Notre recherche du matin s'était limitée à quatre médias et à la fin de séance de lundi soir. Nous l'avons élargie (La Libre, DH, L'Avenir, BX1, BRUZZ, Brussels Times, 21News) et revu nos lectures en conséquence. Voir [Nos angles morts]({{ '/analyses/angles-morts/' | relative_url }}).
@@ -57,6 +57,15 @@ Annoncer une prise au PS une heure avant d'entrer en conclave n'a rien à voir a
 
 **Ce qui pourrait nous donner tort.** Le calendrier d'un transfert dépend aussi de la personne qui change de parti. Il est possible que la coïncidence avec le conclave soit fortuite, ou qu'elle ait été choisie seulement pour profiter de la présence des caméras.
 
+## Vu de l'opposition
+
+Les deux oppositions attaquent le conclave sous des angles opposés, et ce contraste dit quelque chose de l'après.
+
+- **À gauche**, Paul Magnette (PS), mardi matin sur Bel RTL : « Rien de ce qu'on a entendu ne va dans le bon sens. » Il se projette déjà vers d'éventuelles élections anticipées en 2027 : « Il n'y a pas de raison d'avoir peur des citoyens », et il viserait la coalition « la plus progressiste possible »[^magnette]. Le 3 décembre, Elio Di Rupo avait pris la défense de Conner Rousseau et dénoncé le manque de volonté de compromis des présidents de parti[^dirupo].
+- **À l'extrême droite**, Tom Van Grieken (Vlaams Belang) dit n'avoir aucune confiance dans des négociations « secrètes » : « België is op », la Belgique est finie[^vg].
+
+<span class="tag analyse">Analyse</span> La gauche francophone critique le contenu et défend, au moins par Di Rupo, le partenaire le plus à gauche de la coalition. Le Vlaams Belang critique la méthode et le pays lui-même. Un échec profiterait d'abord à ceux qui demandent des élections. Cela pèse sur Vooruit, que la gauche francophone ménage, et sur la N-VA, que le Vlaams Belang concurrence directement en Flandre.
+
 ## Ce que nous ne savons pas lire
 
 Rousseau sort le premier, sans un mot. Agacement, consigne de silence, ou simple fatigue ? Les gestes à la sortie d'une réunion sont le matériau préféré du journalisme politique, et c'est aussi l'un des moins fiables. Nous ne tirons rien de ce silence-là, sinon qu'il est cohérent avec la discipline générale de la soirée.
@@ -97,3 +106,6 @@ Ces tendances sont des jugements qualitatifs, pas des probabilités. Le détail 
 [^ll]: [La Libre, direct du 7/12/2026](https://www.lalibre.be/belgique/politique-belge/2026/12/07/direct-le-conclave-de-la-derniere-chance-debute-ce-lundi-apres-une-nouvelle-mise-en-garde-de-conner-rousseau-je-vais-le-repeter-4YXLZBP3L5CWNL47OOMESQBCIY/), qui cite la VRT.
 [^bx1a]: [BX1, 7/12/2026](https://bx1.be/categories/news/crise-gouvernementale-le-conclave-budgetaire-de-la-derniere-chance-a-lieu-au-lambermont/) et [La Libre, direct du 7/12/2026](https://www.lalibre.be/belgique/politique-belge/2026/12/07/direct-le-conclave-de-la-derniere-chance-debute-ce-lundi-apres-une-nouvelle-mise-en-garde-de-conner-rousseau-je-vais-le-repeter-4YXLZBP3L5CWNL47OOMESQBCIY/).
 [^21nsoins]: [21News, 7/12/2026, 23h21](https://www.21news.be/crise-gouvernementale-le-conclave-budgetaire-de-larizona-reprendra-mardi-a-10h00/).
+[^magnette]: [DH, 8/12/2026, d'après Bel RTL](https://www.dhnet.be/actu/belgique/2026/12/08/paul-magnette-critique-a-propos-des-negociations-budgetaires-en-cours-rien-de-ce-quon-a-entendu-ne-va-dans-le-bon-sens-77PRXEU5GZEG3IDVKQ7Q32Y2LA/).
+[^dirupo]: [Business AM, 3/12/2026](https://fr.businessam.be/?p=303949), article réservé aux abonnés dont seul le résumé a pu être lu.
+[^vg]: [V-Nieuws, 7/12/2026](https://www.v-nieuws.be/van-grieken-uit-nul-vertrouwen-in-geheime-onderhandelingen-de-wever-belgie-is-op/) <span class="tag engagee">média d'opinion</span>.

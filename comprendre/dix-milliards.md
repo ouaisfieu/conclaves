@@ -26,11 +26,27 @@ La Belgique dépense chaque année plus qu'elle ne perçoit. En 2026, le défici
   <figcaption>Prévisions d'automne 2026 de la Commission européenne, qui n'intègrent pas de budget fédéral, faute de plan remis le 15 octobre. Source : RTBF, novembre 2026.</figcaption>
 </figure>
 
+Le Comité de monitoring, qui calcule pour le gouvernement, aboutit au même constat sur une période plus longue. Ses projections de juillet 2026, présentées par la Banque nationale, distinguent l'ensemble des pouvoirs publics et l'« Entité I », c'est-à-dire le fédéral et la sécurité sociale, qui porte l'essentiel de la dérive.
+
+<figure class="graphe">
+  <p class="g-titre">Comité de monitoring, juillet 2026</p>
+  <p class="g-phrase">C'est le fédéral et la sécurité sociale qui creusent le déficit</p>
+  <div class="table-wrap" markdown="1">
+
+| Solde, % du PIB | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 | 2031 |
+|---|---|---|---|---|---|---|---|
+| Ensemble des pouvoirs publics | −5,1 | −5,1 | −5,1 | −5,4 | −5,8 | −6,1 | −6,2 |
+| Entité I (fédéral et sécurité sociale) | −3,7 | −3,9 | −4,4 | −4,8 | −5,2 | −5,4 | −5,7 |
+
+  </div>
+  <figcaption>À politique inchangée. Source : <a href="https://www.nbb.be/doc/ts/enterprise/education/seminar_teachers_2026/presentation_4_patrick_bisciari.pdf">Banque nationale, présentation de P. Bisciari, 14/10/2026</a>. L'actualisation du 2 décembre porte l'effort requis à 8,4 milliards ; son détail n'a pas pu être consulté.</figcaption>
+</figure>
+
 Trois forces poussent le déficit vers le haut :
 
 - **Les intérêts.** La dette coûtait environ 10 milliards d'intérêts par an en 2025. Plus de 18 milliards sont attendus en 2029. Chaque dégradation par une agence de notation peut renchérir le coût.
 - **Le vieillissement.** Pensions et soins de santé progressent plus vite que l'économie.
-- **La défense.** Pour atteindre 2 % du PIB, la Belgique a augmenté fortement ses dépenses militaires, et l'OTAN vise désormais 3,5 % d'ici 2035.
+- **La défense.** Pour atteindre 2 % du PIB, la Belgique a augmenté fortement ses dépenses militaires, et l'OTAN vise désormais 3,5 % d'ici 2035. Les 45 avions F-35 coûteront au total 20 milliards d'euros, selon le ministre Theo Francken ([Business AM, 7/12](https://fr.businessam.be/de-wever-entame-une-reunion-budgetaire-cruciale-avec-les-presidents-de-partis-sans-accord-le-gouvernement-federal-belge-tombera/)).
 
 ## La règle européenne
 

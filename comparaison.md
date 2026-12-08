@@ -84,7 +84,7 @@ Le dernier accord budgétaire abouti date du 24 novembre 2025, pour le budget 20
 | Dimension | Accord de novembre 2025 | Conclave de décembre 2026 (état au 7/12) |
 |---|---|---|
 | **Effort visé d'ici 2029** | 9,2 milliards € | 10 milliards € (8,4 requis par le Comité de monitoring ; 13 à 14 évoqués par CD&V et Les Engagés) |
-| **Indexation** | Maintenue, mais gelée en 2026 et 2028 au-delà de 4.000 € bruts (salaires) et 2.000 € bruts (allocations) : 800 millions pour l'État | Nouvelle économie de 1,1 milliard proposée, réduite à 500 millions ; Vooruit plafonne à 400 millions |
+| **Indexation** | Maintenue, mais plafonnée lors de deux indexations (septembre 2026 pour les allocations et la fonction publique, janvier 2027 pour la CP 200, puis 2028) : environ 880 millions pour l'État | Nouvelle économie de 1,1 milliard proposée, réduite à 500 millions ; Vooruit plafonne à 400 millions |
 | **TVA** | Pas de hausse générale ; hausses ciblées (hôtels, camping, take away, abonnements, pesticides) : 1,3 milliard | Hausse générale de 21 à 22 % étudiée puis abandonnée en octobre (environ 2 milliards nets perdus) ; retour à des hausses ciblées |
 | **Épaules les plus larges** | 2,1 milliards, dont 912 millions sur les grands patrimoines ; taxe comptes-titres doublée à 0,3 % ; sociétés de management de 15 à 18 % | Nouvelle contribution des millionnaires exigée par Vooruit : 600 millions (N-VA) contre 1,1 milliard (Vooruit) |
 | **Santé** | Norme de croissance réduite, 427 millions préservés | Plus de 3 milliards d'efforts évoqués ; Vooruit refuse toute nouvelle coupe |
