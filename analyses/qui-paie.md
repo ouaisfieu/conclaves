@@ -52,6 +52,17 @@ C'est la lecture de la FEB et d'une partie du MR. Les taxes nouvelles, le coût 
 
 <p id="n-ptb" class="sources-tableau">* Chiffre avancé par Raoul Hedebouw (PTB) sur La Première, le 8 septembre 2026, rapporté par la <a href="https://www.rtbf.be/article/taxe-des-millionnaires-je-veux-qu-ils-contribuent-assene-raoul-hedebouw-le-president-du-ptb-11781601">RTBF</a>. C'est la position d'un parti, non vérifiée ici. Le PTB chiffre sa propre taxe des millionnaires à 7 ou 8 milliards.</p>
 
+## Deux diagnostics à partir des mêmes chiffres
+
+<span class="tag analyse">Analyse</span>
+
+Patronat et syndicats citent tous deux la Banque nationale, pour des conclusions opposées.
+
+- **La FEB** <span class="tag engagee">organisation patronale</span> : les recettes publiques étaient de 49 % du PIB en 2000 et le sont toujours, tandis que les dépenses hors intérêts sont passées de 42 % à 52 %. Le problème serait donc du côté des dépenses ([Pieter Timmermans, FEB, novembre 2026](https://www.vbo-feb.be/nl/opinies/it-takes-three-to-tango/)).
+- **Les syndicats** <span class="tag engagee">organisations syndicales</span> : ils refusent toute atteinte à l'index et défendent une fiscalité plus lourde sur les grands patrimoines. Un « plan B » de la FGTB, qui s'appuierait sur un avertissement de la Banque nationale sur le recul des recettes, nous a été signalé, mais nous n'avons pas pu le consulter.
+
+Les deux lectures ne sont pas forcément incompatibles. Des recettes stables en part du PIB peuvent cacher des baisses d'impôts compensées par d'autres hausses, et des dépenses en hausse peuvent venir surtout du vieillissement, que personne ne propose de supprimer. Le choix entre ces lectures est politique, pas statistique.
+
 ## Ce que personne ne sait encore mesurer
 
 <div class="encadre" markdown="1">

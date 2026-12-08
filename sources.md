@@ -98,6 +98,37 @@ Pages consultées le 7 décembre 2026.
 - [Business AM : inflation de novembre 2026](https://fr.businessam.be/?p=302388)
 - Statbel (inflation), Eurostat (dette), Bureau fédéral du Plan (indice-pivot), Comité de monitoring, Commission européenne, via les articles ci-dessus.
 
+## Vérification d'un document transmis le 8 décembre {#verification-8-decembre}
+
+Le 8 décembre, l'auteur du site nous a transmis une synthèse de l'état du conclave à 10h, rédigée à partir de 68 sources. Nous l'avons traitée comme de la matière à vérifier, pas comme une source. Ce que nous en avons retenu figure dans les pages concernées, avec la source d'origine. Le reste est classé ci-dessous.
+
+<div class="table-wrap" markdown="1">
+
+| Affirmation du document | Résultat de notre vérification |
+|---|---|
+| Douzièmes provisoires pour janvier-mars 2027 approuvés en commission ; troisième année de suite ; « première belge » selon Alexia Bertrand | **Confirmé** (BX1, 1/12) |
+| Accord budgétaire de 9,2 milliards le 24 novembre 2025 | **Confirmé** (DH, 24/11/2025) |
+| Projections du Comité de monitoring de juillet 2026 (déficit, Entité I) | **Confirmé** (présentation de la Banque nationale, 14/10/2026) |
+| Indexation « en centimes » déjà appliquée en 2026 et prévue en 2028 | **Confirmé et précisé** : septembre 2026 pour les allocations et la fonction publique, janvier 2027 pour la CP 200, puis 2028 (RTBF, 28/11) |
+| Pistes : un jour de congé en moins pour les fonctionnaires, jours fériés du week-end non compensés | **Confirmé comme piste** (21News, 13/11 ; DH, 15/11), maintien actuel inconnu |
+| Déficit autour de 4 % du PIB en 2029 même avec un accord, selon ING ; F-35 à 20 milliards selon Francken | **Confirmé** (Business AM, 7/12) |
+| Chiffres de la FEB (recettes stables à 49 %, dépenses hors intérêts de 42 à 52 % du PIB) | **Confirmé** (FEB). Les « 25 régimes de vacances » cités n'ont pas été retrouvés |
+| Van Grieken : « zéro confiance » | **Confirmé** (V-Nieuws, 7/12) |
+| Di Rupo défend Rousseau | **Confirmé par le titre et le résumé** (Business AM, 3/12), article réservé aux abonnés |
+| « Rien ne va dans le bon sens », attribué à « l'opposition » le 7 décembre | **Inexact** : c'est Paul Magnette, le 8 décembre, sur Bel RTL (DH) |
+| Avertissement sur les marchés financiers attribué à Valerie Van Peel | **Non confirmé** : la source citée l'attribue à Bart De Wever |
+| Bouchez : consensus sur 8 à 9 milliards | **Rapporté, pas cité** par Business AM (5/12). Le 3 décembre, Bouchez parlait de 7 à 8 milliards « quasi approuvés » |
+| Vooruit aurait proposé une taxe à 0,3 % | **Non confirmé** : 0,30 % est le taux actuel de la taxe sur les comptes-titres |
+| Budget 2027 de la Fédération Wallonie-Bruxelles conclu « début décembre » | **Inexact** : l'accord date du 9 octobre 2026 (BX1) |
+| Vlaams Belang prêt à gouverner sans poser l'indépendance comme condition | **Titre seulement** (Business AM, 7/12), non intégré |
+| Croissance, inflation et chômage belges des prévisions de la Commission du 17 novembre | **Non vérifié** : la page de la Commission n'était pas accessible. Seuls les chiffres européens (croissance de 1,4 %) ont été confirmés |
+| « Plan B » de la FGTB, budget wallon, ajustement bruxellois, 11 F-35 supplémentaires | **Non vérifié** : sources inaccessibles ou partisanes (site du MR pour le budget wallon) |
+| Interpellation de De Wever par Paul Magnette à la Chambre | **Non vérifié** |
+
+</div>
+
+Le document lui-même omettait l'absence de Maxime Prévot, et deux de ses sources sont des sites de l'auteur (Jeux de pouvoir et Marasme, sur ouaisfieu.github.io) <span class="tag engagee">liées à l'auteur</span>. Les faits qui ne reposaient que sur elles ont été recoupés ailleurs avant d'être repris.
+
 ## À propos de ce site
 
 Ce site est une synthèse. Il distingue les faits rapportés par les sources (<span class="tag fait">Faits</span>) des interprétations (<span class="tag analyse">Analyse</span>). Une erreur ou une source manquante ? Le code et le contenu sont sur [GitHub](https://github.com/ouaisfieu/conclaves).

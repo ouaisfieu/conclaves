@@ -77,9 +77,8 @@ Le pivot a été dépassé en décembre 2025 et en juin 2026. En novembre, l'ind
 | Formule | Ce que c'est | Exemple |
 |---|---|---|
 | **Saut d'index** | On supprime une indexation entière, pour tout le monde. La perte est définitive. | Gouvernement Michel, 2015 |
-| **Gel partiel** | On n'indexe pas la partie des revenus au-dessus d'un seuil. | Accord Arizona de novembre 2025 : pas d'indexation au-delà de 4.000 € bruts (salaires) et 2.000 € bruts (allocations), en 2026 et 2028[^accord25] |
+| **Indexation plafonnée**, dite « index en centimes » (*centenindex*) | On indexe pleinement les revenus jusqu'à un seuil, et moins au-delà. | Accord Arizona du 24 novembre 2025, deux applications prévues : allocations, pensions et fonction publique en septembre 2026 ; salaires de la commission paritaire 200 en janvier 2027, où la part au-delà de 4.000 € bruts perd 2 points d'indexation ; nouvelle application en janvier 2028[^accord25][^plafond] |
 | **Report** | On décale l'indexation de quelques mois. L'économie est réelle pendant le report. | Pistes de septembre 2026 : 3 à 5 mois pour la fonction publique[^rtbf1110] |
-| **Index en centimes** (*centenindex*) | Une indexation en montant fixe plutôt qu'en pourcentage, qui protège mieux les bas revenus que les hauts. | Débattue en 2026 |
 
 </div>
 
@@ -94,6 +93,7 @@ L'économiste gantois Gert Peersman a montré qu'un même geste peut avoir un ef
 <p id="n-donnees" class="sources-tableau">* Les séries mensuelles viennent du site indexsalaire.be, qui compile les publications de Statbel. Les valeurs de septembre à novembre concordent avec celles citées par la presse ; les autres n'ont pas été recoupées une à une.</p>
 
 [^bfp]: [Paris Match/Belga, 1/12/2026](https://www.parismatch.be/actualites/economie/2026/12/01/lindice-pivot-probablement-depasse-en-decembre-et-en-mars-une-double-indexation-des-salaires-attendue-en-2027-pour-de-nombreux-belges-IU6AIPVVXJEDPM7T3CZTZC4N6I/), qui cite le Bureau fédéral du Plan.
+[^plafond]: [RTBF, 28/11/2026](https://www.rtbf.be/article/environ-4-4-d-indexation-automatique-en-janvier-comment-l-indexation-plafonnee-s-appliquera-a-votre-salaire-11822159) : environ 4,4 % d'indexation en janvier 2027 pour la CP 200, mais 2,4 % seulement sur la part du salaire au-delà de 4.000 € bruts. Pour un salaire de 5.000 €, environ 20 € bruts de hausse en moins par mois (exemple de SD Worx). L'accord de 2025 en attendait 883 millions ([DH, 24/11/2025](https://www.dhnet.be/actu/belgique/2025/11/24/tva-ciblee-indexation-limitee-calcul-de-pension-voici-la-liste-des-mesures-budgetaires-de-larizona-XIST32BTJZHZJLUZM3KDEB3TQ4/)).
 [^accord25]: [BX1, 24/11/2025](https://bx1.be/categories/news/budget-federal-le-gouvernement-federal-a-conclu-un-accord/) et [Business AM, 24/11/2025](https://fr.businessam.be/belgique-parvient-a-un-accord-budgetaire-hausses-dimpots-ciblees-mesures-dausterite-et-maintien-de-lindexation-des-salaires/).
 [^rtbf1110]: [RTBF, 11/10/2026](https://www.rtbf.be/article/tva-soins-de-sante-indexation-croissance-ces-pistes-budgetaires-qui-tetanisent-l-arizona-11798403).
 [^peersman]: Gert Peersman (UGent), cité par [21News, 30/4/2026](https://www.21news.be/nl/peersman-centenindex-is-permanente-belastingverhoging-op-arbeid/). Voir aussi sa note [« Automatische loonindexatie »](https://users.ugent.be/~gpeersma/gert_files/popular/Automatische%20loonindexatie.pdf).

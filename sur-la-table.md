@@ -39,6 +39,11 @@ Sources : [La Libre, 6/12](https://lalibre.be/belgique/politique-belge/2026/12/0
 
 Le sort de chacun de ces dossiers est suivi sur la page [l'accueil en direct]({{ '/' | relative_url }}).
 
+## Ce qu'un accord changerait, et ne changerait pas
+
+- **Le déficit resterait élevé.** Même avec un accord, des analystes d'ING estiment que le déficit ne reviendrait qu'à environ 4 % du PIB en 2029 ([Business AM, 7/12](https://fr.businessam.be/de-wever-entame-une-reunion-budgetaire-cruciale-avec-les-presidents-de-partis-sans-accord-le-gouvernement-federal-belge-tombera/)), au-dessus des 3 % de la règle européenne.
+- **Les douzièmes provisoires sont déjà votés en commission** pour janvier à mars 2027. C'est la troisième année de suite que la Belgique commence l'année sans budget. Alexia Bertrand (Anders), ancienne secrétaire d'État au Budget : « Encore une première belge, dont nous ne pouvons être fiers » ([BX1, 1/12](https://bx1.be/categories/news/la-premiere-tranche-de-douziemes-provisoires-pour-2027-adoptee-en-commission/)).
+
 ## Mesures déjà discutées dans le paquet
 
 Ces pistes figuraient dans les rounds d'octobre et novembre. Leur sort final dépend du conclave.
@@ -46,6 +51,8 @@ Ces pistes figuraient dans les rounds d'octobre et novembre. Leur sort final dé
 - **Recettes :** doublement de la taxe sur les comptes-titres, taxe sur les plus-values, taxation des actions nominatives cotées (sensible pour le MR), hausses ciblées de TVA, pistes sur les sociétés de management. Environ 2 milliards de recettes nouvelles étaient évoqués ; le MR dénonçait plus de 3 milliards.
 - **Sécurité sociale :** plus de 800 millions d'économies sur les malades de longue durée, limite de deux ans pour les indemnités en cas de burn-out (rejetée par Vooruit), limitation de la norme de croissance des soins de santé (plus de 3 milliards selon [L'Avenir, 2/11](https://www.lavenir.net/actu/belgique/politique/2026/11/02/la-demission-de-bart-de-wever-mise-en-suspens-par-le-roi-pourquoi-larizona-na-pas-encore-pousse-son-dernier-soupir-U2YWRIR2TZF6PHZYFSOC2GM62U/)).
 - **Indexation :** gel de l'indexation de certaines dépenses et allocations ; selon Prévot, il ne visait que les allocations.
+- **Jours de congé :** supprimer un jour de congé des fonctionnaires et ne plus compenser, dans le privé, un jour férié tombant un week-end. « Plusieurs centaines de millions » selon de premiers calculs, piste non décidée ([21News, 13/11](https://www.21news.be/budget-federal-de-wever-envisage-de-supprimer-un-jour-de-conge-pour-renflouer-les-caisses-le-kern-face-a-un-week-end-decisif/)). Ann Vermorgen (CSC) : « On regarde à nouveau ce que l'on peut retirer au travailleur ordinaire » ([DH/Belga, 15/11](https://www.dhnet.be/actu/belgique/2026/11/15/crise-gouvernementale-un-point-sur-la-table-fait-bondir-un-syndicat-on-regarde-a-nouveau-ce-que-lon-peut-retirer-au-travailleur-ordinaire-TILCWRGF4RGHFB7LIOP3IH6GYI/)). Son maintien dans le tableau actuel n'est pas connu.
+- **Taxe sur les comptes-titres :** elle frappe aujourd'hui à 0,30 % les comptes de plus d'un million, compte par compte. Les pistes : abaisser le seuil à 750.000 € et additionner les comptes d'un même contribuable ([Connect-ed, 3/12](https://connect-ed.be/nieuws/wordt-de-effectentaks-de-nieuwe-miljonairstaks-vanaf-eur750-000)). C'est cette adaptation, plus qu'un impôt sur la fortune au sens strict, qui est sur la table.
 - **Divers :** réduction de l'avantage fiscal des footballeurs professionnels (70 millions selon Les Engagés, refusée par le MR), baisse de TVA sur les constructions neuves (critiquée par Vooruit), baisse du salaire des ministres.
 - **Flexi-jobs :** le MR veut interdire le cumul avec l'incapacité de travail ; Vandenbroucke veut le permettre six mois avec l'accord du médecin-conseil ([L'Avenir, 20/11](https://www.lavenir.net/actu/belgique/politique/2026/11/20/crise-budgetaire-la-n-va-et-vooruit-renouent-le-contact-mais-bart-de-wever-laisse-encore-vandenbroucke-dans-lattente-OHQ7LQBN4RCAXH64PZYERDKVWM/)).
 
