@@ -4,7 +4,7 @@ title: "Ce que dit la première journée"
 permalink: /analyses/premiere-journee/
 rubrique: Analyses
 rubrique_url: /analyses/
-description: "Sept heures et demie de huis clos, aucune fuite, une reprise à 10h : ce que l'on peut lire de la première journée du conclave, et ce que l'on ne peut pas en lire."
+description: "Sept heures et demie de huis clos, aucune fuite, une reprise le lendemain : ce que l'on peut lire de la première journée du conclave, et ce que l'on ne peut pas en lire."
 chapo: "Sept heures et demie de huis clos, aucune fuite, une reprise le lendemain. Peu de faits, donc beaucoup de place pour l'interprétation. Voici la nôtre, avec ses limites."
 ---
 
