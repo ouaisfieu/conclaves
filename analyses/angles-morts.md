@@ -41,3 +41,10 @@ chapo: "Un site sur une crise politique n'est jamais neutre. Voici, aussi honnê
 ## Comment nous corriger
 
 Une erreur, une source manquante, un point de vue absent ? Le site est public et modifiable sur [GitHub](https://github.com/ouaisfieu/conclaves). Chaque correction est datée dans l'historique.
+
+## Corrections
+
+<dl class="lexique">
+<dt>8 décembre 2026, 10h</dt>
+<dd>La mise à jour de 9h30 omettait l'absence de Maxime Prévot, vice-Premier des Engagés, parti le 7 décembre pour cinq jours en Amérique centrale. Elle reposait sur une recherche trop étroite : quatre médias, et surtout les dépêches de fin de soirée. Nous avons élargi la recherche et ajouté ce fait au direct, au récit, aux personnages, aux scénarios et à <a href="{{ '/analyses/premiere-journee/' | relative_url }}">l'analyse de la première journée</a>. Nous avons aussi remplacé deux citations que nous avions mises entre guillemets alors que la source les paraphrasait (Bouchez, « 100 % » et « exercice politique, pas comptable »). Leçon retenue : avant chaque mise à jour, chercher l'actualité de chacun des acteurs, pas seulement celle de la réunion.</dd>
+</dl>
