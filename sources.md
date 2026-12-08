@@ -129,6 +129,37 @@ Le 8 décembre, l'auteur du site nous a transmis une synthèse de l'état du con
 
 Le document lui-même omettait l'absence de Maxime Prévot, et deux de ses sources sont des sites de l'auteur (Jeux de pouvoir et Marasme, sur ouaisfieu.github.io) <span class="tag engagee">liées à l'auteur</span>. Les faits qui ne reposaient que sur elles ont été recoupés ailleurs avant d'être repris.
 
+## Vérification d'un second document, 8 décembre {#verification-medias}
+
+Un second document transmis le même jour analysait la couverture médiatique du conclave. Ce qui a été confirmé est repris dans [Comment les médias racontent le conclave]({{ '/analyses/medias/' | relative_url }}).
+
+<div class="table-wrap" markdown="1">
+
+| Affirmation du document | Résultat de notre vérification |
+|---|---|
+| Reprise du 8 décembre décalée de 10h à 11h | **Confirmé** (BX1, 8/12, 10h15) |
+| Éditoriaux du 4/12 (Le Soir, DH, L'Écho, Gazet van Antwerpen, Het Nieuwsblad), du 7/12 (La Libre, Sudinfo, De Morgen, HLN) et commentaire de la BRF | **Confirmé** via les revues de presse de la BRF. Nuances : HLN parle d'un bateau qui « prend l'eau », pas d'un « apéritif » ; le « Schmierentheater » de Het Nieuwsblad date bien du 1/12 |
+| Fusion IPM–Rossel commentée par Le Soir, La Libre et L'Écho | **Partiellement** : la revue de presse de la BRF ne cite que La Libre |
+| Pascal Delwit : « l'amorce d'une possible sortie de crise » | **Confirmé, mais daté du 30 novembre**, pas de l'ouverture du conclave |
+| De Gucht publie son numéro de téléphone le 4/12 | **Confirmé** (Business AM), sur la VRT |
+| Chiffres de Radio Plus (Cour des comptes, Agence de la dette) | **Confirmés tels que rapportés** par l'article, signé Philippe Lawson (L-Post) et non Patrick Henry. Documents d'origine non consultés |
+| Magnette : changer de cap ou retour aux urnes | **Confirmé** (21News, 8/12) |
+| FGTB, « sourde oreille », 7/12 | **Confirmé** (Syndicats Magazine) |
+| PTB : « vol de l'indexation » | **Confirmé, mais l'article date de mars 2026**, pas de décembre |
+| Brussels Times : méthode du conclave en janvier 2025 et février 2026 | **Confirmé** ; en février 2026, il s'agissait de *former* le gouvernement bruxellois |
+| EU Insider : Sägesser, 541 jours | **Confirmé** (« managed piece of political theatre ») |
+| EU Insider : S&P le 24/10, Scope le 6/11 | **Non trouvé** sur la page citée (S&P figure ailleurs sur ce site, voir le contexte) |
+| Global Banking & Finance : erreur « budget 2024 » | **Confirmé** |
+| AFP : grève et manifestation, gaz lacrymogène | **Confirmé, mais daté du 23 novembre** |
+| EY Daily : crise néerlandaise d'« une journée » | **Inexact** : « cinq jours environ » |
+| Élections espagnoles du 29/11 et Vox | **Confirmé** par plusieurs médias |
+| Verlinden, évasion de Haren, Vlaams Belang à la une du 8/12 | **Confirmé** (BRF) |
+| Déficit 2025 de 5,8 % « selon ouaisfieu » | **Faux** : ce site n'a jamais donné ce chiffre |
+| Ce site présenté comme un « suivi citoyen indépendant » | **Inexact** : le site est lié à l'auteur, voir ci-dessus |
+| Parlons Politique, Le Quotidien, Dosya Haber, The Bulletin, émissions de la VRT | **Non vérifié**, non repris |
+
+</div>
+
 ## À propos de ce site
 
 Ce site est une synthèse. Il distingue les faits rapportés par les sources (<span class="tag fait">Faits</span>) des interprétations (<span class="tag analyse">Analyse</span>). Une erreur ou une source manquante ? Le code et le contenu sont sur [GitHub](https://github.com/ouaisfieu/conclaves).

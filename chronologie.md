@@ -12,7 +12,7 @@ Les événements les plus récents sont en haut.
 
 | Date | Événement |
 |---|---|
-| **8 décembre** | Reprise du conclave à 10h au Lambermont ; les vice-Premiers ne sont pas encore appelés, et Maxime Prévot (Les Engagés) est en Amérique centrale jusqu'au 12 décembre |
+| **8 décembre** | Reprise du conclave au Lambermont, décalée de 10h à 11h ; les vice-Premiers ne sont pas encore appelés, et Maxime Prévot (Les Engagés) est en Amérique centrale jusqu'au 12 décembre |
 | **7 décembre** | Ouverture du conclave des cinq présidents à 14h au Lambermont. Première séance de 7h30, terminée vers 21h30 sans avancée annoncée ; Rousseau part le premier sans commentaire |
 | 3 décembre | Réunion au 16 rue de la Loi sans accord : Vooruit, MR et Les Engagés rejettent la base de De Wever. Le CD&V et Les Engagés réclament un conclave, que De Wever annonce à la Chambre. Vooruit semble refuser, puis confirme sa présence. Démission annoncée en cas d'échec au 31 décembre |
 | 2 décembre | Nouveau rapport du Comité de monitoring : 8,4 milliards requis, objectif de 10 milliards maintenu ; nouvelle note de De Wever |
