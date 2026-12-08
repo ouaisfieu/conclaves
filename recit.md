@@ -10,7 +10,7 @@ description: "Cinq présidents de parti, un huis clos, 24 jours avant l'ultimatu
     <p class="surtitre">Récit · Belgique · Décembre 2026</p>
     <h1>Le dernier conclave</h1>
     <p class="chapo">Cinq présidents de parti, un huis clos, 24 jours avant l'ultimatum. Comment une coalition qui avait trouvé 8 milliards s'est déchirée pour les deux derniers.</p>
-    <p class="meta">Lecture : 12 minutes · Écrit le 7 décembre 2026, avant l'ouverture du conclave à 14h</p>
+    <p class="meta">Lecture : 14 minutes · Écrit le 7 décembre 2026 avant l'ouverture du conclave, chapitre VI ajouté le 8 décembre à 9h30</p>
   </div>
 </header>
 
@@ -29,6 +29,7 @@ Ce soir-là, la crise budgétaire de l'Arizona cesse d'être une affaire de tabl
 <li><a href="#bromance">La bromance brisée</a></li>
 <li><a href="#inflation">Le prix de l'inflation</a></li>
 <li><a href="#porte-close">Porte close</a></li>
+<li><a href="#premiere-journee">Sept heures et demie</a></li>
 </ol>
 </nav>
 
@@ -116,6 +117,18 @@ L'essentiel du chemin est fait : 7 à 8 milliards seraient « quasi approuvés �
 
 L'opposition, elle, a déjà choisi son registre. « Le château de la Star Ac n'est plus disponible », ironise Sarah Schlitz (Ecolo). Un député d'Anders parle de « shitshow »[^lav312]. Frédéric De Gucht dénonce un « conclave, sans que ce soit un conclave »[^ll712].
 
+## <span class="num">Chapitre VI</span> Sept heures et demie {#premiere-journee}
+
+Lundi, peu avant 14h, Georges-Louis Bouchez se donne « 100 % » de chances de réussite : personne, dit-il, n'entre en conclave pour ne pas aboutir. Un budget, ajoute-t-il, est « un exercice politique, pas comptable ». Sammy Mahdi, lui, lâche en entrant : « Cela a duré assez longtemps »[^lav712]. Une heure plus tôt, le président du MR a pris le temps d'une conférence de presse pour accueillir Mustapha Akouz, député bruxellois venu du PS. Ce n'est pas un geste de négociateur. C'est un geste de chef de parti, qui rappelle que la campagne ne s'arrête pas aux portes du Lambermont.
+
+La porte se referme. Elle se rouvre vers 21h30, sept heures et demie plus tard. Conner Rousseau sort le premier, sans un mot. Mahdi annonce la reprise le lendemain à 10h : « Rien n'a encore été gagné ou perdu. » Yvan Verougstraete constate qu'il reste « beaucoup de travail ». Les vice-Premiers, eux, n'ont toujours pas été appelés. Ils ne le seront, dit Mahdi, « qu'une fois que le tableau budgétaire sera plus clair »[^bx1812]. Selon les premiers témoignages, l'ambiance était bonne[^21n812].
+
+Rien n'a fuité sur le fond, ni sur l'index, ni sur les millionnaires. Pour un gouvernement dont chaque réunion de novembre avait fini en communiqués assassins, ce silence est en soi une information. Il ne dit pas que l'accord est proche. Il dit que les cinq ont, pour une fois, respecté la règle du huis clos.
+
+<div class="encadre" markdown="1">
+**Notre lecture du premier jour.** Trois signaux, à prendre avec prudence. Rousseau est resté jusqu'au bout et revient : le scénario d'une rupture immédiate s'éloigne. Les vice-Premiers ne sont pas encore à la table : on discute encore des grandes lignes, pas des chiffres. Et personne ne parle : c'est la condition d'un compromis, mais aussi ce qui nous empêche de savoir où il en est. Notre analyse détaillée : [Ce que dit la première journée]({{ '/analyses/premiere-journee/' | relative_url }}).
+</div>
+
 <div class="encadre" markdown="1">
 **Ce qu'il faudra regarder.** L'arbitrage entre l'index et les millionnaires. L'endroit où seront trouvés les 600 à 700 millions manquants, dans les subsides aux entreprises ou dans la santé. Le sort de la marge au-delà de 8,4 milliards, que le CD&V et Les Engagés voudraient dépenser. La réaction des syndicats, qui ont défilé le 23 novembre, et de la FEB. Et, de toute façon, une entrée en 2027 sous douzièmes provisoires.
 
@@ -123,7 +136,7 @@ Les décisions seront suivies [en direct sur l'accueil]({{ '/' | relative_url }}
 </div>
 
 <div class="encadre prudence" markdown="1">
-**Comment ce récit a été écrit.** Il s'appuie sur la presse belge consultée le 7 décembre 2026, citée en notes. Les confidences non attribuées sont signalées comme telles : elles disent l'ambiance, mais servent aussi souvent à affaiblir un adversaire. Plusieurs articles flamands n'étaient pas accessibles en entier. Une partie du contexte vient de documents de l'auteur du site. [Sources et méthode]({{ '/sources/' | relative_url }}).
+**Comment ce récit a été écrit.** Il s'appuie sur la presse belge consultée les 7 et 8 décembre 2026, citée en notes. Les confidences non attribuées sont signalées comme telles : elles disent l'ambiance, mais servent aussi souvent à affaiblir un adversaire. Plusieurs articles flamands n'étaient pas accessibles en entier. Une partie du contexte vient de documents de l'auteur du site. [Sources et méthode]({{ '/sources/' | relative_url }}).
 </div>
 
 [^vdb]: Propos tenus sur la VRT le 16 novembre 2026, rapportés par [21News, 17/11](https://www.21news.be/rien-ne-va-plus-dans-larizona-vandenbroucke-traite-bouchez-de-belgicain-ringard/). En néerlandais : « oubollige belgicist ».
@@ -148,5 +161,9 @@ Les décisions seront suivies [en direct sur l'accueil]({{ '/' | relative_url }}
 [^ll612]: [La Libre, 6/12](https://lalibre.be/belgique/politique-belge/2026/12/06/si-je-tombe-le-gouvernement-tombera-aussi-affirme-conner-rousseau-N3NDGXCOAJDVRLNXL3IOTNQMPA).
 [^ll712]: [La Libre, 7/12](https://www.lalibre.be/belgique/politique-belge/2026/12/07/direct-le-conclave-de-la-derniere-chance-debute-ce-lundi-apres-une-nouvelle-mise-en-garde-de-conner-rousseau-je-vais-le-repeter-4YXLZBP3L5CWNL47OOMESQBCIY/).
 [^valise]: [21News, 3/12](https://www.21news.be/bouchez-pret-pour-le-conclave-de-larizona-jai-toujours-ma-petite-valise-qui-est-prete/) et [La Libre, 3/12](https://www.lalibre.be/belgique/politique-belge/2026/12/03/bart-de-wever-sort-un-pied-de-lorniere-politique-mais-le-crash-final-reste-possible-VAJJX6YHARAMZM2PP4V56Q7WXE/).
+
+[^lav712]: [L'Avenir/Belga, 7/12](https://www.lavenir.net/actu/belgique/politique/2026/12/07/crise-gouvernementale-le-conclave-budgetaire-se-deroule-au-lambermont-avec-les-presidents-de-partis-JW4AF7ZOOVEJZPXHD2K542U4KI/).
+[^bx1812]: [BX1/Belga, 8/12](https://bx1.be/categories/news/crise-gouvernementale-la-premiere-reunion-du-conclave-sest-terminee/) et [BRUZZ, 8/12](https://www.bruzz.be/actua/politiek/begrotingsconclaaf-arizona-partijvoorzitters-hervatten-overleg-na-lange-eerste-dag-2026-12-08).
+[^21n812]: [21News, 8/12](https://www.21news.be/il-reste-beaucoup-de-travail-le-conclave-budgetaire-reprend-mardi-a-10-heures/).
 
 </div>

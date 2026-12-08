@@ -46,6 +46,9 @@ comprendre:
     resume: "De « Arizona » à « Entité I », les mots de la crise expliqués simplement."
 
 analyses:
+  - titre: "Ce que dit la première journée"
+    url: /analyses/premiere-journee/
+    resume: "Sept heures et demie de huis clos sans fuite : notre lecture du 7 décembre, ses limites, et ce qu'il faut regarder mardi."
   - titre: "Qui paie ?"
     url: /analyses/qui-paie/
     resume: "Ménages, malades, allocataires, patrimoines, entreprises : la répartition de l'effort, et ce qu'on ne sait pas mesurer."
