@@ -2,8 +2,8 @@
 layout: dossier
 title: La chronologie
 permalink: /chronologie/
-description: "De l'engagement de juillet 2026 à l'ouverture du conclave du 7 décembre."
-chapo: "De l'engagement de juillet à la porte close du 7 décembre, les étapes de la crise. Les plus récentes en haut."
+description: "De l'engagement de juillet 2026 au conclave des 7 et 8 décembre."
+chapo: "De l'engagement de juillet au conclave de décembre, les étapes de la crise. Les plus récentes en haut."
 ---
 
 Les événements les plus récents sont en haut. 
@@ -12,7 +12,8 @@ Les événements les plus récents sont en haut.
 
 | Date | Événement |
 |---|---|
-| **7 décembre** | Ouverture du conclave des cinq présidents à 14h, sans nuit sur place ; arbitrage des grands blocs puis ligne par ligne, les vice-Premiers interviennent en fin de parcours |
+| **8 décembre** | Reprise du conclave à 10h au Lambermont ; les vice-Premiers ne sont pas encore appelés |
+| **7 décembre** | Ouverture du conclave des cinq présidents à 14h au Lambermont. Première séance de 7h30, terminée vers 21h30 sans avancée annoncée ; Rousseau part le premier sans commentaire |
 | 3 décembre | Réunion au 16 rue de la Loi sans accord : Vooruit, MR et Les Engagés rejettent la base de De Wever. Le CD&V et Les Engagés réclament un conclave, que De Wever annonce à la Chambre. Vooruit semble refuser, puis confirme sa présence. Démission annoncée en cas d'échec au 31 décembre |
 | 2 décembre | Nouveau rapport du Comité de monitoring : 8,4 milliards requis, objectif de 10 milliards maintenu ; nouvelle note de De Wever |
 | 1er décembre ¹ | La commission Finances de la Chambre approuve les douzièmes provisoires pour janvier-mars 2027. Les Engagés écartent l'offre d'Anders de remplacer Vooruit (majorité de 76 sièges sur 150) |

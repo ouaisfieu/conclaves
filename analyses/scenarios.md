@@ -12,6 +12,10 @@ chapo: "Le conclave peut finir de plusieurs façons. Plutôt que de jouer aux pr
 **Méthode.** Ces scénarios sont des constructions, pas des prévisions. Nous ne leur attribuons pas de probabilité chiffrée, que rien ne permettrait d'étayer. Pour chacun, nous indiquons les signaux qui le rendraient plus ou moins plausible. Ils seront mis à jour au fil du conclave, sur la page [En direct]({{ '/' | relative_url }}).
 </div>
 
+<div class="encadre" markdown="1">
+**Point au 8 décembre, 9h30.** Après la première journée, l'échec rapide (C) paraît moins plausible : le format tient et Rousseau revient. L'accord plancher (B) gagne un peu, faute de temps et de marge. Rien ne bouge pour A et D. Notre raisonnement : [Ce que dit la première journée]({{ '/analyses/premiere-journee/' | relative_url }}).
+</div>
+
 <section class="scenario" markdown="1">
 <p class="surtitre">Scénario A</p>
 
