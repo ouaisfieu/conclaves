@@ -39,7 +39,7 @@ dossiers:
     source: ""
 
   - nom: Précompte mobilier
-    au_depart: "Piste de 30 à 33 % sur certains revenus d'un patrimoine investi de plus d'un million."
+    au_depart: "Passage de 30 à 33 %, mais trois variantes circulent : au-delà de 20.000 € ou de 25.000 € de revenus mobiliers par an, ou pour les patrimoines de plus d'un million. Aucune n'est confirmée."
     statut: ouvert
     decision: ""
     source: ""
@@ -62,6 +62,9 @@ dossiers:
 #    quoi: "Les présidents se séparent sans accord, reprise mardi à 10h."
 #    source: "https://..."
 journal:
+  - quand: "9 décembre, 6h"
+    quoi: "HLN révèle que le gouvernement compte déjà sur 400 millions d'un accord des partenaires sociaux sur l'index qui n'existe pas encore. Le Groupe des Dix a échoué le 30 novembre ; il a en principe jusqu'à la fin de l'année."
+    source: "https://www.nieuwskoppen.be/2026/12/09/hoe-regering-rekent-op-400-miljoen-euro-uit-indexdeal-die-nog-niet-bestaat-en-er-mogelijk-ook-niet-komt/"
   - quand: "9 décembre, après-midi · prévu"
     quoi: "Troisième journée du conclave. Selon des membres du gouvernement, un accord pourrait venir d'ici la fin du week-end ou le début de la semaine prochaine, sans échéance officielle."
     source: "https://www.lalibre.be/dernieres-depeches/2026/12/08/crise-gouvernementale-les-discussions-du-jour-se-sont-terminees-en-debut-de-soiree-5JUKVI6IJ5GIHEVMOZIKOEBYHY/"
@@ -75,7 +78,7 @@ journal:
     quoi: "Reprise du conclave au Lambermont, décalée de 10h à 11h. Aucun président ne fait de commentaire à son arrivée. Les vice-Premiers n'y viendront « qu'une fois que le tableau budgétaire sera plus clair » (Mahdi). Celui des Engagés, Maxime Prévot, est en Amérique centrale jusqu'à samedi."
     source: "https://bx1.be/categories/news/crise-gouvernementale-la-reunion-avec-les-presidents-de-partis-debutera-a-11h00/"
   - quand: "8 décembre, matin"
-    quoi: "Paul Magnette (PS) sur Bel RTL : « Rien de ce qu'on a entendu ne va dans le bon sens. » Il somme la majorité de « changer de cap », sinon de retourner aux urnes : « Il n'y a pas de raison d'avoir peur des citoyens. »"
+    quoi: "Paul Magnette (PS) sur Bel RTL : « Rien de ce qu'on a entendu ne va dans le bon sens. » Il somme la majorité de « changer de cap », sinon de retourner aux urnes : « Il n'y a pas de raison d'avoir peur des citoyens. » En cas d'élections, il viserait la coalition « la plus progressiste possible »."
     source: "https://www.dhnet.be/actu/belgique/2026/12/08/paul-magnette-critique-a-propos-des-negociations-budgetaires-en-cours-rien-de-ce-quon-a-entendu-ne-va-dans-le-bon-sens-77PRXEU5GZEG3IDVKQ7Q32Y2LA/"
   - quand: "7 décembre"
     quoi: "Tom Van Grieken (Vlaams Belang) dit n'avoir aucune confiance dans des négociations « secrètes » : « België is op » (la Belgique est finie)."
@@ -96,7 +99,7 @@ journal:
     quoi: "Bouchez : « Le plus important pour nous, c'est la relance de l'économie du pays. » Rousseau, dans Het Nieuwsblad : « Nous n'allons pas économiser 1,1 milliard sur l'index… Mais nous restons à la table. »"
     source: "https://www.21news.be/larizona-entre-en-conclave-bouchez-fixe-sa-priorite-la-relance-de-leconomie-du-pays/"
   - quand: "7 décembre, 12h15"
-    quoi: "Coup d'éclat avant l'entrée en conclave : Georges-Louis Bouchez présente Mustapha Akouz, député bruxellois qui quitte le PS pour le MR."
+    quoi: "Coup d'éclat avant l'entrée en conclave : Georges-Louis Bouchez présente Mustapha Akouz, député bruxellois et ancien président du CPAS d'Anderlecht, qui quitte le PS pour le MR."
     source: "https://www.lalibre.be/belgique/politique-belge/2026/12/07/direct-le-conclave-de-la-derniere-chance-debute-ce-lundi-apres-une-nouvelle-mise-en-garde-de-conner-rousseau-je-vais-le-repeter-4YXLZBP3L5CWNL47OOMESQBCIY/"
   - quand: "7 décembre, 10h41"
     quoi: "Le vice-Premier Maxime Prévot (Les Engagés) part cinq jours en Amérique centrale, d'abord au Costa Rica, pour une mission contre le narcotrafic. Voyage « programmé de longue date », confirmé « en concertation avec le Premier ministre ». Son chef de cabinet suit les négociations."

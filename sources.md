@@ -176,6 +176,34 @@ Pour la mise à jour du 9 décembre à 9h, nous avons cherché en français et e
 
 **Sources inaccessibles à nos outils :** le direct de la VRT (bloqué), les articles complets de De Standaard, De Tijd et HLN (accès payant ou bloqué), Knack, Le Vif et Trends (erreur d'accès), Le Soir (chapô seulement). Leur contenu ne nous est connu que lorsqu'un autre média le cite.
 
+## Vérification de deux documents transmis le 9 décembre {#verification-9-decembre}
+
+L'auteur du site nous a transmis deux synthèses, l'une sur les 48 dernières heures du conclave, l'autre sur sa couverture médiatique. Nous avons vérifié leurs affirmations principales à la source.
+
+| Affirmation | Statut |
+|---|---|
+| Le gouvernement compte sur 400 millions d'un accord social sur l'index qui n'existe pas encore (HLN, 9/12) | **Confirmé** par le résumé de l'article. Intégré |
+| Le Groupe des Dix n'a que « moins d'une semaine » pour conclure | **Non confirmé** : P-Magazine inaccessible. Selon Belga, l'échéance de principe est la fin de l'année |
+| Recours de la CSC, de la FGTB et de SYNOVA devant la Cour constitutionnelle et l'OIT, le 1er décembre | **Confirmé** (communiqué de la CSC). Il vise la loi-programme du 30 mai 2026 |
+| 70.000 manifestants le 23 novembre | **Confirmé** comme chiffre syndical (Syndicats Magazine) |
+| Dette fédérale nette en hausse de plus de 5 milliards en novembre | **Confirmé** : +5,15 milliards (Belga) |
+| Commission : déficit de 5,2 % (2026) à 5,5 % (2027), dette de 111,2 % à 115,8 % (2028) | **Confirmé** (VRT, 17/11). La Commission prévoit aussi 5,7 % de déficit en 2028 |
+| La FEB : recettes à 49 % du PIB depuis 2000, dépenses hors intérêts de 42 à 52 % | **Non vérifié** : la page de la FEB consultée ne contient pas ces chiffres |
+| Onze F-35 supplémentaires, 776 millions questionnés par l'Inspection des finances | **Confirmé** (Belga, Business AM, 1/12) |
+| Magnette vise la coalition « la plus progressiste possible » en cas d'élections | **Confirmé** (DH d'après Bel RTL) |
+| Barbara Pas : la scission n'est plus un préalable pour gouverner | **Confirmé**, propos rapportés indirectement (Business AM d'après *De Zondag*) |
+| Le co-président d'Ecolo dénonce « l'obsession budgétaire » lundi 7 décembre | **Inexact** : l'interview sur BX1 date du 2 novembre |
+| Précompte mobilier de 30 à 33 % sur les portefeuilles de plus d'un million | **Incomplet** : trois variantes circulent (20.000 €, 25.000 € de revenus, ou patrimoine d'un million). Aucune n'est confirmée. Notre propre page reprenait une seule variante : corrigé |
+| Douzièmes provisoires approuvés en commission le 2 décembre | **Inexact** : le 1er décembre (BX1) |
+| Bouchez : accord sur 8 à 9 milliards | **Confirmé** comme propos rapporté (Business AM) |
+| Knack : 7 à 8 milliards « quasi approuvés » ; une majorité de 76 sièges avec Anders | **Non vérifié** : Knack inaccessible |
+| « Snuffelronde », bon d'État attribué à Jambon par P-Magazine | **Non vérifié à la source** (P-Magazine inaccessible). Le bon à 15 % est confirmé par De Tijd et Belga |
+| Revue de presse de la BRF du 9/12 sans mention du conclave | **Confirmé** |
+| La couverture internationale s'arrête aux dépêches Reuters du 5 au 7 décembre | **Plausible, non vérifiable** : une absence ne se prouve pas |
+| Akouz, « ancien président du CPAS d'Anderlecht » plutôt que « député bruxellois » | **Les deux** : Belga emploie les deux termes. Nous avons complété notre description |
+
+**Circularité.** Les deux documents citent ce site pour plusieurs chiffres : le plafond de 500 millions, les 400 millions de Vooruit, les 600 millions contre 1,1 milliard pour les millionnaires, les 13 à 14 milliards, le « dossier rouge », le « 0 / 5 tranchés », le retour de Prévot. Ces mentions ne confirment rien. Le retour de Prévot le 12 décembre est confirmé indépendamment par Belga. Un des documents nous attribue aussi l'effort minimal de 8,4 milliards : il vient du Comité de monitoring, pas de nous.
+
 ## À propos de ce site
 
 Ce site est une synthèse. Il distingue les faits rapportés par les sources (<span class="tag fait">Faits</span>) des interprétations (<span class="tag analyse">Analyse</span>). Une erreur ou une source manquante ? Le code et le contenu sont sur [GitHub](https://github.com/ouaisfieu/conclaves).
