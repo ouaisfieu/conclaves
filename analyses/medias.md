@@ -8,7 +8,7 @@ description: "Éditoriaux flamands, francophones et germanophones, presse spéci
 chapo: "La plupart d'entre nous ne voient le conclave qu'à travers les médias. Leurs mots, leurs métaphores et leurs silences façonnent ce que l'on croit savoir de la crise. Voici comment elle est racontée, au 8 décembre."
 ---
 
-<p class="meta">Écrit le 8 décembre 2026 vers 11h. Une partie de cette page s'appuie sur les revues de presse de la BRF, la radio-télévision germanophone, qui résument chaque jour les éditoriaux belges. Nous n'avons pas lu les éditoriaux eux-mêmes, souvent réservés aux abonnés. Les citations qui en viennent sont donc traduites de résumés en allemand : elles donnent le sens, pas le mot exact.</p>
+<p class="meta">Écrit le 8 décembre 2026 vers 11h, complété le 9 décembre à 10h. Une partie de cette page s'appuie sur les revues de presse de la BRF, la radio-télévision germanophone, qui résument chaque jour les éditoriaux belges. Nous n'avons pas lu les éditoriaux eux-mêmes, souvent réservés aux abonnés. Les citations qui en viennent sont donc traduites de résumés en allemand : elles donnent le sens, pas le mot exact.</p>
 
 ## Une lassitude partagée
 
@@ -73,6 +73,17 @@ Plusieurs sources moins visibles déplacent la question des 1 ou 2 milliards en 
 
 <span class="tag analyse">Analyse</span> Vue de l'étranger, la crise reste un épisode belge récurrent, suivi par pics (démission, grève, ultimatum) plutôt qu'au jour le jour. Elle ne deviendrait une affaire européenne qu'en cas de chute du gouvernement ou de tension sur la dette.
 
+## Au matin du 9 décembre
+
+<span class="tag fait">Faits</span>
+
+- **La presse flamande prend le relais technique.** Faute de fuites, De Morgen publie à 3h une analyse du tableau du Premier ministre, « des fonctionnaires aux soins de santé »[^dm09], et HLN, à 6h, l'histoire des 400 millions attendus d'un accord sur l'index qui n'existe pas encore[^hln09]. Nous n'avons lu que leurs titres et résumés.
+- **Le conclave disparaît des éditoriaux.** La revue de presse de la BRF du 9 décembre ne le mentionne pas. Six quotidiens commentent l'élection d'un ministre-président AfD en Saxe-Anhalt, HLN l'évasion de Haren et la ministre Verlinden, La DH l'état des routes[^brf0912].
+- **L'opposition occupe le terrain.** Paul Magnette (PS) se dit prêt à des élections, pour une coalition « la plus progressiste possible »[^mag]. Barbara Pas (Vlaams Belang) affirme, dans *De Zondag*, que la scission du pays n'est plus une condition préalable pour gouverner au fédéral[^vb].
+- **Les syndicats parlent à leur base.** Un éditorial de *Syndicats Magazine*, le 7 décembre, rappelle les 70.000 manifestants du 23 novembre[^syn].
+
+<span class="tag analyse">Analyse</span> Le silence du Lambermont ne vide pas l'espace médiatique, il le déplace : vers les chiffres, chez les quotidiens flamands, et vers d'autres crises dans les éditoriaux. Un accord ou une rupture le ramènera au centre.
+
 ## Ce que cette couverture laisse dans l'ombre
 
 - **Les personnes concernées.** Allocataires, malades de longue durée, fonctionnaires ou ménages modestes parlent peu. Ils sont surtout cités sous forme de chiffres.
@@ -91,6 +102,12 @@ Nous ne comptons donc jamais une citation de ce site comme une confirmation. Et 
 [^brf0412]: [BRF, revue de presse du 4/12/2026](https://brf.be/meinung/presseschau/2130953/), en allemand.
 [^brf0712]: [BRF, revue de presse du 7/12/2026](https://brf.be/meinung/presseschau/2131612/), en allemand.
 [^brf0812]: [BRF, revue de presse du 8/12/2026](https://brf.be/meinung/presseschau/2131826/), en allemand.
+[^dm09]: Titre de De Morgen du 9/12/2026, 3h, connu par [Nieuwskoppen](https://www.nieuwskoppen.be/2026/12/09/van-de-ambtenaren-tot-de-zorg-de-begrotingstabel-van-premier-de-wever-doorgelicht/). Article non consulté.
+[^hln09]: Résumé de l'article de HLN du 9/12/2026, 6h, sur [Nieuwskoppen](https://www.nieuwskoppen.be/2026/12/09/hoe-regering-rekent-op-400-miljoen-euro-uit-indexdeal-die-nog-niet-bestaat-en-er-mogelijk-ook-niet-komt/).
+[^brf0912]: [BRF, revue de presse du 9/12/2026](https://brf.be/meinung/presseschau/2132075/), en allemand.
+[^mag]: [DH, 8/12/2026, d'après Bel RTL](https://www.dhnet.be/actu/belgique/2026/12/08/paul-magnette-critique-a-propos-des-negociations-budgetaires-en-cours-rien-de-ce-quon-a-entendu-ne-va-dans-le-bon-sens-77PRXEU5GZEG3IDVKQ7Q32Y2LA/).
+[^vb]: [Business AM, 7/12/2026](https://fr.businessam.be/le-vlaams-belang-est-pret-a-rejoindre-le-gouvernement-federal-belge/), d'après *De Zondag*. Propos rapportés indirectement.
+[^syn]: [Syndicats Magazine, 7/12/2026](https://syndicatsmagazine.be/urgence-long-cri-et-sourde-oreille/) <span class="tag engagee">média syndical</span>.
 [^brfkom]: [BRF, commentaire de Kay Wagner, 4/12/2026](https://brf.be/meinung/kommentar/2131117/).
 [^degucht]: [Business AM, 4/12/2026](https://fr.businessam.be/frederic-de-gucht-anders-furieux-face-a-limpasse-budgetaire-communique-son-numero-de-telephone-et-recoit-immediatement-des-dizaines-dappels/). L'article donne des chiffres incohérents : « dizaines » dans le titre, « centaines » dans le chapeau, 76 appels manqués dans le texte.
 [^radioplus]: [Radio Plus, 28/11/2026](https://radio-plus.be/infos/arizona-le-budget-qui-ne-se-fait-pas-et-les-mesures-qui-ne-se-voient-pas-mx0ryt2g/), d'après L-Post.

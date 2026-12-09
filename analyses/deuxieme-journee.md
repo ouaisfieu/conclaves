@@ -5,10 +5,10 @@ permalink: /analyses/deuxieme-journee/
 rubrique: Analyses
 rubrique_url: /analyses/
 description: "Onze « briques » passées en revue, un bon d'État à 15 %, une facture européenne qui s'annonce : notre lecture du 8 décembre, ses limites, et ce qu'il faut regarder mercredi."
-chapo: "Une journée plus courte, toujours sans fuite sur les chiffres. Mais trois éléments nouveaux sont sortis : une méthode, une idée fiscale et un second front européen. Voici ce que nous en lisons, et ce que nous ne pouvons pas en lire."
+chapo: "Une journée plus courte, toujours sans fuite sur les chiffres. Mais plusieurs éléments nouveaux sont sortis : une méthode, une idée fiscale, un second front européen, et un pari sur les partenaires sociaux. Voici ce que nous en lisons, et ce que nous ne pouvons pas en lire."
 ---
 
-<p class="meta">Écrit le mercredi 9 décembre 2026 à 9h, avant la reprise.</p>
+<p class="meta">Écrit le mercredi 9 décembre 2026 à 9h, avant la reprise, complété à 10h (lecture 5).</p>
 
 ## Ce que l'on sait
 
@@ -23,7 +23,7 @@ chapo: "Une journée plus courte, toujours sans fuite sur les chiffres. Mais tro
 - En parallèle, le Premier ministre avait déclaré le 25 novembre que le compromis du président du Conseil européen sur le budget 2028-2034 de l'Union augmenterait la contribution belge d'environ 35 %, soit **environ 1,5 milliard par an**. Le sommet européen qui doit en décider se tient les 17 et 18 décembre[^ue].
 - Sur les marchés, le taux belge à dix ans atteignait 4,33 % le 1er décembre, avec un écart de plus d'un point sur l'Allemagne[^taux]. L'Agence de la dette prévoit d'emprunter 64,7 milliards en 2027, 4,3 milliards de plus qu'en 2026[^dette].
 
-## Quatre lectures
+## Cinq lectures
 
 <span class="tag analyse">Analyse</span>
 
@@ -49,6 +49,12 @@ C'est notre lecture : aucun participant au conclave n'a publiquement fait le lie
 
 Prévot rentre samedi. Les vice-Premiers sont attendus en fin de semaine. Le sommet européen tombe le 17. L'espoir d'un accord « d'ici le week-end ou en début de semaine prochaine » colle à ce calendrier. Il laisse aussi peu de marge : si rien n'est conclu avant le 17, le Premier ministre partira au sommet sans budget.
 
+### 5. Les 400 millions d'un accord qui n'existe pas
+
+Mercredi à 6h, HLN révèle que le gouvernement a déjà fixé ce que doit rapporter un accord des partenaires sociaux sur l'index : 400 millions. C'est le chiffre que Vooruit est prêt à accepter, à condition qu'il vienne des syndicats et des patrons, pas du gouvernement[^hln]. Or le Groupe des Dix, qui réunit les deux camps, s'est séparé sans accord le 30 novembre. Il a en principe jusqu'à la fin de l'année[^g10].
+
+Notre lecture : une partie de la solution au nœud de l'index est sortie du Lambermont pour être confiée à d'autres. Cela permet à chacun de sauver la face, Vooruit en ne touchant pas lui-même à l'index, la N-VA et le MR en inscrivant une économie. Mais la ligne repose sur un pari. Si le Groupe des Dix échoue, la question revient au gouvernement, peut-être après l'accord budgétaire. Les syndicats ont par ailleurs saisi la Cour constitutionnelle et l'OIT, le 1er décembre, contre le plafonnement de l'index déjà voté en mai[^csc]. Un accord avec eux sur une nouvelle économie n'en paraît pas plus facile.
+
 ## Où en sont les scénarios
 
 <span class="tag analyse">Analyse</span>
@@ -73,6 +79,7 @@ Ces tendances sont des jugements qualitatifs, pas des probabilités. Le détail 
 - **Une première fuite chiffrée** sur l'index, les millionnaires ou le bon d'État.
 - **La réaction des syndicats et des banques** au bon à 15 %, s'il se confirme.
 - **La ministre de la Justice Annelies Verlinden**, attendue en commission ce mercredi après l'inculpation de son chef de cabinet adjoint. Une crise de ce côté pèserait sur l'ambiance de la majorité[^verlinden].
+- **Les syndicats et les patrons.** Une réunion du Groupe des Dix, ou une réaction à l'article de HLN, dirait si la piste des 400 millions est vivante.
 - **Un mot du Premier ministre sur le budget européen**, qui dirait s'il compte l'intégrer à l'accord.
 
 <div class="encadre prudence" markdown="1">
@@ -87,3 +94,6 @@ Ces tendances sont des jugements qualitatifs, pas des probabilités. Le détail 
 [^taux]: [DH/Belga, 1/12/2026](https://www.dhnet.be/dernieres-depeches/2026/12/01/une-crainte-inflationniste-fait-monter-les-taux-dinteret-notamment-en-belgique-Z67J7223VRCMLOC5ELVBM6C4CE/).
 [^dette]: [DH/Belga, 4/12/2026](https://www.dhnet.be/dernieres-depeches/2026/12/04/budget-federal-lagence-de-la-dette-prevoit-demprunter-plus-de-64-milliards-deuros-en-2027-JXG6TZYBTFDH3PQPCIOBJ3MF3Q/).
 [^verlinden]: [BRF, 8/12/2026](https://brf.be/national/2131825/).
+[^hln]: Article de HLN du 9/12/2026, 6h, connu par [son résumé sur Nieuwskoppen](https://www.nieuwskoppen.be/2026/12/09/hoe-regering-rekent-op-400-miljoen-euro-uit-indexdeal-die-nog-niet-bestaat-en-er-mogelijk-ook-niet-komt/). Article complet non consulté.
+[^g10]: [DH/Belga, 30/11/2026](https://www.dhnet.be/dernieres-depeches/2026/11/30/le-groupe-des-dix-nest-pas-parvenu-a-un-accord-sur-la-reforme-des-salaires-27DMNF5YLRHCXKGCDTPTDQUQOE/).
+[^csc]: [CSC, communiqué du 1/12/2026](https://www.lacsc.be/page-dactualites/2026/12/01/indexation-plafonnee--les-syndicats-saisissent-la-cour-constitutionnelle-et-l-oit). Le recours, porté par la CSC, la FGTB et SYNOVA avec trois associations, vise la loi-programme du 30 mai 2026.

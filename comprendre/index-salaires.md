@@ -88,6 +88,7 @@ L'économiste gantois Gert Peersman a montré qu'un même geste peut avoir un ef
 
 - **Le détail des 1,1 milliard ou des 400 millions.** Les sources ne disent pas quelle formule (gel, report, plafond) chaque camp a en tête, ni qui serait touché. Or la même somme peut peser sur tous les allocataires, ou seulement sur les revenus élevés.
 - **L'effet par ménage.** Aucune source consultée ne chiffre la perte moyenne par ménage des propositions de décembre. Nous ne l'avons pas inventée.
+- **Le sort des 400 millions « sociaux ».** Selon HLN (9/12), le gouvernement compte sur 400 millions d'un accord des partenaires sociaux sur l'index, qui n'existe pas encore. Personne ne sait quelle forme il prendrait. Les syndicats contestent déjà le plafonnement voté en mai devant la Cour constitutionnelle et l'OIT ([CSC, 1/12](https://www.lacsc.be/page-dactualites/2026/12/01/indexation-plafonnee--les-syndicats-saisissent-la-cour-constitutionnelle-et-l-oit)).
 - **L'effet sur la consommation et la croissance.** Moins d'index, c'est moins de dépenses publiques, mais aussi moins de consommation. Les effets de retour ne sont pas chiffrés dans les sources disponibles.
 
 <p id="n-donnees" class="sources-tableau">* Les séries mensuelles viennent du site indexsalaire.be, qui compile les publications de Statbel. Les valeurs de septembre à novembre concordent avec celles citées par la presse ; les autres n'ont pas été recoupées une à une.</p>
