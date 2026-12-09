@@ -10,7 +10,7 @@ description: "Cinq présidents de parti, un huis clos, 24 jours avant l'ultimatu
     <p class="surtitre">Récit · Belgique · Décembre 2026</p>
     <h1>Le dernier conclave</h1>
     <p class="chapo">Cinq présidents de parti, un huis clos, 24 jours avant l'ultimatum. Comment une coalition qui avait trouvé 8 milliards s'est déchirée pour les deux derniers.</p>
-    <p class="meta">Lecture : 14 minutes · Écrit le 7 décembre 2026 avant l'ouverture du conclave, chapitre VI ajouté le 8 décembre, corrigé à 10h</p>
+    <p class="meta">Lecture : 14 minutes · Écrit le 7 décembre 2026 avant l'ouverture du conclave, chapitre VI ajouté le 8 décembre, chapitre VII le 9 décembre</p>
   </div>
 </header>
 
@@ -30,6 +30,7 @@ Ce soir-là, la crise budgétaire de l'Arizona cesse d'être une affaire de tabl
 <li><a href="#inflation">Le prix de l'inflation</a></li>
 <li><a href="#porte-close">Porte close</a></li>
 <li><a href="#premiere-journee">Sept heures et demie</a></li>
+<li><a href="#onze-briques">Onze briques</a></li>
 </ol>
 </nav>
 
@@ -131,6 +132,18 @@ Rien n'a fuité sur le fond, ni sur l'index, ni sur les millionnaires. Pour un g
 **Notre lecture du premier jour.** Trois signaux, à prendre avec prudence. Rousseau est resté jusqu'au bout et revient : le scénario d'une rupture immédiate s'éloigne. Les vice-Premiers ne sont pas encore à la table : on discute encore des grandes lignes, pas des chiffres. Et l'un d'eux, Prévot, ne sera pas disponible avant samedi : personne ne semble attendre une conclusion dans les tout prochains jours. Et personne ne parle : c'est la condition d'un compromis, mais aussi ce qui nous empêche de savoir où il en est. Notre analyse détaillée : [Ce que dit la première journée]({{ '/analyses/premiere-journee/' | relative_url }}).
 </div>
 
+## <span class="num">Chapitre VII</span> Onze briques {#onze-briques}
+
+Mardi, 11h. Personne ne parle en arrivant. La consigne de silence tient toujours[^sud812].
+
+On sait seulement comment on travaille. Les propositions du Premier ministre sont découpées en onze « briques », que les présidents passent en revue une à une, ligne par ligne[^fin812]. Le soir, De Standaard titre que De Wever « n'aborde pas encore les discussions les plus délicates »[^ds812]. L'index et les millionnaires attendent.
+
+Une seule piste filtre dans l'après-midi, et elle ne vient pas des cinq partis : un nouveau bon d'État, avec un précompte mobilier réduit à 15 % au lieu de 30 %. En 2023, le « bon Van Peteghem », du nom du ministre des Finances CD&V de l'époque, avait attiré 22 milliards d'euros d'épargne. Celui-ci est déjà surnommé « bon Jambon », du nom de l'actuel ministre des Finances N-VA. L'idée est présentée comme un outil d'urgence contre une nouvelle hausse des taux[^bon].
+
+Vers 18h40, Conner Rousseau sort le premier, sans commentaire, comme la veille. Dix minutes plus tard, Mahdi, puis Bouchez. Reprise mercredi, « vraisemblablement dans l'après-midi ». Les vice-Premiers sont attendus en fin de semaine. Dans l'entourage du gouvernement, certains parlent déjà d'un accord « d'ici la fin du week-end ou le début de la semaine prochaine »[^fin812].
+
+Un autre calendrier pèse sur celui du Lambermont. Le 17 décembre s'ouvre à Bruxelles le sommet européen qui doit fixer le budget de l'Union pour 2028-2034. Selon De Wever, le compromis sur la table augmenterait la contribution belge d'environ 1,5 milliard d'euros par an[^ue]. Le Premier ministre négocie donc deux budgets à la fois, et le second peut défaire une partie du premier.
+
 <div class="encadre" markdown="1">
 **Ce qu'il faudra regarder.** L'arbitrage entre l'index et les millionnaires. L'endroit où seront trouvés les 600 à 700 millions manquants, dans les subsides aux entreprises ou dans la santé. Le sort de la marge au-delà de 8,4 milliards, que le CD&V et Les Engagés voudraient dépenser. La réaction des syndicats, qui ont défilé le 23 novembre, et de la FEB. Et, de toute façon, une entrée en 2027 sous douzièmes provisoires.
 
@@ -138,7 +151,7 @@ Les décisions seront suivies [en direct sur l'accueil]({{ '/' | relative_url }}
 </div>
 
 <div class="encadre prudence" markdown="1">
-**Comment ce récit a été écrit.** Il s'appuie sur la presse belge consultée les 7 et 8 décembre 2026, citée en notes. Les confidences non attribuées sont signalées comme telles : elles disent l'ambiance, mais servent aussi souvent à affaiblir un adversaire. Plusieurs articles flamands n'étaient pas accessibles en entier. Une partie du contexte vient de documents de l'auteur du site. [Sources et méthode]({{ '/sources/' | relative_url }}).
+**Comment ce récit a été écrit.** Il s'appuie sur la presse belge consultée du 7 au 9 décembre 2026, citée en notes. Les confidences non attribuées sont signalées comme telles : elles disent l'ambiance, mais servent aussi souvent à affaiblir un adversaire. Plusieurs articles flamands n'étaient pas accessibles en entier. Une partie du contexte vient de documents de l'auteur du site. [Sources et méthode]({{ '/sources/' | relative_url }}).
 </div>
 
 [^vdb]: Propos tenus sur la VRT le 16 novembre 2026, rapportés par [21News, 17/11](https://www.21news.be/rien-ne-va-plus-dans-larizona-vandenbroucke-traite-bouchez-de-belgicain-ringard/). En néerlandais : « oubollige belgicist ».
@@ -167,5 +180,10 @@ Les décisions seront suivies [en direct sur l'accueil]({{ '/' | relative_url }}
 [^bx1812]: [BX1/Belga, 8/12](https://bx1.be/categories/news/crise-gouvernementale-la-premiere-reunion-du-conclave-sest-terminee/) et [BRUZZ, 8/12](https://www.bruzz.be/actua/politiek/begrotingsconclaaf-arizona-partijvoorzitters-hervatten-overleg-na-lange-eerste-dag-2026-12-08).
 [^prevot]: [L'Avenir/Belga, 7/12, 10h41](https://www.lavenir.net/actu/belgique/politique/2026/12/07/debut-du-conclave-budgetaire-maxime-prevot-absent-cette-semaine-un-voyage-valide-par-bart-de-wever-EIG366XN5BFEXL74LCMBUDTA54/) et [DH/Belga, 7/12](https://www.dhnet.be/actu/belgique/2026/12/07/alors-que-le-conclave-budgetaire-debute-ce-lundi-maxime-prevot-part-en-mission-en-amerique-centrale-YBANIQJ5XBGGZFFE5WS6KFNHXU/).
 [^arrivees]: [La Libre, direct du 7/12](https://www.lalibre.be/belgique/politique-belge/2026/12/07/direct-le-conclave-de-la-derniere-chance-debute-ce-lundi-apres-une-nouvelle-mise-en-garde-de-conner-rousseau-je-vais-le-repeter-4YXLZBP3L5CWNL47OOMESQBCIY/), [BX1, 7/12](https://bx1.be/categories/news/crise-gouvernementale-le-conclave-budgetaire-de-la-derniere-chance-a-lieu-au-lambermont/) et [L'Avenir, 7/12](https://www.lavenir.net/actu/2026/12/07/quand-georges-louis-bouchez-fait-mousser-toute-la-presse-belge-les-francs-borains-continuent-a-jouer-meme-quand-on-est-en-conclave-video-ZLXDA2OLAVH6REV7TLB4KBBZSM/).
+[^sud812]: [Sudinfo/Belga, 8/12, 10h27](https://www.sudinfo.be/id1237639/article/2026-12-08/conclave-budgetaire-la-reunion-avec-les-presidents-de-partis-debute-personne-na).
+[^fin812]: [BX1, 8/12, 19h55](https://bx1.be/categories/news/budget-federal-les-negociations-ont-pris-fin-et-reprendront-ce-mercredi/), [La Libre/Belga, 8/12, 20h34](https://www.lalibre.be/dernieres-depeches/2026/12/08/crise-gouvernementale-les-discussions-du-jour-se-sont-terminees-en-debut-de-soiree-5JUKVI6IJ5GIHEVMOZIKOEBYHY/) et [21News, 8/12](https://www.21news.be/les-negociations-budgetaires-federales-marquent-une-pause-jusqua-mercredi/).
+[^ds812]: Titre de De Standaard du 8/12, connu par [un agrégateur](https://newsagentdata.com/news/a/1317036663-de-wever-snijdt-de-delicaatste-begrotingsdiscussies-nog). Article non consulté.
+[^bon]: [La Libre/Belga, 8/12, 15h34](https://www.lalibre.be/dernieres-depeches/2026/12/08/crise-gouvernementale-le-gouvernement-envisage-de-nouveaux-bons-detat-a-15-de-precompte-mobilier-VYDJZXB5QREYNIMRDG33XHOHKQ/), d'après De Tijd. Le surnom vient de la VRT et de HLN.
+[^ue]: Déclaration de De Wever du 25 novembre, rapportée par [Belga](https://www.byteseu.com/2545454/) et rappelée par [La Libre/Belga, 8/12](https://www.lalibre.be/dernieres-depeches/2026/12/08/crise-gouvernementale-les-discussions-du-jour-se-sont-terminees-en-debut-de-soiree-5JUKVI6IJ5GIHEVMOZIKOEBYHY/). Dates du sommet : [Euronews, 28/11](https://fr.euronews.com/2026/11/28/budget-de-lue-le-sommet-chaotique-de-bruxelles-laisse-un-accord-de-decembre-incertain).
 
 </div>
