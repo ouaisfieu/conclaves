@@ -160,6 +160,22 @@ Un second document transmis le même jour analysait la couverture médiatique du
 
 </div>
 
+## Recherche du 9 décembre : ce qui n'a pas pu être vérifié {#recherche-9-decembre}
+
+Pour la mise à jour du 9 décembre à 9h, nous avons cherché en français et en néerlandais : la séance du 8 décembre, chacun des présidents et vice-Premiers, les finances publiques (taux, dette, budget européen), les syndicats et l'actualité parallèle (Justice). Voici ce qui reste fragile.
+
+| Élément | Statut |
+|---|---|
+| Fin de la deuxième journée vers 18h40, reprise mercredi, onze « briques » | **Confirmé** (Belga via BX1, La Libre, 21News) |
+| Bon d'État à 15 % de précompte | **Confirmé comme piste** (De Tijd, confirmé à Belga). Coût et décision : inconnus |
+| Surnom « bon Jambon » | Lu dans des reprises de la VRT et de HLN, pas à la source |
+| De Wever « n'aborde pas encore les discussions les plus délicates » | **Titre seulement** (De Standaard, via un agrégateur) |
+| Contribution européenne +1,5 milliard par an | **Déclaration du Premier ministre** (Belga, 25/11). Montant final dépendant du sommet du 17-18 décembre |
+| Préavis de grève de la centrale des Métallos FGTB pour la semaine du 14 décembre | **Non retenu** : vu dans une recherche du matin, source non retrouvée pour la citer |
+| Matinée du mercredi 9 décembre | Rien trouvé à 9h |
+
+**Sources inaccessibles à nos outils :** le direct de la VRT (bloqué), les articles complets de De Standaard, De Tijd et HLN (accès payant ou bloqué), Knack, Le Vif et Trends (erreur d'accès), Le Soir (chapô seulement). Leur contenu ne nous est connu que lorsqu'un autre média le cite.
+
 ## À propos de ce site
 
 Ce site est une synthèse. Il distingue les faits rapportés par les sources (<span class="tag fait">Faits</span>) des interprétations (<span class="tag analyse">Analyse</span>). Une erreur ou une source manquante ? Le code et le contenu sont sur [GitHub](https://github.com/ouaisfieu/conclaves).

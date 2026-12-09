@@ -13,7 +13,7 @@ chapo: "Le conclave peut finir de plusieurs façons. Plutôt que de jouer aux pr
 </div>
 
 <div class="encadre" markdown="1">
-**Point au 8 décembre, 10h.** Après la première journée, l'échec rapide (C) paraît moins plausible : le format tient et Rousseau revient. L'accord plancher (B) gagne un peu, faute de temps et de marge. Rien ne bouge pour A et D. Quelle que soit l'issue, elle ne viendra probablement pas avant le week-end : Maxime Prévot, vice-Premier des Engagés, est en Amérique centrale jusqu'au samedi 12 décembre. Notre raisonnement : [Ce que dit la première journée]({{ '/analyses/premiere-journee/' | relative_url }}).
+**Point au 9 décembre, 9h.** Après deux journées, l'échec rapide (C) paraît encore moins plausible : personne n'a claqué la porte et le gouvernement vise lui-même un accord d'ici la fin du week-end ou le début de la semaine prochaine. L'accord plancher (B) gagne encore un peu : le calendrier se resserre avant le sommet européen du 17 décembre, qui pourrait ajouter environ 1,5 milliard par an à la facture belge à partir de 2028. Rien ne bouge pour A et D. Notre raisonnement : [Ce que dit la deuxième journée]({{ '/analyses/deuxieme-journee/' | relative_url }}).
 </div>
 
 <section class="scenario" markdown="1">

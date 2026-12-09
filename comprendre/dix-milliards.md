@@ -87,6 +87,11 @@ L'accord de novembre 2025 avait déjà prévu 9,2 milliards d'effort. Pourquoi f
 
 Le gouvernement conteste une partie de ces lectures et met en avant ses résultats sur l'emploi et l'invalidité. Le détail, et les réserves sur les sources, se trouvent dans [Depuis septembre]({{ '/comparaison/' | relative_url }}).
 
+## Deux pressions qui s'ajoutent en décembre
+
+- **Les taux.** Le taux belge à dix ans atteignait 4,33 % le 1er décembre 2026, plus d'un point au-dessus de l'Allemagne ([DH/Belga, 1/12](https://www.dhnet.be/dernieres-depeches/2026/12/01/une-crainte-inflationniste-fait-monter-les-taux-dinteret-notamment-en-belgique-Z67J7223VRCMLOC5ELVBM6C4CE/)). L'Agence de la dette prévoit d'emprunter 64,7 milliards en 2027, 4,3 de plus qu'en 2026 ([DH/Belga, 4/12](https://www.dhnet.be/dernieres-depeches/2026/12/04/budget-federal-lagence-de-la-dette-prevoit-demprunter-plus-de-64-milliards-deuros-en-2027-JXG6TZYBTFDH3PQPCIOBJ3MF3Q/)). Plus les taux montent, plus la charge d'intérêts grignote l'effort. C'est le contexte du « bon Jambon » évoqué le 8 décembre.
+- **L'Europe.** Le compromis en discussion sur le budget de l'Union 2028-2034 augmenterait la contribution belge d'environ 1,5 milliard par an, selon le Premier ministre. Ce montant ne figure pas dans les 10 milliards. Décision attendue au sommet des 17 et 18 décembre.
+
 ## Et les Régions ?
 
 Les 10 milliards ne concernent que le fédéral. Mais les entités fédérées ont aussi leurs difficultés, et elles ne sont pas égales :
