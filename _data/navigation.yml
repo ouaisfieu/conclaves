@@ -46,6 +46,9 @@ comprendre:
     resume: "De « Arizona » à « Entité I », les mots de la crise expliqués simplement."
 
 analyses:
+  - titre: "Ce que dit la troisième journée"
+    url: /analyses/troisieme-journee/
+    resume: "Une nouvelle proposition, dix heures de négociation, l'affaire Verlinden : notre lecture du 9 décembre et ce qu'il faut regarder vendredi."
   - titre: "Ce que dit la deuxième journée"
     url: /analyses/deuxieme-journee/
     resume: "Onze « briques », un bon d'État à 15 %, une facture européenne en vue : notre lecture du 8 décembre et ce qu'il faut regarder mercredi."

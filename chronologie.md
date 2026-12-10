@@ -12,7 +12,8 @@ Les événements les plus récents sont en haut.
 
 | Date | Événement |
 |---|---|
-| **9 décembre** | Troisième journée, reprise prévue l'après-midi ; un accord est espéré d'ici le week-end ou le début de la semaine suivante |
+| **11 décembre** | Reprise prévue du conclave, après une pause le jeudi |
+| **9-10 décembre** | Troisième journée, de 16h à 2h du matin, sans accord : Bart De Wever met sur la table une nouvelle proposition ; le même jour, la ministre de la Justice est entendue à la Chambre après une perquisition dans son cabinet |
 | **8 décembre** | Deuxième journée, de 11h à 18h40, sans accord : examen ligne par ligne des onze « briques » du Premier ministre ; piste d'un bon d'État à précompte réduit ; reprise décalée de 10h à 11h ; les vice-Premiers ne sont pas encore appelés, et Maxime Prévot (Les Engagés) est en Amérique centrale jusqu'au 12 décembre |
 | **7 décembre** | Ouverture du conclave des cinq présidents à 14h au Lambermont. Première séance de 7h30, terminée vers 21h30 sans avancée annoncée ; Rousseau part le premier sans commentaire |
 | 3 décembre | Réunion au 16 rue de la Loi sans accord : Vooruit, MR et Les Engagés rejettent la base de De Wever. Le CD&V et Les Engagés réclament un conclave, que De Wever annonce à la Chambre. Vooruit semble refuser, puis confirme sa présence. Démission annoncée en cas d'échec au 31 décembre |
