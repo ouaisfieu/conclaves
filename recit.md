@@ -10,7 +10,7 @@ description: "Cinq présidents de parti, un huis clos, 24 jours avant l'ultimatu
     <p class="surtitre">Récit · Belgique · Décembre 2026</p>
     <h1>Le dernier conclave</h1>
     <p class="chapo">Cinq présidents de parti, un huis clos, 24 jours avant l'ultimatum. Comment une coalition qui avait trouvé 8 milliards s'est déchirée pour les deux derniers.</p>
-    <p class="meta">Lecture : 14 minutes · Écrit le 7 décembre 2026 avant l'ouverture du conclave, chapitre VI ajouté le 8 décembre, chapitre VII le 9 décembre</p>
+    <p class="meta">Lecture : 14 minutes · Écrit le 7 décembre 2026 avant l'ouverture du conclave, chapitre VI ajouté le 8 décembre, chapitre VII le 9 décembre, chapitre VIII le 10 décembre</p>
   </div>
 </header>
 
@@ -31,6 +31,7 @@ Ce soir-là, la crise budgétaire de l'Arizona cesse d'être une affaire de tabl
 <li><a href="#porte-close">Porte close</a></li>
 <li><a href="#premiere-journee">Sept heures et demie</a></li>
 <li><a href="#onze-briques">Onze briques</a></li>
+<li><a href="#nouvelle-proposition">Une nouvelle proposition</a></li>
 </ol>
 </nav>
 
@@ -144,6 +145,18 @@ Vers 18h40, Conner Rousseau sort le premier, sans commentaire, comme la veille. 
 
 Un autre calendrier pèse sur celui du Lambermont. Le 17 décembre s'ouvre à Bruxelles le sommet européen qui doit fixer le budget de l'Union pour 2028-2034. Selon De Wever, le compromis sur la table augmenterait la contribution belge d'environ 1,5 milliard d'euros par an[^ue]. Le Premier ministre négocie donc deux budgets à la fois, et le second peut défaire une partie du premier.
 
+## <span class="num">Chapitre VIII</span> Une nouvelle proposition {#nouvelle-proposition}
+
+Mercredi matin, la police fédérale perquisitionne le cabinet de la ministre de la Justice, Annelies Verlinden (CD&V), dans l'enquête sur la nomination du président du SPF Justice. Son ancienne cheffe de cabinet adjointe a été inculpée la semaine précédente[^perq]. L'après-midi, devant la commission de la Chambre, la ministre refuse de partir : « Mon intégrité est intacte. » Sammy Mahdi la soutient. Chez Vooruit, le député Axel Weydts lâche : « Ça commence à devenir insupportable »[^verl].
+
+Au Lambermont, la reprise prévue à 14h glisse à 16h. Officiellement, rien à voir avec l'audition ; plusieurs sources démentent le lien[^ll09]. Selon Business AM, le Premier ministre avait besoin de temps pour finir une nouvelle proposition, après deux jours où les présidents avaient décortiqué la précédente[^bam]. Quand ils s'assoient, ils ne l'ont pas encore lue[^dh09].
+
+Puis la table se vide d'une chaise. Conner Rousseau doit aller voter au Parlement flamand. On l'attend. Il revient vers 19h20, et la discussion reprend[^dh10].
+
+Elle dure jusqu'à 2h du matin. Dix heures, la plus longue séance depuis lundi. À la sortie, Rousseau choisit ses mots : « Nous essayons d'élaborer un meilleur accord. Nous n'y sommes pas encore arrivés, mais nous continuons d'essayer. » Il ne veut pas créer de « faux espoirs ». Mahdi : « Nous allons encore discuter. » Les autres se taisent[^ll10].
+
+Jeudi, pas de conclave : le Premier ministre est attendu à la Chambre. Reprise vendredi. Ceux qui suivent les discussions n'attendent pas de percée avant la fin du week-end, quand Maxime Prévot sera rentré et que les vice-Premiers pourront entrer dans la pièce[^dh10].
+
 <div class="encadre" markdown="1">
 **Ce qu'il faudra regarder.** L'arbitrage entre l'index et les millionnaires. L'endroit où seront trouvés les 600 à 700 millions manquants, dans les subsides aux entreprises ou dans la santé. Le sort de la marge au-delà de 8,4 milliards, que le CD&V et Les Engagés voudraient dépenser. La réaction des syndicats, qui ont défilé le 23 novembre, et de la FEB. Et, de toute façon, une entrée en 2027 sous douzièmes provisoires.
 
@@ -151,7 +164,7 @@ Les décisions seront suivies [en direct sur l'accueil]({{ '/' | relative_url }}
 </div>
 
 <div class="encadre prudence" markdown="1">
-**Comment ce récit a été écrit.** Il s'appuie sur la presse belge consultée du 7 au 9 décembre 2026, citée en notes. Les confidences non attribuées sont signalées comme telles : elles disent l'ambiance, mais servent aussi souvent à affaiblir un adversaire. Plusieurs articles flamands n'étaient pas accessibles en entier. Une partie du contexte vient de documents de l'auteur du site. [Sources et méthode]({{ '/sources/' | relative_url }}).
+**Comment ce récit a été écrit.** Il s'appuie sur la presse belge consultée du 7 au 10 décembre 2026, citée en notes. Les confidences non attribuées sont signalées comme telles : elles disent l'ambiance, mais servent aussi souvent à affaiblir un adversaire. Plusieurs articles flamands n'étaient pas accessibles en entier. Une partie du contexte vient de documents de l'auteur du site. [Sources et méthode]({{ '/sources/' | relative_url }}).
 </div>
 
 [^vdb]: Propos tenus sur la VRT le 16 novembre 2026, rapportés par [21News, 17/11](https://www.21news.be/rien-ne-va-plus-dans-larizona-vandenbroucke-traite-bouchez-de-belgicain-ringard/). En néerlandais : « oubollige belgicist ».
@@ -185,5 +198,13 @@ Les décisions seront suivies [en direct sur l'accueil]({{ '/' | relative_url }}
 [^ds812]: Titre de De Standaard du 8/12, connu par [un agrégateur](https://newsagentdata.com/news/a/1317036663-de-wever-snijdt-de-delicaatste-begrotingsdiscussies-nog). Article non consulté.
 [^bon]: [La Libre/Belga, 8/12, 15h34](https://www.lalibre.be/dernieres-depeches/2026/12/08/crise-gouvernementale-le-gouvernement-envisage-de-nouveaux-bons-detat-a-15-de-precompte-mobilier-VYDJZXB5QREYNIMRDG33XHOHKQ/), d'après De Tijd. Le surnom vient de la VRT et de HLN.
 [^ue]: Déclaration de De Wever du 25 novembre, rapportée par [Belga](https://www.byteseu.com/2545454/) et rappelée par [La Libre/Belga, 8/12](https://www.lalibre.be/dernieres-depeches/2026/12/08/crise-gouvernementale-les-discussions-du-jour-se-sont-terminees-en-debut-de-soiree-5JUKVI6IJ5GIHEVMOZIKOEBYHY/). Dates du sommet : [Euronews, 28/11](https://fr.euronews.com/2026/11/28/budget-de-lue-le-sommet-chaotique-de-bruxelles-laisse-un-accord-de-decembre-incertain).
+
+[^perq]: [21News/Belga, 9/12, 10h34](https://www.21news.be/perquisition-au-cabinet-dannelies-verlinden-a-quelques-heures-de-son-audition-a-la-chambre/).
+[^verl]: [La Libre, 9/12, 16h12](https://www.lalibre.be/belgique/judiciaire/2026/12/09/face-aux-critiques-des-deputes-annelies-verlinden-tient-bon-je-veux-me-battre-pour-la-justice-et-les-ideaux-auxquels-je-crois-BHYSOYS37NFB5I3ZX7UCJJ2CBA/) et [L'Avenir/Belga, 9/12, 16h04](https://www.lavenir.net/actu/belgique/politique/2026/12/09/malgre-lenquete-pour-corruption-au-spf-justice-le-cdv-continue-de-soutenir-annelies-verlinden-et-ca-irrite-ca-commence-a-devenir-insupportable-MCRFOCYF6BFAVFEAOFYED73OAY/).
+[^ll09]: [La Libre, 9/12, 13h37, mis à jour à 14h42](https://www.lalibre.be/belgique/politique-belge/2026/12/09/crise-gouvernementale-la-reprise-du-conclave-prevue-a-14-heures-ce-mercredi-UVAS6GWBHZDD3FNPVW2RGDLWRA/).
+[^bam]: [Business AM, 10/12](https://fr.businessam.be/le-troisieme-jour-du-conclave-budgetaire-sacheve-sans-accord-apres-dix-heures-de-negociations-les-discussions-se-poursuivront-vendredi).
+[^dh09]: [DH/Belga, 9/12, 20h46](https://www.dhnet.be/actu/belgique/2026/12/09/conclave-budgetaire-le-premier-ministre-et-les-presidents-toujours-reunis-HIYI6EYY5NCE5IGX56PFBRDIYI/).
+[^dh10]: [DH/Belga, 10/12, 2h44](https://www.dhnet.be/dernieres-depeches/2026/12/10/crise-gouvernementale-poursuite-des-pourparlers-budgetaires-tard-dans-la-nuit-4TITMVBOBVEHJBK2NEG4NF4M64/).
+[^ll10]: [La Libre/Belga, 10/12, 7h](https://www.lalibre.be/belgique/politique-belge/2026/12/10/crise-gouvernementale-les-presidents-se-sont-quittes-vers-2h-du-matin-reprise-ce-vendredi-5TOZH2ZENVCZ3CZ6NVKMHGAU5Y/).
 
 </div>

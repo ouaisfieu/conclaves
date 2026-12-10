@@ -176,6 +176,22 @@ Pour la mise à jour du 9 décembre à 9h, nous avons cherché en français et e
 
 **Sources inaccessibles à nos outils :** le direct de la VRT (bloqué), les articles complets de De Standaard, De Tijd et HLN (accès payant ou bloqué), Knack, Le Vif et Trends (erreur d'accès), Le Soir (chapô seulement). Leur contenu ne nous est connu que lorsqu'un autre média le cite.
 
+## Recherche du 10 décembre : ce qui n'a pas pu être vérifié {#recherche-10-decembre}
+
+Pour la mise à jour du 10 décembre à 12h, nous avons cherché en français et en néerlandais : la troisième journée, chacun des présidents, la Chambre, l'affaire Verlinden, le Groupe des Dix, le sommet européen et les syndicats.
+
+| Élément | Statut |
+|---|---|
+| Reprise à 16h, nouvelle proposition, fin vers 2h, reprise vendredi | **Confirmé** (Belga via DH, La Libre, L'Avenir ; Business AM) |
+| Contenu de la nouvelle proposition | **Inconnu** : rien n'a filtré |
+| Raison du retard | **Incertain** : selon Business AM, finaliser la proposition ; La Libre évoque l'audition de la ministre de la Justice, mais des sources démentent le lien |
+| La première version jugée « insuffisante » | **Contradictoire** : Business AM dit que beaucoup la jugeaient insuffisante ; La Libre, que plusieurs partis y voyaient une bonne base la semaine précédente |
+| Fin de séance « mercredi à 2h » (Business AM) | **Inexact** : c'était jeudi 10 décembre |
+| Groupe des Dix, syndicats, sommet européen | Rien de neuf trouvé depuis le 9 décembre |
+| Déclarations de jeudi matin | Aucune trouvée à 12h |
+
+**Sources inaccessibles à nos outils :** le direct de la VRT (bloqué, connu seulement par son titre), Le Soir, De Standaard, De Tijd et HLN (accès payant ou bloqué), Knack et P-Magazine (erreur d'accès).
+
 ## Vérification de deux documents transmis le 9 décembre {#verification-9-decembre}
 
 L'auteur du site nous a transmis deux synthèses, l'une sur les 48 dernières heures du conclave, l'autre sur sa couverture médiatique. Nous avons vérifié leurs affirmations principales à la source.

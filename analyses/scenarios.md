@@ -13,7 +13,7 @@ chapo: "Le conclave peut finir de plusieurs façons. Plutôt que de jouer aux pr
 </div>
 
 <div class="encadre" markdown="1">
-**Point au 9 décembre, 9h.** Après deux journées, l'échec rapide (C) paraît encore moins plausible : personne n'a claqué la porte et le gouvernement vise lui-même un accord d'ici la fin du week-end ou le début de la semaine prochaine. L'accord plancher (B) gagne encore un peu : le calendrier se resserre avant le sommet européen du 17 décembre, qui pourrait ajouter environ 1,5 milliard par an à la facture belge à partir de 2028. Rien ne bouge pour A et D. Notre raisonnement : [Ce que dit la deuxième journée]({{ '/analyses/deuxieme-journee/' | relative_url }}).
+**Point au 10 décembre, 12h.** Le Premier ministre a déposé mercredi une nouvelle proposition, discutée pendant dix heures, jusqu'à 2h du matin, sans accord. On négocie désormais sur un texte. L'accord plancher (B) reste le plus probable. Le calendrier glisse : selon Belga, aucune percée n'est attendue avant la fin du week-end. L'échec (C) reste peu probable à court terme, mais l'affaire qui vise la ministre de la Justice (CD&V) ajoute un risque extérieur au conclave. Notre raisonnement : [Ce que dit la troisième journée]({{ '/analyses/troisieme-journee/' | relative_url }}).
 </div>
 
 <section class="scenario" markdown="1">
