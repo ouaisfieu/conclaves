@@ -10,7 +10,7 @@ description: "Cinq présidents de parti, un huis clos, 24 jours avant l'ultimatu
     <p class="surtitre">Récit · Belgique · Décembre 2026</p>
     <h1>Le dernier conclave</h1>
     <p class="chapo">Cinq présidents de parti, un huis clos, 24 jours avant l'ultimatum. Comment une coalition qui avait trouvé 8 milliards s'est déchirée pour les deux derniers.</p>
-    <p class="meta">Lecture : 14 minutes · Écrit le 7 décembre 2026 avant l'ouverture du conclave, chapitre VI ajouté le 8 décembre, chapitre VII le 9 décembre, chapitre VIII le 10 décembre</p>
+    <p class="meta">Lecture : 14 minutes · Écrit le 7 décembre 2026 avant l'ouverture du conclave, chapitre VI ajouté le 8 décembre, chapitre VII le 9 décembre, chapitre VIII le 10 décembre, chapitre IX le 12 décembre</p>
   </div>
 </header>
 
@@ -32,6 +32,7 @@ Ce soir-là, la crise budgétaire de l'Arizona cesse d'être une affaire de tabl
 <li><a href="#premiere-journee">Sept heures et demie</a></li>
 <li><a href="#onze-briques">Onze briques</a></li>
 <li><a href="#nouvelle-proposition">Une nouvelle proposition</a></li>
+<li><a href="#quorum">Il manquait une voix</a></li>
 </ol>
 </nav>
 
@@ -157,6 +158,18 @@ Elle dure jusqu'à 2h du matin. Dix heures, la plus longue séance depuis lundi.
 
 Jeudi, pas de conclave : le Premier ministre est attendu à la Chambre. Reprise vendredi. Ceux qui suivent les discussions n'attendent pas de percée avant la fin du week-end, quand Maxime Prévot sera rentré et que les vice-Premiers pourront entrer dans la pièce[^dh10].
 
+## <span class="num">Chapitre IX</span> Il manquait une voix {#quorum}
+
+Jeudi, pas de conclave. Le Premier ministre est à la Chambre. Chez Vooruit, on laisse dire que la proposition de mercredi ne suffit pas : « Il reste un gros problème, l'index. » Pour protéger l'index, le texte irait chercher l'argent dans les soins de santé et les pensions, exactement là où les socialistes refusent de couper[^gros].
+
+Le soir, l'hémicycle se vide lentement. La majorité a déposé une motion pour écarter les motions de méfiance contre Annelies Verlinden. Il faut 76 députés pour que le vote soit valable. On en compte 75 : 74 pour, un contre. L'opposition ne vote pas, six députés sont malades, et Georges-Louis Bouchez ne vote pas non plus. La situation de la ministre « mérite plus d'explication et de contrition », dit-il. Peu après 23h, le président de la Chambre lève la séance. Nouveau vote mardi[^quorum].
+
+Vendredi, 15h, retour au Lambermont. Sammy Mahdi, dont la ministre est visée, arrive en disant : « J'espère que tout le monde autour de la table se comportera en adulte. » Bouchez : « Je suis venu ici pour faire un budget. » Et sur Verlinden, il ne change pas d'avis « tous les deux jours »[^ven]. Le soir, sur la VRT, l'ancien président du CD&V Wouter Beke le traite de « combattant brutal de MMA politique »[^beke].
+
+Le même jour, un autre calendrier s'efface. À Bruxelles, le président du Conseil européen renonce à faire trancher le budget de l'Union au sommet du 17 décembre. L'Espagne, entre deux gouvernements, ne peut rien signer. Rendez-vous fin janvier[^ue11]. La facture européenne reste, mais elle ne presse plus.
+
+En début de soirée, personne n'a quitté la table. On parle de l'index[^dh11].
+
 <div class="encadre" markdown="1">
 **Ce qu'il faudra regarder.** L'arbitrage entre l'index et les millionnaires. L'endroit où seront trouvés les 600 à 700 millions manquants, dans les subsides aux entreprises ou dans la santé. Le sort de la marge au-delà de 8,4 milliards, que le CD&V et Les Engagés voudraient dépenser. La réaction des syndicats, qui ont défilé le 23 novembre, et de la FEB. Et, de toute façon, une entrée en 2027 sous douzièmes provisoires.
 
@@ -164,7 +177,7 @@ Les décisions seront suivies [en direct sur l'accueil]({{ '/' | relative_url }}
 </div>
 
 <div class="encadre prudence" markdown="1">
-**Comment ce récit a été écrit.** Il s'appuie sur la presse belge consultée du 7 au 10 décembre 2026, citée en notes. Les confidences non attribuées sont signalées comme telles : elles disent l'ambiance, mais servent aussi souvent à affaiblir un adversaire. Plusieurs articles flamands n'étaient pas accessibles en entier. Une partie du contexte vient de documents de l'auteur du site. [Sources et méthode]({{ '/sources/' | relative_url }}).
+**Comment ce récit a été écrit.** Il s'appuie sur la presse belge consultée du 7 au 12 décembre 2026, citée en notes. Les confidences non attribuées sont signalées comme telles : elles disent l'ambiance, mais servent aussi souvent à affaiblir un adversaire. Plusieurs articles flamands n'étaient pas accessibles en entier. Une partie du contexte vient de documents de l'auteur du site. [Sources et méthode]({{ '/sources/' | relative_url }}).
 </div>
 
 [^vdb]: Propos tenus sur la VRT le 16 novembre 2026, rapportés par [21News, 17/11](https://www.21news.be/rien-ne-va-plus-dans-larizona-vandenbroucke-traite-bouchez-de-belgicain-ringard/). En néerlandais : « oubollige belgicist ».
@@ -206,5 +219,11 @@ Les décisions seront suivies [en direct sur l'accueil]({{ '/' | relative_url }}
 [^dh09]: [DH/Belga, 9/12, 20h46](https://www.dhnet.be/actu/belgique/2026/12/09/conclave-budgetaire-le-premier-ministre-et-les-presidents-toujours-reunis-HIYI6EYY5NCE5IGX56PFBRDIYI/).
 [^dh10]: [DH/Belga, 10/12, 2h44](https://www.dhnet.be/dernieres-depeches/2026/12/10/crise-gouvernementale-poursuite-des-pourparlers-budgetaires-tard-dans-la-nuit-4TITMVBOBVEHJBK2NEG4NF4M64/).
 [^ll10]: [La Libre/Belga, 10/12, 7h](https://www.lalibre.be/belgique/politique-belge/2026/12/10/crise-gouvernementale-les-presidents-se-sont-quittes-vers-2h-du-matin-reprise-ce-vendredi-5TOZH2ZENVCZ3CZ6NVKMHGAU5Y/).
+[^gros]: [La Libre/Belga, 10/12](https://lalibre.be/belgique/politique-belge/2026/12/10/ou-en-sont-les-negociations-entre-les-partenaires-de-larizona-il-reste-un-gros-probleme-DVESVF5CGJCCNOOFNGSDPMNVYY).
+[^quorum]: [L'Avenir/Belga, 11/12](https://www.lavenir.net/actu/belgique/politique/2026/12/11/incroyable-scenario-a-la-chambre-sans-georges-louis-bouchez-larizona-echoue-a-soutenir-annelies-verlinden-TR4K57M6ZZDMRAUZFMSBCG725M/) et [Business AM, 11/12](https://fr.businessam.be/le-vote-de-confiance-envers-la-ministre-verlinden-echoue-a-une-voix-pres-bouchez-ayant-refuse-dy-participer).
+[^ven]: [La Libre/Belga, 11/12, 16h02](https://www.lalibre.be/belgique/politique-belge/2026/12/11/crise-gouvernementale-les-presidents-de-parti-reunis-a-nouveau-autour-de-bart-de-wever-HXFDBVBCXFGJTNUB7HRHNYIISQ/) et [DH, 11/12, 16h05](https://www.dhnet.be/actu/belgique/2026/12/11/jespere-que-tout-le-monde-se-comportera-en-adulte-les-presidents-de-parti-a-nouveau-reunis-ce-vendredi-autour-de-bart-de-wever-VBUJIEIHFJHSLHD5G4MKDU2XDU/).
+[^beke]: Sudinfo, 11/12, repris par [KioskNews](https://kiosknews.app/article/f5cd77fd28b88b07). Propos traduits du néerlandais par Sudinfo.
+[^ue11]: [Euronews, 11/12](https://euronews.com/2026/12/11/caught-up-in-the-spanish-paella-madrids-politics-wreck-eu-budget-talks).
+[^dh11]: [DH, 11/12, 18h12](https://www.dhnet.be/actu/belgique/2026/12/11/je-ne-change-pas-davis-un-jour-sur-deux-lombre-dannelies-verlinden-pese-sur-un-conclave-sous-tres-haute-tension-BGBVKACCQVHVZEX524SXVFZAUU/).
 
 </div>

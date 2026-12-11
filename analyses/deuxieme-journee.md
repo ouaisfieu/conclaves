@@ -45,6 +45,10 @@ Les 10 milliards ont été calculés sans la hausse de la contribution belge au 
 
 C'est notre lecture : aucun participant au conclave n'a publiquement fait le lien.
 
+<div class="encadre" markdown="1">
+**Mise à jour du 12 décembre.** Le 11 décembre, le président du Conseil européen a reporté la négociation du budget de l'Union à la seconde moitié de janvier. Le sommet du 17 décembre n'en décidera donc pas. La facture européenne reste à venir, mais elle ne pèse plus sur le calendrier du conclave ([Euronews, 11/12](https://euronews.com/2026/12/11/caught-up-in-the-spanish-paella-madrids-politics-wreck-eu-budget-talks)).
+</div>
+
 ### 4. Un calendrier qui se resserre
 
 Prévot rentre samedi. Les vice-Premiers sont attendus en fin de semaine. Le sommet européen tombe le 17. L'espoir d'un accord « d'ici le week-end ou en début de semaine prochaine » colle à ce calendrier. Il laisse aussi peu de marge : si rien n'est conclu avant le 17, le Premier ministre partira au sommet sans budget.

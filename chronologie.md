@@ -12,7 +12,8 @@ Les événements les plus récents sont en haut.
 
 | Date | Événement |
 |---|---|
-| **11 décembre** | Reprise prévue du conclave, après une pause le jeudi |
+| **11 décembre** | Quatrième journée à partir de 15h, sous la tension de l'affaire Verlinden ; Vooruit juge la proposition encore insuffisante ; le budget européen est renvoyé à fin janvier |
+| **10 décembre** | Pas de conclave ; à la Chambre, la motion de soutien à la ministre de la Justice échoue faute de quorum, sans le vote de Georges-Louis Bouchez |
 | **9-10 décembre** | Troisième journée, de 16h à 2h du matin, sans accord : Bart De Wever met sur la table une nouvelle proposition ; le même jour, la ministre de la Justice est entendue à la Chambre après une perquisition dans son cabinet |
 | **8 décembre** | Deuxième journée, de 11h à 18h40, sans accord : examen ligne par ligne des onze « briques » du Premier ministre ; piste d'un bon d'État à précompte réduit ; reprise décalée de 10h à 11h ; les vice-Premiers ne sont pas encore appelés, et Maxime Prévot (Les Engagés) est en Amérique centrale jusqu'au 12 décembre |
 | **7 décembre** | Ouverture du conclave des cinq présidents à 14h au Lambermont. Première séance de 7h30, terminée vers 21h30 sans avancée annoncée ; Rousseau part le premier sans commentaire |

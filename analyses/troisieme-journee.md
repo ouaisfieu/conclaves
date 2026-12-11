@@ -54,7 +54,7 @@ Mardi, on parlait d'un accord « d'ici la fin du week-end ». Jeudi, les sources
 |---|---|---|
 | A. Accord complet à 10 milliards | Une nouvelle proposition et une longue séance : on négocie vraiment. Mais Rousseau refuse tout optimisme | Inchangé |
 | B. Accord plancher autour de 8,4 milliards | Toujours le plus probable : le temps manque et le texte bouge | Inchangé |
-| Calendrier | Pas de percée attendue avant la fin du week-end, sommet européen le 17 | Accord la semaine prochaine au plus tôt |
+| Calendrier | Pas de percée attendue avant la fin du week-end, sommet européen le 17 (mise à jour : son volet budgétaire a été reporté à fin janvier) | Accord la semaine prochaine au plus tôt |
 | C. Échec et démission | Personne ne claque la porte ; l'affaire Verlinden ajoute un risque extérieur | Inchangé, risque extérieur en hausse |
 | D. Recomposition avec Anders | Aucun signal | Inchangé |
 
