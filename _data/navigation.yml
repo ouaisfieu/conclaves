@@ -46,6 +46,9 @@ comprendre:
     resume: "De « Arizona » à « Entité I », les mots de la crise expliqués simplement."
 
 analyses:
+  - titre: "Ce que dit la quatrième journée"
+    url: /analyses/quatrieme-journee/
+    resume: "Une majorité qui ne trouve pas son quorum, un index toujours bloquant, un sommet européen qui se dérobe : notre lecture du 10 et du 11 décembre."
   - titre: "Ce que dit la troisième journée"
     url: /analyses/troisieme-journee/
     resume: "Une nouvelle proposition, dix heures de négociation, l'affaire Verlinden : notre lecture du 9 décembre et ce qu'il faut regarder vendredi."

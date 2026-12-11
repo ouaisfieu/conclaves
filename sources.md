@@ -176,6 +176,22 @@ Pour la mise à jour du 9 décembre à 9h, nous avons cherché en français et e
 
 **Sources inaccessibles à nos outils :** le direct de la VRT (bloqué), les articles complets de De Standaard, De Tijd et HLN (accès payant ou bloqué), Knack, Le Vif et Trends (erreur d'accès), Le Soir (chapô seulement). Leur contenu ne nous est connu que lorsqu'un autre média le cite.
 
+## Recherche du 12 décembre : ce qui n'a pas pu être vérifié {#recherche-12-decembre}
+
+Pour la mise à jour de la nuit du 11 au 12 décembre, nous avons cherché en français et en néerlandais : la journée sans conclave, la Chambre, l'affaire Verlinden, la quatrième journée, chacun des présidents et le budget européen.
+
+| Élément | Statut |
+|---|---|
+| Échec de la motion sur Verlinden faute de quorum (75 sur 76), sans le vote de Bouchez | **Confirmé** (Belga via L'Avenir, Business AM) |
+| « Vote de confiance » (Business AM) | **Imprécis** : il s'agissait d'une motion pure et simple, destinée à écarter les motions de méfiance |
+| Contenu de la proposition : protection de l'index financée par la santé et les pensions | **Version d'un seul camp** (sources socialistes, via Belga) |
+| « J'espère que tout le monde se comportera en adulte » | **Attribution contradictoire** : Mahdi selon La Libre, Sudinfo et une page de la DH ; Bouchez selon une autre page de la DH. Nous retenons Mahdi |
+| Mahdi aurait menacé de quitter la coalition si la ministre perdait le soutien de la majorité | **Non retenu** : une seule source (DH), non recoupée |
+| Report du budget européen à la seconde moitié de janvier | **Confirmé** (Euronews, 11/12) |
+| Fin de la séance de vendredi | **Inconnue** à 0h45 |
+
+**Sources inaccessibles à nos outils :** le direct de la VRT (connu seulement par ses titres : « make or break-moment dit weekend »), Le Soir, De Standaard, De Tijd, HLN, Knack et Het Nieuwsblad.
+
 ## Recherche du 10 décembre : ce qui n'a pas pu être vérifié {#recherche-10-decembre}
 
 Pour la mise à jour du 10 décembre à 12h, nous avons cherché en français et en néerlandais : la troisième journée, chacun des présidents, la Chambre, l'affaire Verlinden, le Groupe des Dix, le sommet européen et les syndicats.

@@ -13,7 +13,7 @@ chapo: "Le conclave peut finir de plusieurs façons. Plutôt que de jouer aux pr
 </div>
 
 <div class="encadre" markdown="1">
-**Point au 10 décembre, 12h.** Le Premier ministre a déposé mercredi une nouvelle proposition, discutée pendant dix heures, jusqu'à 2h du matin, sans accord. On négocie désormais sur un texte. L'accord plancher (B) reste le plus probable. Le calendrier glisse : selon Belga, aucune percée n'est attendue avant la fin du week-end. L'échec (C) reste peu probable à court terme, mais l'affaire qui vise la ministre de la Justice (CD&V) ajoute un risque extérieur au conclave. Notre raisonnement : [Ce que dit la troisième journée]({{ '/analyses/troisieme-journee/' | relative_url }}).
+**Point au 12 décembre, 0h45.** La quatrième journée a commencé vendredi à 15h, au lendemain d'un vote raté à la Chambre sur la ministre de la Justice, faute du vote de Georges-Louis Bouchez. Vooruit juge que l'index reste « un gros problème ». L'accord plancher (B) reste le plus probable. Le risque d'échec (C) monte un peu, non sur le budget mais sur la relation entre le MR et le CD&V. Le report du budget européen à fin janvier retire une échéance extérieure. Notre raisonnement : [Ce que dit la quatrième journée]({{ '/analyses/quatrieme-journee/' | relative_url }}).
 </div>
 
 <section class="scenario" markdown="1">
