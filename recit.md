@@ -10,7 +10,7 @@ description: "Cinq présidents de parti, un huis clos, 24 jours avant l'ultimatu
     <p class="surtitre">Récit · Belgique · Décembre 2026</p>
     <h1>Le dernier conclave</h1>
     <p class="chapo">Cinq présidents de parti, un huis clos, 24 jours avant l'ultimatum. Comment une coalition qui avait trouvé 8 milliards s'est déchirée pour les deux derniers.</p>
-    <p class="meta">Lecture : 14 minutes · Écrit le 7 décembre 2026 avant l'ouverture du conclave, chapitre VI ajouté le 8 décembre, chapitre VII le 9 décembre, chapitre VIII le 10 décembre, chapitre IX le 12 décembre</p>
+    <p class="meta">Lecture : 14 minutes · Écrit le 7 décembre 2026 avant l'ouverture du conclave, chapitre VI ajouté le 8 décembre, chapitre VII le 9 décembre, chapitre VIII le 10 décembre, chapitre IX dans la nuit du 11 au 12 décembre, chapitre X le 12 décembre à midi</p>
   </div>
 </header>
 
@@ -33,6 +33,7 @@ Ce soir-là, la crise budgétaire de l'Arizona cesse d'être une affaire de tabl
 <li><a href="#onze-briques">Onze briques</a></li>
 <li><a href="#nouvelle-proposition">Une nouvelle proposition</a></li>
 <li><a href="#quorum">Il manquait une voix</a></li>
+<li><a href="#hier-malheureusement">« Hier, malheureusement »</a></li>
 </ol>
 </nav>
 
@@ -170,6 +171,20 @@ Le même jour, un autre calendrier s'efface. À Bruxelles, le président du Cons
 
 En début de soirée, personne n'a quitté la table. On parle de l'index[^dh11].
 
+## <span class="num">Chapitre X</span> « Hier, malheureusement » {#hier-malheureusement}
+
+On apprend après coup que le Premier ministre avait prévenu. La veille du vote sur Annelies Verlinden, il avait fait savoir aux présidents qu'il comptait sur tout le monde, et que quiconque ne voterait pas devait l'avertir avant midi. Bouchez n'a pas voté. Selon VTM, Mahdi était furieux[^consigne].
+
+Vendredi, De Wever met sur la table un projet d'accord-cadre et demande à chacun s'il peut le soutenir. Selon plusieurs sources, deux partis disent non : Vooruit, et le MR[^nonnon]. Les deux partis qui se sont le plus affrontés depuis septembre, l'un pour protéger l'index et taxer les millionnaires, l'autre contre de nouveaux impôts, se retrouvent du même côté. Les raisons du MR ne sont pas publiques.
+
+La séance dure plus de dix heures. Samedi vers 1h45, Conner Rousseau sort le premier. Les autres suivent un quart d'heure plus tard. Mahdi : « Nous avons surtout parlé du budget. » Bouchez, en néerlandais : « Ça n'a pas de sens, il est tard. » Aucune nouvelle réunion n'est fixée[^fin12].
+
+Le matin, les vice-Premiers reçoivent un SMS. « Cher collègue, hier malheureusement… » Il n'a pas été possible d'atteindre « un accord de base concernant le budget pour les prochaines années ». Le Premier ministre présentera la démission de son gouvernement au Palais à 13h. Il les remercie pour leur collaboration. C'est signé « B. »[^sms]
+
+À midi, les réactions tombent. « L'histoire retiendra l'immense irresponsabilité de certains leaders politiques », écrit Georges Dallemagne, député des Engagés, donc de la majorité. « Honte à vous », lance François De Smet (DéFI). Tom Van Grieken (Vlaams Belang) réclame des élections anticipées[^reac].
+
+Le 2 novembre, le Roi avait tenu une première démission en suspens. Le Premier ministre s'était ensuite donné jusqu'au 1er janvier. Il restait dix-neuf jours.
+
 <div class="encadre" markdown="1">
 **Ce qu'il faudra regarder.** L'arbitrage entre l'index et les millionnaires. L'endroit où seront trouvés les 600 à 700 millions manquants, dans les subsides aux entreprises ou dans la santé. Le sort de la marge au-delà de 8,4 milliards, que le CD&V et Les Engagés voudraient dépenser. La réaction des syndicats, qui ont défilé le 23 novembre, et de la FEB. Et, de toute façon, une entrée en 2027 sous douzièmes provisoires.
 
@@ -225,5 +240,10 @@ Les décisions seront suivies [en direct sur l'accueil]({{ '/' | relative_url }}
 [^beke]: Sudinfo, 11/12, repris par [KioskNews](https://kiosknews.app/article/f5cd77fd28b88b07). Propos traduits du néerlandais par Sudinfo.
 [^ue11]: [Euronews, 11/12](https://euronews.com/2026/12/11/caught-up-in-the-spanish-paella-madrids-politics-wreck-eu-budget-talks).
 [^dh11]: [DH, 11/12, 18h12](https://www.dhnet.be/actu/belgique/2026/12/11/je-ne-change-pas-davis-un-jour-sur-deux-lombre-dannelies-verlinden-pese-sur-un-conclave-sous-tres-haute-tension-BGBVKACCQVHVZEX524SXVFZAUU/).
+[^consigne]: [La Libre, 12/12](https://www.lalibre.be/belgique/politique-belge/2026/12/12/immanquable-la-consigne-de-de-wever-au-conclave-que-certains-nont-pas-respectee-la-reunion-surprise-de-bouchez-qui-a-suscite-lemoi-WB5MSUHTRVDN5CQAZCEXBRIFJA/), qui cite VTM pour la colère de Mahdi.
+[^nonnon]: [Brussels Times/Belga, 12/12](https://www.brusselstimes.com/belgium/2447161/de-wever-offers-resignation-to-king-in-the-afternoon). La RTBF rapporte aussi que le MR et Vooruit ont rejeté le nouveau tableau ; la NOS ne cite que Vooruit.
+[^fin12]: [La Libre/Belga, 12/12](https://www.lalibre.be/belgique/politique-belge/2026/12/12/crise-gouvernementale-la-quatrieme-journee-de-conclave-sest-achevee-sans-accord-4GJP62P2AJENZKM3V5M3QWHQEE/) et [P-Magazine, 12/12](https://p-magazine.com/nl/articles/tien-uur-vergaderen-geen-akkoord-en-een-dikke-middenvinger-arizona-gaat-het-weekend-in) pour les citations, traduites du néerlandais.
+[^sms]: [DH/Belga, 12/12, 11h05](https://www.dhnet.be/actu/belgique/2026/12/12/face-a-labsence-daccord-budgetaire-le-premier-ministre-remet-la-demission-du-gouvernement-au-roi-EYHYI3NISZGOZDDIA3T2GPKAPU/) et [RTBF, 12/12](https://rtbf.be/article/bart-de-wever-se-rend-au-palais-a-13h-la-chute-du-gouvernement-federal-11829166).
+[^reac]: [La Libre, 12/12, 12h03](https://www.lalibre.be/belgique/politique-belge/2026/12/12/irresponsabilite-immense-honte-a-vous-les-reactions-politiques-se-multiplient-apres-lannonce-de-la-demission-du-gouvernement-de-wever-IXSBVDC3SNFE7JNO5NEWULYHOU/).
 
 </div>

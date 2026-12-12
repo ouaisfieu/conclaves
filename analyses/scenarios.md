@@ -13,7 +13,7 @@ chapo: "Le conclave peut finir de plusieurs façons. Plutôt que de jouer aux pr
 </div>
 
 <div class="encadre" markdown="1">
-**Point au 12 décembre, 0h45.** La quatrième journée a commencé vendredi à 15h, au lendemain d'un vote raté à la Chambre sur la ministre de la Justice, faute du vote de Georges-Louis Bouchez. Vooruit juge que l'index reste « un gros problème ». L'accord plancher (B) reste le plus probable. Le risque d'échec (C) monte un peu, non sur le budget mais sur la relation entre le MR et le CD&V. Le report du budget européen à fin janvier retire une échéance extérieure. Notre raisonnement : [Ce que dit la quatrième journée]({{ '/analyses/quatrieme-journee/' | relative_url }}).
+**Point au 12 décembre, 12h15 : le scénario C se réalise en partie.** Le conclave s'est séparé sans accord samedi vers 1h45, après le refus de Vooruit et du MR. Bart De Wever présente la démission de son gouvernement au Roi à 13h. Tout dépend maintenant du Palais. Si le Roi tient la démission en suspens, comme le 2 novembre, une relance reste possible, et avec elle un accord plancher (B), plus tardif et plus fragile. S'il l'accepte, on entre dans les conséquences décrites au scénario C : affaires courantes, douzièmes provisoires, élections anticipées possibles. La recomposition (D) redevient une hypothèse à surveiller. Nous avions jugé l'échec « moins plausible à court terme » : nous expliquons pourquoi nous nous sommes trompés dans [Pourquoi le conclave a échoué]({{ '/analyses/chute/' | relative_url }}).
 </div>
 
 <section class="scenario" markdown="1">

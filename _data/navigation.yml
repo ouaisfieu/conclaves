@@ -46,6 +46,9 @@ comprendre:
     resume: "De « Arizona » à « Entité I », les mots de la crise expliqués simplement."
 
 analyses:
+  - titre: "Pourquoi le conclave a échoué"
+    url: /analyses/chute/
+    resume: "Deux refus venus de bords opposés, une confiance brisée par l'affaire Verlinden, un Roi qui doit trancher : ce que l'on sait de l'échec, et ce que nous avions mal lu."
   - titre: "Ce que dit la quatrième journée"
     url: /analyses/quatrieme-journee/
     resume: "Une majorité qui ne trouve pas son quorum, un index toujours bloquant, un sommet européen qui se dérobe : notre lecture du 10 et du 11 décembre."

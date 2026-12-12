@@ -12,6 +12,7 @@ Les événements les plus récents sont en haut.
 
 | Date | Événement |
 |---|---|
+| **12 décembre** | Fin de la quatrième journée vers 1h45, sans accord ; Vooruit et le MR refusent le projet d'accord-cadre ; Bart De Wever présente la démission du gouvernement au Roi à 13h |
 | **11 décembre** | Quatrième journée à partir de 15h, sous la tension de l'affaire Verlinden ; Vooruit juge la proposition encore insuffisante ; le budget européen est renvoyé à fin janvier |
 | **10 décembre** | Pas de conclave ; à la Chambre, la motion de soutien à la ministre de la Justice échoue faute de quorum, sans le vote de Georges-Louis Bouchez |
 | **9-10 décembre** | Troisième journée, de 16h à 2h du matin, sans accord : Bart De Wever met sur la table une nouvelle proposition ; le même jour, la ministre de la Justice est entendue à la Chambre après une perquisition dans son cabinet |
