@@ -8,16 +8,16 @@
 etat: echec
 
 # Titre de l'accueil : la question du moment.
-titre: "Le conclave a échoué : De Wever remet la démission du gouvernement"
+titre: "Le Roi accepte la démission : le gouvernement De Wever en affaires courantes"
 
 # Texte court (une ou deux phrases).
 message: >-
-  Après quatre journées, le conclave s'est séparé samedi vers 1h45 sans accord : selon plusieurs sources, Vooruit et le MR ont refusé le projet d'accord-cadre du Premier ministre.
-  Bart De Wever présente la démission de son gouvernement au Roi ce samedi à 13h. La décision du Roi n'est pas connue.
+  Après l'échec du conclave dans la nuit de vendredi à samedi, Bart De Wever a remis la démission de son gouvernement au Roi à 13h.
+  Vers 15h, le Palais a annoncé que le Roi l'acceptait et chargeait le gouvernement d'expédier les affaires courantes. Ni consultations ni mission ne sont annoncées : une autre majorité ou des élections anticipées restent possibles.
 
 # Montant déjà identifié sur l'objectif, en milliards (affiché en jauge).
 identifie: 8
 objectif: 10
 
 # Date et heure de la dernière mise à jour (heure de Bruxelles).
-mis_a_jour: "12 décembre 2026, 12h15"
+mis_a_jour: "12 décembre 2026, 17h30"

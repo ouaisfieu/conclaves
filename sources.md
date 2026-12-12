@@ -176,6 +176,21 @@ Pour la mise à jour du 9 décembre à 9h, nous avons cherché en français et e
 
 **Sources inaccessibles à nos outils :** le direct de la VRT (bloqué), les articles complets de De Standaard, De Tijd et HLN (accès payant ou bloqué), Knack, Le Vif et Trends (erreur d'accès), Le Soir (chapô seulement). Leur contenu ne nous est connu que lorsqu'un autre média le cite.
 
+## Recherche du 12 décembre, fin d'après-midi : la démission acceptée {#recherche-12-decembre-soir}
+
+Pour la page [Les dernières nouvelles]({{ '/actualites/' | relative_url }}), nous avons cherché en français, en néerlandais et en anglais.
+
+| Élément | Statut |
+|---|---|
+| Le Roi accepte la démission, gouvernement en affaires courantes | **Confirmé** (L'Avenir, 21News, NOS, Brussels Times, La DH) |
+| Texte du communiqué du Palais | **Cité par L'Avenir**, non lu sur le site du Palais |
+| Heure de l'annonce, vers 15h | **Confirmé** (La DH ; L'Avenir publie à 15h05) |
+| Refus du MR | **Contradictoire** : oui selon les sources du matin (Belga), non selon 21News et La DH l'après-midi. Sources anonymes des deux côtés |
+| Vetos des Engagés (bpost, SNCB, statut d'artiste, norme de soins, coopération) | **Une seule source** (La DH), anonyme |
+| Propos de Peter De Roover et de Theo Francken | **Titres seuls** du direct de la VRT, non lisible |
+| Communes invitées à préparer des élections anticipées | **Non vérifié** (Brussels Times seul) |
+| Réactions de Rousseau, Bouchez, Mahdi après 15h | **Non trouvées** |
+
 ## Recherche du 12 décembre après-midi : les scénarios de sortie {#recherche-12-decembre-scenarios}
 
 Pour la page [Après la démission]({{ '/analyses/sortie-de-crise/' | relative_url }}), nous avons croisé la Constitution, une analyse du CRISP, les précédents de 2010-2011, 2018 et 2019-2020, deux sondages de novembre et les articles de la RTBF, de L'Avenir, de 21News, de P-Magazine et de la NOS.

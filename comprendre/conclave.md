@@ -40,10 +40,10 @@ Pour janvier à mars 2027, ces douzièmes ont déjà été approuvés par le Con
 ## Et si le conclave échoue ?
 
 <div class="encadre" markdown="1">
-**12 décembre 2026.** Le conclave a échoué : après quatre journées, Vooruit et le MR ont refusé le projet d'accord-cadre du Premier ministre, qui présente la démission de son gouvernement au Roi. Notre lecture : [Pourquoi le conclave a échoué]({{ '/analyses/chute/' | relative_url }}).
+**12 décembre 2026.** Le conclave a échoué : après quatre journées, Vooruit et le MR ont refusé le projet d'accord-cadre du Premier ministre, qui présente la démission de son gouvernement au Roi. Notre lecture : [Pourquoi le conclave a échoué]({{ '/analyses/chute/' | relative_url }}). Vers 15h, le Roi a accepté la démission : le gouvernement est en affaires courantes ([Les dernières nouvelles]({{ '/actualites/' | relative_url }})).
 </div>
 
-Bart De Wever a lié son maintien à un accord avant le 31 décembre. Sa démission, remise au Roi le 2 novembre, a été tenue en suspens. Si elle devient effective, plusieurs chemins existent, et aucun n'est automatique :
+Bart De Wever a lié son maintien à un accord avant le 31 décembre. Sa démission, remise au Roi le 2 novembre, avait été tenue en suspens. La seconde, remise le 12 décembre, a été acceptée. Plusieurs chemins existent désormais, et aucun n'est automatique :
 
 - **Affaires courantes.** Le gouvernement démissionnaire continue à gérer le quotidien, sans pouvoir prendre de décisions nouvelles. Les douzièmes provisoires peuvent être prolongés.
 - **Une autre majorité.** Anders s'est dit prêt à remplacer Vooruit. Mais l'Arizona sans Vooruit n'aurait que 76 sièges sur 150, et Les Engagés ont refusé.
