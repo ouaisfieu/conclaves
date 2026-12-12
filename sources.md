@@ -176,6 +176,19 @@ Pour la mise à jour du 9 décembre à 9h, nous avons cherché en français et e
 
 **Sources inaccessibles à nos outils :** le direct de la VRT (bloqué), les articles complets de De Standaard, De Tijd et HLN (accès payant ou bloqué), Knack, Le Vif et Trends (erreur d'accès), Le Soir (chapô seulement). Leur contenu ne nous est connu que lorsqu'un autre média le cite.
 
+## Recherche du 12 décembre après-midi : les scénarios de sortie {#recherche-12-decembre-scenarios}
+
+Pour la page [Après la démission]({{ '/analyses/sortie-de-crise/' | relative_url }}), nous avons croisé la Constitution, une analyse du CRISP, les précédents de 2010-2011, 2018 et 2019-2020, deux sondages de novembre et les articles de la RTBF, de L'Avenir, de 21News, de P-Magazine et de la NOS.
+
+| Élément | Statut |
+|---|---|
+| Assentiment de la Chambre à la majorité absolue pour dissoudre après une démission (art. 46) | **Confirmé** (texte coordonné de la Constitution, Sénat) |
+| Répartition des sièges (Arizona 80) | **Reconstituée** (L'Avenir, RTBF). L'Avenir donne 24 sièges à la N-VA, incohérent avec son propre total : nous retenons 23 |
+| Majorité avec Anders : 76 sièges avec Dedecker | **Confirmé** (RTBF, L'Avenir) |
+| Calculs par groupe linguistique, majorités « sans le MR » et « sans la N-VA » | **Nos calculs**, non vérifiés |
+| Magnette « ouvert à des négociations avec la N-VA » | **Titre seul** (Business AM, article payant), en tension avec sa déclaration du 13 novembre |
+| Décision du Roi | **Inconnue** au moment de publier |
+
 ## Recherche du 12 décembre à midi : la crise {#recherche-12-decembre-midi}
 
 Pour vérifier le diagnostic de crise, nous avons cherché en français, en néerlandais et en anglais : la fin de la séance de vendredi, la décision du Premier ministre, les réactions et le rôle du Roi.
