@@ -54,7 +54,7 @@ Trois chemins, aucun automatique :
 - **Le Roi accepte la démission.** Le gouvernement passe en affaires courantes. Les douzièmes provisoires, déjà votés en commission pour janvier à mars, assurent la continuité. Des élections anticipées deviennent possibles, ce que réclame le Vlaams Belang.
 - **Une autre majorité se cherche**, par exemple sans Vooruit et avec Anders. Mais elle n'aurait que 76 sièges sur 150, et le MR, qui a lui aussi refusé le texte, en serait le pivot.
 
-Ce que nous ne savons pas : la décision du Roi, et ce que chaque parti lui dira s'il consulte.
+Ce que nous ne savons pas : la décision du Roi, et ce que chaque parti lui dira s'il consulte. Nous détaillons chacun de ces chemins, avec les règles, les précédents et les chiffres, dans [Après la démission : les scénarios de sortie de crise]({{ '/analyses/sortie-de-crise/' | relative_url }}).
 
 ## Ce que nous avions mal lu
 

@@ -49,7 +49,7 @@ Bart De Wever a lié son maintien à un accord avant le 31 décembre. Sa démiss
 - **Une autre majorité.** Anders s'est dit prêt à remplacer Vooruit. Mais l'Arizona sans Vooruit n'aurait que 76 sièges sur 150, et Les Engagés ont refusé.
 - **Des élections anticipées.** Possibles, mais rares en Belgique, et sans garantie de clarifier la situation.
 
-Les conséquences possibles de chacun de ces chemins sont détaillées dans [Quatre scénarios]({{ '/analyses/scenarios/' | relative_url }}).
+Les conséquences possibles de chacun de ces chemins sont détaillées dans [Après la démission : les scénarios de sortie de crise]({{ '/analyses/sortie-de-crise/' | relative_url }}), avec les règles constitutionnelles, les précédents et l'arithmétique de la Chambre.
 
 [^rtbf]: [RTBF, 7/12/2026](https://www.rtbf.be/article/conclave-budgetaire-au-federal-les-presidents-de-l-arizona-reunis-au-lambermont-des-14-heures-11826519).
 [^21n]: [La Libre, 7/12/2026](https://www.lalibre.be/belgique/politique-belge/2026/12/07/direct-le-conclave-de-la-derniere-chance-debute-ce-lundi-apres-une-nouvelle-mise-en-garde-de-conner-rousseau-je-vais-le-repeter-4YXLZBP3L5CWNL47OOMESQBCIY/) et [21News, 7/12/2026](https://www.21news.be/larizona-entre-en-conclave-bouchez-fixe-sa-priorite-la-relance-de-leconomie-du-pays/).
