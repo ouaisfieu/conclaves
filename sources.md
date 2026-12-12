@@ -176,6 +176,35 @@ Pour la mise à jour du 9 décembre à 9h, nous avons cherché en français et e
 
 **Sources inaccessibles à nos outils :** le direct de la VRT (bloqué), les articles complets de De Standaard, De Tijd et HLN (accès payant ou bloqué), Knack, Le Vif et Trends (erreur d'accès), Le Soir (chapô seulement). Leur contenu ne nous est connu que lorsqu'un autre média le cite.
 
+## Vérification d'un document transmis le 12 décembre au soir {#verification-12-decembre}
+
+L'auteur du site nous a transmis un document de synthèse, « Crise du Gouvernement Belge », avec 43 sources. Il demandait de croiser chaque information. Nous n'avons rien repris tel quel. Une de ses sources est un autre site de l'auteur (ouaisfieu.github.io/novembre) : nous ne la comptons jamais comme confirmation.
+
+| Affirmation du document | Statut | Comment nous l'avons vérifié |
+|---|---|---|
+| Le Roi accepte la démission après près de deux heures d'audience | **Confirmé** | L'Avenir, 21News, NOS, La DH |
+| Message de De Wever aux Belges : « des mois de silence », « dix milliards » | **Confirmé** | Texte publié par L'Avenir à 18h55. Le document parle d'une vidéo, ce que dit TVL, illisible pour nous |
+| Dernière proposition révélée par Mahdi : 1,2 milliard des plus aisés, comptes-titres, précompte, pas de saut d'index, pas de suppression d'un jour de congé | **Confirmé en partie** | 21News/Belga pour tout. L'Avenir confirme 1,2 milliard, comptes-titres, précompte, un milliard pour l'économie et la norme de soins de 3 %, pas le reste |
+| Mahdi : « jeux politiques », risque de « faillite » | **Confirmé** | 21News/Belga, Redactie24 |
+| Mahdi juge que des élections ne résoudront rien | **Non confirmé** | C'est le titre de Redactie24, mais l'article ne contient aucune citation de Mahdi sur les élections |
+| Motion Verlinden : 74 voix pour, 1 contre, six députés malades, Bouchez ne vote pas | **Confirmé** | BX1 |
+| Verougstraete : majorité avec Anders « trop fragile », « De Wever devra encore jouer un rôle » | **Confirmé** | BX1 |
+| Magnette : « révolution fiscale » | **Confirmé** | L-Post |
+| Hedebouw, Ecolo, De Gucht, Van Grieken, De Smet | **Confirmé** | L'Avenir, L-Post, La Libre |
+| Groen : naufrage causé par les « ego » | **Non trouvé** | Source citée (BRUZZ) lue dans une version du matin, sans cette réaction |
+| Agoria : « le pire moment » | **Confirmé** | BX1 (Bart Steukers) |
+| Voka : dette qui augmente de 93.000 euros par minute | **Confirmé comme citation** | Nnieuws (Tom Laveren, Voka Malines-Campine). Le chiffre lui-même n'est pas sourcé |
+| Voka (Frank Beckx) : pas d'élections comme fuite en avant | **Non vérifié** | Source illisible |
+| Ivan De Vadder : « nous allons vers des élections » | **Confirmé** | Nnieuws, NOS |
+| Le MR conteste avoir pu se prononcer sur l'ultime texte | **Confirmé comme version du MR** | 21News, L'Avenir, La DH. Toujours de sources anonymes |
+| Selon Knack, Bouchez avait remis en cause plus tôt des recettes acquises ; il aurait accusé Peter De Roover du vote raté ; la N-VA jugeait son attitude « puérile » | **Non vérifié** | Knack et Le Vif illisibles pour nous |
+| Politologues Audrey Vandeleene (ULB) et Dave Sinardet (VUB) sur les gagnants et perdants d'élections | **Non vérifié** | Le Vif illisible |
+| L'acceptation rend caduques les motions pendantes, dont celles sur Verlinden | **Non vérifié** | TVL illisible. Plausible, mais nous ne l'affirmons pas |
+| Dissolution : « soit » déclaration de révision, « soit » rejet d'une motion de confiance | **Incomplet** | L'article 46 prévoit aussi, après une démission, la dissolution avec l'assentiment de la Chambre à la majorité absolue. C'est le cas qui s'applique aujourd'hui |
+| Vote de confiance de février 2025 : 81 pour, 66 contre, 3 « absents » | **À nuancer** | Wikipédia parle de 3 abstentions, pas d'absents |
+| Novembre : le Roi « rejette finalement » la démission | **Confirmé** | 21News et Bruzz parlent d'un refus après le suspens |
+| Déficit au-delà de 5 % du PIB, dette à 110 % en 2026 selon la Commission, F-35 à 20 milliards | **Non vérifié ici** | Hors du périmètre de cette mise à jour |
+
 ## Recherche du 12 décembre, fin d'après-midi : la démission acceptée {#recherche-12-decembre-soir}
 
 Pour la page [Les dernières nouvelles]({{ '/actualites/' | relative_url }}), nous avons cherché en français, en néerlandais et en anglais.

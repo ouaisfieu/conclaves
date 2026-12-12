@@ -6,7 +6,7 @@ description: "Le Roi a accepté la démission du gouvernement De Wever, qui pass
 chapo: "Samedi 12 décembre, vers 15h, le Palais a annoncé que le Roi acceptait la démission du gouvernement De Wever. Le gouvernement Arizona passe en affaires courantes. Voici ce que l'on sait en fin d'après-midi, source par source, et ce que l'on ne sait pas encore."
 ---
 
-<p class="meta">Point au samedi 12 décembre 2026, vers 17h30. Cette page rassemble les éléments les plus récents. Elle sera mise à jour.</p>
+<p class="meta">Point au samedi 12 décembre 2026, vers 19h30 (première version à 17h30). Cette page rassemble les éléments les plus récents. Elle sera mise à jour.</p>
 
 ## L'essentiel
 
@@ -14,9 +14,49 @@ chapo: "Samedi 12 décembre, vers 15h, le Palais a annoncé que le Roi acceptait
 
 - **Le Roi a accepté la démission.** Bart De Wever est arrivé au Palais vers 13h. L'audience a duré près de deux heures. Selon le communiqué du Palais, cité par L'Avenir, « le Premier ministre lui a remis la démission de son gouvernement suite à l'échec des négociations budgétaires. Le Roi a accepté cette démission et chargé le gouvernement d'expédier les affaires courantes »[^lav].
 - **L'annonce est tombée vers 15h**, selon La DH. L'Avenir l'a publiée à 15h05[^dh][^lav].
-- **Bart De Wever est reparti sans faire de commentaire**[^lav].
+- **Bart De Wever est reparti sans faire de commentaire**[^lav]. Il s'est exprimé plus tard par un message aux Belges (voir plus bas).
 - **Le gouvernement est en affaires courantes.** Il continue de gérer le quotidien, sans pouvoir lancer de politique nouvelle. L'État fonctionnera avec des douzièmes provisoires, déjà approuvés en commission pour janvier à mars[^bt][^bx1].
 - **C'est la différence avec novembre.** Le 2 novembre, le Roi avait tenu la démission en suspens et consulté les présidents de parti. Cette fois, il l'accepte le jour même[^nov].
+
+## Le message de Bart De Wever
+
+<span class="tag fait">Faits</span>
+
+En fin d'après-midi, le Premier ministre démissionnaire a adressé un message aux Belges. L'Avenir en publie le texte à 18h55. TVL le présente comme une vidéo[^dwmsg][^tvl].
+
+- « Je vous dois donc des explications. Après des mois de silence, je souhaite vous les fournir. »
+- Il rappelle l'objectif d'un effort de « dix milliards d'euros d'ici 2029 ».
+- « Mais la volonté politique d'y parvenir a fait défaut. » « Ma déception est particulièrement grande. »
+- « Mais l'histoire nous enseigne qu'une crise profonde marque aussi toujours un tournant. »
+
+Il ne nomme aucun parti et ne parle pas d'élections[^dwmsg].
+
+## Ce que contenait la dernière proposition
+
+<span class="tag fait">Faits</span>, selon le président du CD&V.
+
+Samedi après-midi, Sammy Mahdi a révélé une partie du dernier tableau du Premier ministre. Nous le connaissons par 21News, qui reprend Belga (16h05), et par L'Avenir (17h21), qui en confirme une partie[^mahdi][^lavbat].
+
+<div class="table-wrap" markdown="1">
+
+| Élément | Selon 21News/Belga | Confirmé par L'Avenir |
+|---|---|---|
+| Contribution des épaules les plus larges : 1,2 milliard | Oui | Oui |
+| Taxe progressive sur les comptes-titres à partir d'un million | Oui | Oui (sans le seuil) |
+| Précompte mobilier jusqu'à 33 % sur les gros revenus mobiliers | Oui | Oui, « pour certains contribuables » |
+| Mesures contre les abus des sociétés de management | Oui | Non mentionné |
+| Un milliard pour soutenir l'économie, baisse des charges salariales | Oui | Oui (le milliard) |
+| Norme de croissance des soins de santé de 3 % au-delà de l'indexation | Oui | Oui |
+| Hausse modérée du ticket modérateur | Oui | Non mentionné |
+| Pas de suppression d'un jour de congé | Oui | Non mentionné |
+| Pas de saut d'index, pécule de vacances des pensionnés indexé | Oui | Non mentionné |
+| Réforme de l'indexation renvoyée aux partenaires sociaux, impact budgétaire limité | Oui | Non mentionné |
+
+</div>
+
+Sammy Mahdi juge l'absence d'accord « particulièrement décevante et tout simplement irresponsable ». Il dénonce les « petits jeux politiques » et ajoute que faire des compromis en temps de crise « n'est pas un signe de faiblesse, mais de courage politique »[^mahdi]. Selon Redactie24, il prévient que sans intervention, le pays « risque de foncer vers la faillite » (traduit du néerlandais)[^r24]. C'est un avertissement politique, pas une prévision économique.
+
+<span class="tag analyse">Analyse</span> Si cette liste est exacte, le dernier tableau faisait plusieurs pas vers Vooruit : pas de saut d'index, une contribution des plus aisés de 1,2 milliard, proche des 1,1 milliard que réclamait Vooruit. Vooruit l'a pourtant refusé. Selon L'Avenir, Conner Rousseau exigeait des garanties sur l'indexation automatique des salaires[^lavbat]. Nous ne connaissons pas la version de Vooruit sur ce tableau. Mahdi est un négociateur, pas un observateur neutre.
 
 ## Ce que dit le communiqué, et ce qu'il ne dit pas
 
@@ -36,7 +76,7 @@ Deux récits publiés samedi après-midi, par 21News (13h27) et La DH (15h14), �
 
 - **Trois options.** Vendredi soir, Bart De Wever a soumis une dernière proposition. Selon 21News, elle ne changeait que trois ou quatre lignes par rapport à la précédente. Il a laissé trois choix aux présidents : « oui », « non », ou « analysez la proposition et revenez vers moi demain midi »[^dhc][^21n].
 - **Rousseau a dit non tout de suite** et a quitté le bureau du Premier ministre vers 1h45. Selon 21News, il est parti « sans même que l'ensemble de ses partenaires aient eu l'occasion de se prononcer »[^21n][^dhc].
-- **Le MR n'aurait pas refusé.** Selon 21News, Georges-Louis Bouchez « n'a tout simplement pas eu l'occasion de s'exprimer » sur la dernière proposition. Selon La DH, il aurait même défendu Rousseau, en reprochant au Premier ministre de ne pas avoir trouvé un compromis respectant les lignes rouges de Vooruit[^21n][^dhc].
+- **Le MR n'aurait pas refusé.** Selon 21News, Georges-Louis Bouchez « n'a tout simplement pas eu l'occasion de s'exprimer » sur la dernière proposition. Selon La DH, il aurait même défendu Rousseau, en reprochant au Premier ministre de ne pas avoir trouvé un compromis respectant les lignes rouges de Vooruit. L'Avenir confirme que le MR n'a pas approuvé le dernier tableau sans avoir pu se prononcer, et que Bouchez a jugé le refus de Rousseau prévisible[^21n][^dhc][^lavbat].
 - **Les Engagés ont posé plusieurs vetos**, selon La DH : un effort de 50 millions demandé à bpost, un effort demandé à la SNCB, le statut d'artiste, la norme de croissance des soins de santé et la coopération au développement[^dhc].
 - **La méthode du Premier ministre est critiquée.** Une source de l'Arizona, citée par La DH, juge que le tableau budgétaire avait à peine changé en six mois. Un proche d'un négociateur néerlandophone dénonce une « phase de dramatisation », alors que l'échéance était le 31 décembre[^dhc].
 
@@ -53,19 +93,21 @@ Deux récits publiés samedi après-midi, par 21News (13h27) et La DH (15h14), �
 | Qui | Ce qu'il ou elle dit | Source |
 |---|---|---|
 | Yvan Verougstraete, président des Engagés | « Aujourd'hui, j'ai mal à mon pays. » « Est-ce qu'on a intérêt aujourd'hui à cliver et à aller pointer la responsabilité de l'un ou l'autre ? Je ne crois pas. » « Si jamais on va aux élections, c'est minimum huit mois. » Plus tard : « Les seules élections ne suffiront pas à le faire » | 21News, 13h21[^verou] ; L'Avenir[^lav] |
+| Yvan Verougstraete, en début d'après-midi | Une majorité avec Anders et Dedecker serait « trop fragile ». « Bart De Wever devra encore jouer un rôle » | BX1[^bx1d] |
+| Sammy Mahdi, président du CD&V | « Particulièrement décevant et tout simplement irresponsable. » Dénonce les « petits jeux politiques » | 21News/Belga[^mahdi] |
 | Valerie Van Peel, présidente de la N-VA | « Certains n'ont plus le courage de faire ce qu'il faut » | L'Avenir[^lav] |
 | Theo Francken (N-VA), ministre de la Défense | « Certains présidents feraient mieux de se regarder eux-mêmes » (traduit du néerlandais) | Titre du direct de la VRT[^vrt] |
 | Frédéric De Gucht, président d'Anders | « C'est un manque de vision et de courage » | L'Avenir[^lav] |
-| Raoul Hedebouw, président du PTB | Résumé : De Wever préfère démissionner plutôt que de faire contribuer les millionnaires | L'Avenir[^lav] |
-| Marie-Colline Leroy et Gilles Vanden Burre, Ecolo | Le gouvernement, « la chronique d'un échec annoncé » | L'Avenir[^lav] |
-| Paul Magnette, président du PS | Résumé : le PS ne sauvera pas « un gouvernement mourant ». C'est la ligne qu'il défendait déjà le 2 novembre : « On ne va pas aller dépanner un gouvernement moribond » | Brussels Times[^bt] ; 21News, 2/11[^magn] |
+| Raoul Hedebouw, président du PTB | De Wever « préfère encore démissionner » plutôt que de faire contribuer les millionnaires. « Nous avons assez payé » | L'Avenir[^lav] ; L-Post[^lpost] |
+| Marie-Colline Leroy et Gilles Vanden Burre, Ecolo | Le gouvernement, « la chronique d'un échec annoncé ». Il « s'est déchiré sur tout, sauf quand il fallait faire des économies sur notre dos » | L'Avenir[^lav] ; L-Post[^lpost] |
+| Paul Magnette, président du PS | « Il est temps de changer de cap. Il faut une véritable révolution fiscale, plus juste et plus équitable. » Selon le Brussels Times, le PS ne sauvera pas un gouvernement « mourant », la ligne qu'il défendait déjà le 2 novembre : « On ne va pas aller dépanner un gouvernement moribond » | L-Post[^lpost] ; Brussels Times[^bt] ; 21News, 2/11[^magn] |
 | Tom Van Grieken, président du Vlaams Belang | « Il est temps d'organiser des élections anticipées » | La Libre, midi[^reac] |
 | Georges Dallemagne, député des Engagés | « L'histoire retiendra l'immense irresponsabilité de certains leaders politiques » | La Libre, midi[^reac] |
-| François De Smet, DéFI | « Honte à vous » | La Libre, midi[^reac] |
+| François De Smet, DéFI | « Honte à vous. » L'Arizona « sombre comme il a gouverné : dans le chaos » | La Libre, midi[^reac] ; L-Post[^lpost] |
 
 </div>
 
-**Ce que nous n'avons pas trouvé.** Nous n'avons trouvé aucune déclaration lisible de Conner Rousseau, de Georges-Louis Bouchez ni de Sammy Mahdi après l'annonce du Palais. Le direct de la VRT, qui en contient peut-être, n'est pas lisible par nos outils.
+**Ce que nous n'avons pas trouvé.** Nous n'avons trouvé aucune déclaration lisible de Conner Rousseau ni de Georges-Louis Bouchez après l'annonce du Palais. Le direct de la VRT, qui en contient peut-être, n'est pas lisible par nos outils. Groen aurait parlé d'un naufrage causé par les « ego », selon un document qui nous a été transmis : nous n'avons pas trouvé la source.
 
 ## Les réactions économiques et sociales
 
@@ -75,8 +117,11 @@ Deux récits publiés samedi après-midi, par 21News (13h27) et La DH (15h14), �
 - **Febelfin** : il faut de la stabilité et une politique budgétaire crédible. Des affaires courantes prolongées ajouteraient de l'incertitude[^soc].
 - **L'UCM** juge la démission irresponsable. Selon son enquête auprès des PME wallonnes et bruxelloises, 74,6 % disent que la crise leur nuit déjà[^soc].
 - **Comeos** (Pascal De Greef) : « Une crise politique ne peut pas mettre notre économie sur pause »[^lav].
+- **Agoria** (Bart Steukers) : « La démission de ce gouvernement ne pouvait pas survenir à un pire moment. » Des mesures sur l'énergie abordable, l'investissement et le marché du travail « risquent désormais d'être mises en veilleuse »[^agoria].
+- **Voka Malines-Campine** (Tom Laveren) : « Mettez tout en œuvre pour faire quand même approuver le budget. » Il affirme que la dette publique augmente de « 93.000 euros » par minute, un chiffre dont la source n'est pas donnée (traduit du néerlandais)[^voka].
+- **Fedustria** (Karla Basselier) juge aussi le moment le pire possible. **L'UCM** (Pierre-Frédéric Nyst) demande d'écouter les entrepreneurs plutôt que les logiques électorales[^lpost].
 - **La FGTB** (Selena Carbonero Fernandez) veut un changement de cap, pas un remaniement, et la protection du pouvoir d'achat[^soc].
-- **Synova**, syndicat libre, se dit profondément déçu : le pays est « à nouveau paralysé »[^lav][^soc].
+- **Synova**, syndicat libre, se dit profondément déçu : le pays est « à nouveau paralysé ». Gert Truyens : « Nous craignons que ces errements politiques pèsent lourdement sur la vie des travailleurs »[^lav][^soc][^lpost].
 - **La Coalition Climat** regrette que le climat ait été absent des discussions budgétaires[^soc].
 
 ## Et maintenant ?
@@ -89,6 +134,8 @@ Deux récits publiés samedi après-midi, par 21News (13h27) et La DH (15h14), �
 
 - **Une autre majorité.** La combinaison la plus citée remplace Vooruit par Anders, avec le député indépendant Jean-Marie Dedecker. Elle n'aurait qu'un siège de marge[^lav]. Selon le Brussels Times, Anders soutiendrait des économies, sans s'engager à entrer dans une coalition[^bt]. Les Engagés avaient refusé cette option fin novembre.
 - **Des élections anticipées**, que le Brussels Times juge désormais « plus probables », début 2027[^bt]. Le même journal affirme que les communes ont été invitées dès fin novembre à se préparer à un scrutin anticipé. Nous n'avons pas pu le vérifier. Si la Chambre donne son assentiment à la dissolution, le scrutin doit avoir lieu dans les 40 jours[^art46]. Yvan Verougstraete prévient que des élections, c'est « minimum huit mois » d'incertitude, formation comprise[^verou].
+
+**Quel calendrier si élections il y a ?** Selon BX1, un scrutin le 31 janvier est « théoriquement envisageable », mais serré. Février est compliqué par les congés scolaires, d'abord au nord, puis au sud. À défaut, mars[^bx1d]. Le journaliste Ivan De Vadder (VRT) est catégorique : « Le gouvernement est tombé, nous allons vers des élections »[^nn]. 21News nuance en soirée : « rien ne dit à ce stade que les élections anticipées sont certaines », et cite d'autres pistes, comme un médiateur, une Arizona II ou un nouvel accord de gouvernement[^21pas]. BX1 évoque aussi un budget voté par 76 députés sans gouvernement stable[^bx1d].
 
 **Ce que les élections supposent.** Il faut 76 voix pour dissoudre. Les partis qui réclament ouvertement des élections n'en ont pas autant. Il faudra donc qu'une partie de l'ancienne majorité les accepte. Le détail des règles, des précédents et des chiffres est dans [Après la démission : les scénarios de sortie de crise]({{ '/analyses/sortie-de-crise/' | relative_url }}).
 
@@ -108,6 +155,8 @@ Deux récits publiés samedi après-midi, par 21News (13h27) et La DH (15h14), �
 - Le communiqué du Palais est cité par L'Avenir. Nous ne l'avons pas lu sur le site du Palais.
 - Plusieurs réactions sont des résumés de presse, signalés comme tels.
 - Les coulisses de la dernière nuit reposent sur des sources anonymes, et contredisent en partie les informations du matin.
+- La mise à jour de 19h30 s'appuie en partie sur un document transmis par l'auteur du site. Nous n'en avons repris que ce que nous avons pu retrouver dans d'autres sources. Le détail est dans [Sources]({{ '/sources/' | relative_url }}#verification-12-decembre).
+- Le Vif, Knack et TVL n'étaient pas lisibles par nos outils.
 </div>
 
 [^lav]: [L'Avenir, direct du 12/12/2026, 15h05](https://www.lavenir.net/actu/belgique/politique/2026/12/12/crise-gouvernementale-en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-ROTP2CBASFAZRKH2D7KR43X65E/).
@@ -125,3 +174,14 @@ Deux récits publiés samedi après-midi, par 21News (13h27) et La DH (15h14), �
 [^magn]: [21News, 2/11/2026](https://www.21news.be/paul-magnette-ps-on-ne-va-pas-aller-depanner-un-gouvernement-moribond/).
 [^reac]: [La Libre, 12/12/2026, 12h03](https://www.lalibre.be/belgique/politique-belge/2026/12/12/irresponsabilite-immense-honte-a-vous-les-reactions-politiques-se-multiplient-apres-lannonce-de-la-demission-du-gouvernement-de-wever-IXSBVDC3SNFE7JNO5NEWULYHOU/).
 [^soc]: [RTBF, 12/12/2026 : « Patronat, syndicats et société civile réagissent »](https://www.rtbf.be/article/chute-du-gouvernement-federal-patronat-syndicats-et-societe-civile-reagissent-11829281).
+[^dwmsg]: [L'Avenir, 12/12/2026, 18h55 : « Voici le message du Premier ministre Bart De Wever aux Belges »](https://www.lavenir.net/actu/belgique/politique/2026/12/12/crise-politique-en-belgique-voici-le-message-du-premier-ministre-bart-de-wever-aux-belges-apres-avoir-presente-sa-demission-au-roi-philippe-WBQIFCF2YJFZBEG5ZJW3A7R7OQ/).
+[^tvl]: [TVL, 12/12/2026](https://www.tvl.be/nieuws/bart-de-wever-reageert-op-zijn-ontslag-in-videoboodschap-ik-ben-u-uitleg-verschuldigd-184852), titre seul : le site n'était pas lisible par nos outils.
+[^mahdi]: [21News/Belga, 12/12/2026, 16h05 : « Sammy Mahdi dévoile la proposition de De Wever »](https://www.21news.be/sammy-mahdi-devoile-la-proposition-de-de-wever/).
+[^lavbat]: [L'Avenir, 12/12/2026, 17h21 : « Comment Bart De Wever a perdu la bataille du budget »](https://www.lavenir.net/actu/belgique/2026/12/12/comment-bart-de-wever-a-perdu-la-bataille-du-budget-larizona-face-a-limpossible-compromis-I4TAJ2WLJ5BB3PDQZNJK5USOXA/).
+[^r24]: [Redactie24, 12/12/2026, 17h30](https://www.redactie24.be/politiek/sammy-mahdi-legt-uit-waarom-nieuwe-verkiezingen-niet-de-oplossing-zijn-195672), en néerlandais. Le média ne précise pas où Mahdi a fait cette déclaration.
+[^bx1d]: [BX1, 12/12/2026](https://bx1.be/categories/politique/crise-au-federal-bart-de-wever-va-remettre-la-demission-du-gouvernement-au-roi/) pour Verougstraete, et [BX1, 12/12/2026, 15h42 : « Quels scénarios pour la suite ? »](https://bx1.be/categories/news/demission-du-gouvernement-de-wever-quels-scenarios-pour-la-suite/) pour le calendrier.
+[^lpost]: [L-Post, 12/12/2026, 18h09](https://lpost.be/la-demission-du-gouvernement-de-wever-suscite-la-colere-de-lopposition-et-inquiete-les-entreprises/).
+[^agoria]: [BX1, 12/12/2026, 12h29](https://bx1.be/categories/news/crise-gouvernementale-le-pire-moment-possible-pour-une-impasse-politique-regrette-agoria/).
+[^voka]: [Nnieuws, 12/12/2026, 15h22](https://nnieuws.be/artikel/voka-na-definitief-ontslag-de-wever-zet-alles-op-alles-om-begroting-alsnog-goed-te-keuren), en néerlandais.
+[^nn]: [Nnieuws, 12/12/2026, 15h17](https://nnieuws.be/artikel/koning-aanvaardt-ontslag-regering-de-wever-ivan-de-vadder-regering-gevallen-we-gaan-naar), en néerlandais. Citation traduite.
+[^21pas]: [21News, 12/12/2026, 18h09 : « Des élections anticipées ? Pas si vite »](https://www.21news.be/demission-de-bart-de-wever-des-elections-anticipees-pas-si-vite-analyse/). Article en partie payant.
