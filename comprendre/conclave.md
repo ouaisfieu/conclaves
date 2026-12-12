@@ -39,6 +39,10 @@ Pour janvier à mars 2027, ces douzièmes ont déjà été approuvés par le Con
 
 ## Et si le conclave échoue ?
 
+<div class="encadre" markdown="1">
+**12 décembre 2026.** Le conclave a échoué : après quatre journées, Vooruit et le MR ont refusé le projet d'accord-cadre du Premier ministre, qui présente la démission de son gouvernement au Roi. Notre lecture : [Pourquoi le conclave a échoué]({{ '/analyses/chute/' | relative_url }}).
+</div>
+
 Bart De Wever a lié son maintien à un accord avant le 31 décembre. Sa démission, remise au Roi le 2 novembre, a été tenue en suspens. Si elle devient effective, plusieurs chemins existent, et aucun n'est automatique :
 
 - **Affaires courantes.** Le gouvernement démissionnaire continue à gérer le quotidien, sans pouvoir prendre de décisions nouvelles. Les douzièmes provisoires peuvent être prolongés.

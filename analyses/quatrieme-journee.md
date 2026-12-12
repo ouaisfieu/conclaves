@@ -10,6 +10,10 @@ chapo: "Entre la troisième et la quatrième journée, la crise a débordé du L
 
 <p class="meta">Écrit dans la nuit du vendredi 11 au samedi 12 décembre 2026, à 0h45, pendant ou juste après la quatrième journée.</p>
 
+<div class="encadre" markdown="1">
+**Mise à jour du 12 décembre, 12h15.** La séance de vendredi s'est terminée vers 1h45 sans accord. Vooruit et le MR ont refusé le projet d'accord-cadre, et Bart De Wever présente la démission de son gouvernement au Roi. Voir [Pourquoi le conclave a échoué]({{ '/analyses/chute/' | relative_url }}).
+</div>
+
 ## Ce que l'on sait
 
 <span class="tag fait">Faits</span>

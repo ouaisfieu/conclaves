@@ -176,6 +176,21 @@ Pour la mise à jour du 9 décembre à 9h, nous avons cherché en français et e
 
 **Sources inaccessibles à nos outils :** le direct de la VRT (bloqué), les articles complets de De Standaard, De Tijd et HLN (accès payant ou bloqué), Knack, Le Vif et Trends (erreur d'accès), Le Soir (chapô seulement). Leur contenu ne nous est connu que lorsqu'un autre média le cite.
 
+## Recherche du 12 décembre à midi : la crise {#recherche-12-decembre-midi}
+
+Pour vérifier le diagnostic de crise, nous avons cherché en français, en néerlandais et en anglais : la fin de la séance de vendredi, la décision du Premier ministre, les réactions et le rôle du Roi.
+
+| Élément | Statut |
+|---|---|
+| Fin de la quatrième journée vers 1h45, sans accord | **Confirmé** (Belga via La Libre, 21News ; P-Magazine) |
+| SMS de De Wever aux vice-Premiers et démission présentée au Roi à 13h | **Confirmé** (Belga via DH, RTBF, Brussels Times ; NOS) |
+| Refus du projet d'accord-cadre par Vooruit **et** le MR | **Sources anonymes** (Brussels Times/Belga, RTBF, titre du direct VRT). La NOS ne cite que Vooruit |
+| Raisons du refus du MR | **Inconnues** |
+| Contenu du projet d'accord-cadre | **Non publié** |
+| Décision du Roi | **Inconnue** au moment de publier |
+| « À 13 heures, De Wever a présenté sa démission » (Business AM, publié à midi) | **Prématuré** : titre écrit avant les faits |
+| Citation de Bouchez à la sortie | Deux versions : « Dit heeft geen zin, het is laat » (P-Magazine), « déraillant complètement » (Business AM). Nous retenons la première, en néerlandais |
+
 ## Recherche du 12 décembre : ce qui n'a pas pu être vérifié {#recherche-12-decembre}
 
 Pour la mise à jour de la nuit du 11 au 12 décembre, nous avons cherché en français et en néerlandais : la journée sans conclave, la Chambre, l'affaire Verlinden, la quatrième journée, chacun des présidents et le budget européen.
