@@ -62,6 +62,12 @@ dossiers:
 #    quoi: "Les présidents se séparent sans accord, reprise mardi à 10h."
 #    source: "https://..."
 journal:
+  - quand: "12 décembre, 18h55"
+    quoi: "Message de Bart De Wever aux Belges : « Après des mois de silence », il dit vouloir s'expliquer. L'objectif était de « dix milliards d'euros d'ici 2029 », mais « la volonté politique d'y parvenir a fait défaut ». Il ne nomme aucun parti et ne parle pas d'élections."
+    source: "https://www.lavenir.net/actu/belgique/politique/2026/12/12/crise-politique-en-belgique-voici-le-message-du-premier-ministre-bart-de-wever-aux-belges-apres-avoir-presente-sa-demission-au-roi-philippe-WBQIFCF2YJFZBEG5ZJW3A7R7OQ/"
+  - quand: "12 décembre, 16h"
+    quoi: "Sammy Mahdi (CD&V) dévoile une partie du dernier tableau : 1,2 milliard demandé aux plus aisés, taxe progressive sur les comptes-titres, précompte mobilier jusqu'à 33 %, pas de saut d'index selon Belga. Il juge l'échec « tout simplement irresponsable »."
+    source: "https://www.21news.be/sammy-mahdi-devoile-la-proposition-de-de-wever/"
   - quand: "12 décembre, après-midi"
     quoi: "Réactions. Valerie Van Peel (N-VA) : « Certains n'ont plus le courage de faire ce qu'il faut. » Frédéric De Gucht (Anders) : « C'est un manque de vision et de courage. » Ecolo : « la chronique d'un échec annoncé ». Selon 21News et La DH, Rousseau a dit non sans attendre les autres, et Bouchez n'a pas eu l'occasion de répondre."
     source: "https://www.lavenir.net/actu/belgique/politique/2026/12/12/crise-gouvernementale-en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-ROTP2CBASFAZRKH2D7KR43X65E/"
