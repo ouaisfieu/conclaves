@@ -11,6 +11,10 @@ chapo: "Après quatre journées, le conclave s'est séparé sans accord, et Bart
 <p class="meta">Écrit le samedi 12 décembre 2026 à 12h15, avant le rendez-vous de 13h au Palais.</p>
 
 <div class="encadre" markdown="1">
+**Mise à jour du 13 décembre.** Conner Rousseau a expliqué son refus : le texte s'attaquait selon lui « lourdement » à l'indexation et remettait en question la contribution des millionnaires. Selon Sammy Mahdi, il ne prévoyait pourtant ni saut d'index ni suppression d'un jour de congé. Dimanche, le MR, le CD&V et Les Engagés parlent d'un « De Wever II ». Voir [Les dernières nouvelles]({{ '/actualites/' | relative_url }}).
+</div>
+
+<div class="encadre" markdown="1">
 **Mise à jour du 12 décembre, 17h30.** Le Roi a accepté la démission vers 15h ; le gouvernement est en affaires courantes. Deux récits de l'après-midi, par 21News et La DH, contredisent en partie la version du matin : selon eux, Rousseau a dit non sans attendre les autres, et Bouchez n'a pas eu l'occasion de répondre à la dernière proposition. Les deux versions reposent sur des sources anonymes. Voir [Les dernières nouvelles]({{ '/actualites/' | relative_url }}).
 </div>
 

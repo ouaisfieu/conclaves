@@ -11,6 +11,10 @@ chapo: "Bart De Wever a remis la démission de son gouvernement au Roi. Que peut
 <p class="meta">Écrit le samedi 12 décembre 2026, en début d'après-midi, pendant l'audience au Palais. La décision du Roi n'était pas connue au moment de la rédaction. Cette page sera mise à jour.</p>
 
 <div class="encadre" markdown="1">
+**Mise à jour du 13 décembre, 23h30 : vers un « De Wever II » ?** Dimanche, le MR, le CD&V et Les Engagés ont plaidé pour une relance avec le même Premier ministre, un « De Wever II », et contre des élections. La N-VA a annoncé qu'elle ne votera pas une motion de dissolution mardi. Le PS réclame des élections, le PTB les juge risquées, Vooruit ne s'est pas positionné. Cela confirme le veto de fait que nous décrivons plus bas : les partis opposés ou réticents pèsent 67 sièges. Un « De Wever II » relève de notre scénario 2 (une mission royale) puis d'une majorité retrouvée : il faudrait un nouvel accord, une prestation de serment et un vote de confiance. Détails dans [Les dernières nouvelles]({{ '/actualites/' | relative_url }}).
+</div>
+
+<div class="encadre" markdown="1">
 **Mise à jour du 12 décembre, 17h30 : le Roi a accepté la démission.** Vers 15h, le Palais a annoncé que le Roi acceptait la démission et chargeait le gouvernement d'expédier les affaires courantes. Le communiqué ne mentionne ni consultations ni mission. Le scénario 1, un nouveau suspens, est donc écarté, et le scénario 3, les affaires courantes, est acquis. Nous jugions un deuxième suspens « plus cohérent » avec la ligne du Roi : nous nous sommes trompés. Restent ouverts une majorité alternative et des élections anticipées, qui supposent toujours l'assentiment de 76 députés. Le détail est dans [Les dernières nouvelles]({{ '/actualites/' | relative_url }}).
 </div>
 
@@ -222,7 +226,7 @@ Selon la RTBF, qui compare ces tendances à 2024, le MR perdrait une dizaine de 
 
 | Parti | Position connue | Date |
 |---|---|---|
-| N-VA | Sans accord au 1er janvier, « la fin de ce gouvernement »[^fin] | 3 décembre |
+| N-VA | Sans accord au 1er janvier, « la fin de ce gouvernement »[^fin]. Le 13 décembre : ne votera pas la dissolution (Axel Ronse) | 3 et 13 décembre |
 | MR | A refusé le projet d'accord-cadre, selon plusieurs sources. Une source MR affirme que Bouchez n'a rien refusé et n'a pas eu l'occasion de répondre à la dernière proposition[^21n] | 12 décembre |
 | Les Engagés | Refusent de remplacer Vooruit par Anders[^eng]. Georges Dallemagne : « L'histoire retiendra l'immense irresponsabilité de certains leaders politiques »[^reac] | 26 novembre, 12 décembre |
 | Vooruit | Exige l'index et une contribution des millionnaires, sinon « cherchez une autre majorité ». Conner Rousseau : « Si je tombe, le gouvernement tombera aussi »[^rousseau] | 25 novembre, 6 décembre |
@@ -234,6 +238,7 @@ Selon la RTBF, qui compare ces tendances à 2024, le MR perdrait une dizaine de 
 | Groen | Nous n'avons pas trouvé de position récente | |
 | DéFI | Prêt aux élections[^opp]. François De Smet, samedi : « Honte à vous »[^reac] | 27 octobre, 12 décembre |
 | Vlaams Belang | Réclame des élections anticipées[^reac] | 12 décembre |
+| **Mise à jour** | Le 13 décembre, MR, CD&V et Engagés contre des élections et pour un « De Wever II » ; PS pour des élections ; PTB réservé ; Vooruit silencieux. Voir [Les dernières nouvelles]({{ '/actualites/' | relative_url }}) | 13 décembre |
 
 </div>
 

@@ -1,14 +1,46 @@
 ---
 layout: dossier
-title: "Les dernières nouvelles : le Roi accepte la démission"
+title: "Les dernières nouvelles : De Wever II ou élections ?"
 permalink: /actualites/
-description: "Le Roi a accepté la démission du gouvernement De Wever, qui passe en affaires courantes. Le communiqué, les coulisses de la dernière nuit, les réactions politiques et sociales, et ce qui vient maintenant."
-chapo: "Samedi 12 décembre, vers 15h, le Palais a annoncé que le Roi acceptait la démission du gouvernement De Wever. Le gouvernement Arizona passe en affaires courantes. Voici ce que l'on sait en fin d'après-midi, source par source, et ce que l'on ne sait pas encore."
+description: "Le gouvernement De Wever est en affaires courantes. Dimanche, la majorité sortante parle d'un « De Wever II », l'opposition de gauche réclame des élections, la N-VA refuse la dissolution. Samedi : le communiqué du Palais, les coulisses, les réactions."
+chapo: "Le Roi a accepté samedi la démission du gouvernement De Wever, qui expédie les affaires courantes. Dimanche, les partis se sont positionnés : la majorité sortante, sauf Vooruit, parle d'un « De Wever II », le PS réclame des élections, et la N-VA ne votera pas la dissolution. Voici ce que l'on sait, source par source."
 ---
 
-<p class="meta">Point au samedi 12 décembre 2026, vers 19h30 (première version à 17h30). Cette page rassemble les éléments les plus récents. Elle sera mise à jour.</p>
+<p class="meta">Point au dimanche 13 décembre 2026, 23h30. La partie sur samedi date du 12 décembre, 19h30.</p>
 
-## L'essentiel
+## Dimanche 13 décembre : « De Wever II » ou élections ?
+
+<span class="tag fait">Faits</span>
+
+- **Aucune initiative du Palais.** Pas de consultation annoncée, pas de mission confiée. Le gouvernement expédie les affaires courantes. La Chambre se réunit en séance plénière mardi[^d13].
+- **La N-VA ne votera pas la dissolution.** Son chef de groupe à la Chambre, Axel Ronse, annonce que la N-VA ne soutiendra pas une motion de dissolution mardi. « Un fait majeur s'est produit hier. Nous sommes maintenant dans une phase de brouillard très épais. » Et plus tard : « Quand le brouillard se lèvera, nous verrons s'il y a une volonté politique ou non »[^ronse][^d13]. Nous ne savons pas quel parti dépose cette motion.
+- **Le CD&V parle déjà d'un « De Wever 2 ».** Sur la VRT, dans *De Zevende Dag*, le vice-Premier Vincent Van Peteghem : « S'il y a de nouveau un gouvernement, ce sera un Bart De Wever 2. » « Entre l'absence d'accord sur les 10 milliards d'euros et des élections, il y a encore pas mal d'options. » « Les personnes qui étaient autour de la table devront se parler. » Des élections ne sont pas sa préférence[^vp].
+- **Le MR veut une relance.** Georges-Louis Bouchez s'oppose à des élections et souhaite que Bart De Wever reprenne les discussions, « peut-être un Bart De Wever II, le retour », selon la RTBF[^rtbfk]. Un titre du direct de la VRT lui prête cette phrase : « Si vous voulez ruiner le pays, alors il faut certainement organiser des élections » (traduit, titre seul)[^vrt13]. Le ministre de l'Intérieur Bernard Quintin (MR) : « Nous attendons une initiative pour entamer des discussions. Des contacts existent »[^quin].
+- **Les Engagés et le CD&V freinent aussi.** Maxime Prévot : « Je veux croire que la dissolution de la Chambre n'est pas encore inévitable »[^d13]. Yvan Verougstraete craint que des élections renforcent les extrêmes et « ne faciliteront pas du tout la capacité de faire » une coalition. Sammy Mahdi juge difficile de trouver une autre majorité : les cinq partis qui étaient à la table doivent agir[^rtbfk].
+- **La N-VA se tient prête.** Samedi soir, le vice-Premier Jan Jambon estimait que Bart De Wever peut encore mener à bien son « immense » tâche si chacun prend ses responsabilités[^bruzz]. Theo Francken observe que beaucoup de partis éviteront de pousser à des élections, parce qu'ils « prendraient une sacrée raclée »[^rtbfk]. Selon un titre du direct de la VRT, le président de la Chambre Peter De Roover (N-VA) juge que des élections seraient « absolument une perte de temps supplémentaire » (traduit, titre seul)[^vrt13].
+- **Vooruit ne dit rien de plus.** C'est le seul parti de la majorité qui ne s'est pas positionné dimanche, selon la RTBF, qui note qu'il a publié un visuel aux allures de campagne[^rtbfk][^d13]. Samedi soir, sur Instagram, Conner Rousseau avait justifié son refus : la proposition prévoyait « à nouveau de s'attaquer lourdement à l'indexation des salaires », « des économies trop importantes dans nos soins de santé », et « la contribution des millionnaires était une nouvelle fois remise en question ». « Prendre ses responsabilités signifie parfois aussi oser dire non »[^rouss].
+- **La gauche veut des élections, sauf le PTB qui nuance.** Paul Magnette (PS) : « Qu'ils assument leur échec. Qu'il y ait donc des élections. » Ce ne serait « pas un scénario catastrophe ». Marie-Colline Leroy (Ecolo) : un parti « est toujours prêt à aller aux urnes ». Raoul Hedebouw (PTB) prévient que des élections ne sont pas un remède miracle et pourraient signifier « 500 à 600 jours de crise politique »[^rtbfk].
+- **Le calendrier fait débat.** Le député PS Philippe Courard estime qu'un scrutin n'aurait pas lieu avant le 15 mars, à cause des vacances de printemps[^cour]. BX1 jugeait samedi le 31 janvier « théoriquement envisageable »[^bx1d].
+- **Le patronat wallon** AKT juge que « renvoyer le pays aux urnes sans avoir tout tenté serait irresponsable », selon La DH[^d13].
+
+<div class="encadre" markdown="1">
+**Deux versions des raisons du refus de Vooruit.** Selon Sammy Mahdi, le dernier tableau ne prévoyait ni saut d'index ni suppression d'un jour de congé, et renvoyait la réforme de l'indexation aux partenaires sociaux avec un impact limité[^mahdi]. Selon Conner Rousseau, il s'attaquait « lourdement » à l'indexation des salaires[^rouss]. Les deux ne sont pas forcément contradictoires : un impact « limité » peut rester lourd aux yeux de Vooruit. Mais le texte n'a pas été publié, et chacun défend sa version.
+</div>
+
+### Notre lecture
+
+<span class="tag analyse">Analyse</span>
+
+**La dissolution n'aura pas lieu mardi, sauf surprise.** Il faut 76 voix. La N-VA (23 sièges) a dit non. Le MR (18), Les Engagés (15) et le CD&V (11) s'y opposent ou la jugent prématurée. Ensemble, ces quatre partis pèsent 67 sièges. Pour atteindre 76, il faudrait que tous les autres votent pour, Vooruit et Anders compris (notre calcul, à partir du tableau des sièges de [notre page sur les scénarios]({{ '/analyses/sortie-de-crise/' | relative_url }})). C'est le veto de fait que nous décrivions samedi.
+
+**« De Wever II » n'est pas une simple reprise.** Le Roi a accepté la démission. Un nouveau gouvernement, même avec les mêmes partis et le même Premier ministre, suppose une nouvelle mission royale, un accord, une prestation de serment et un vote de confiance. Il faudrait surtout que Vooruit revienne, ou qu'une autre majorité se dessine.
+
+**Une mise en scène ?** Le politologue Dave Sinardet se demande s'il ne s'agit pas d'« une nouvelle phase de la mise en scène, plutôt que de la véritable chute du gouvernement »[^d13]. Un titre de la VRT lui fait dire que la relance comme stratégie consciente, « cela y ressemble de plus en plus »[^vrt13]. C'est une hypothèse. Elle est plausible, au vu de la rapidité avec laquelle la majorité parle d'un « De Wever II ». Mais rien ne permet de l'établir, et la chute est bien réelle juridiquement.
+
+**Ce qui reste incertain** : la position de Vooruit, la date d'une éventuelle initiative du Palais, et l'auteur de la motion de dissolution.
+
+## Samedi 12 décembre : l'essentiel
+
 
 <span class="tag fait">Faits</span>
 
@@ -157,6 +189,7 @@ Deux récits publiés samedi après-midi, par 21News (13h27) et La DH (15h14), �
 - Les coulisses de la dernière nuit reposent sur des sources anonymes, et contredisent en partie les informations du matin.
 - La mise à jour de 19h30 s'appuie en partie sur un document transmis par l'auteur du site. Nous n'en avons repris que ce que nous avons pu retrouver dans d'autres sources. Le détail est dans [Sources]({{ '/sources/' | relative_url }}#verification-12-decembre).
 - Le Vif, Knack et TVL n'étaient pas lisibles par nos outils.
+- Dimanche, les directs de la RTBF et de La DH n'étaient lisibles qu'en partie, sans horodatage. Plusieurs positions viennent d'un article de la RTBF repris par KioskNews. Les propos de Bouchez, De Roover et Sinardet cités d'après la VRT viennent de titres seuls.
 </div>
 
 [^lav]: [L'Avenir, direct du 12/12/2026, 15h05](https://www.lavenir.net/actu/belgique/politique/2026/12/12/crise-gouvernementale-en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-ROTP2CBASFAZRKH2D7KR43X65E/).
@@ -185,3 +218,12 @@ Deux récits publiés samedi après-midi, par 21News (13h27) et La DH (15h14), �
 [^voka]: [Nnieuws, 12/12/2026, 15h22](https://nnieuws.be/artikel/voka-na-definitief-ontslag-de-wever-zet-alles-op-alles-om-begroting-alsnog-goed-te-keuren), en néerlandais.
 [^nn]: [Nnieuws, 12/12/2026, 15h17](https://nnieuws.be/artikel/koning-aanvaardt-ontslag-regering-de-wever-ivan-de-vadder-regering-gevallen-we-gaan-naar), en néerlandais. Citation traduite.
 [^21pas]: [21News, 12/12/2026, 18h09 : « Des élections anticipées ? Pas si vite »](https://www.21news.be/demission-de-bart-de-wever-des-elections-anticipees-pas-si-vite-analyse/). Article en partie payant.
+[^d13]: [RTBF, direct du 13/12/2026](https://www.rtbf.be/article/direct-demission-du-gouvernement-une-journee-de-petites-phrases-mais-une-crise-qui-fait-du-sur-place-11829437) et [La DH, direct du 13/12/2026](https://www.dhnet.be/actu/belgique/2026/12/13/direct-chute-du-gouvernement-la-n-va-ne-soutiendra-pas-une-motion-de-dissolution-IDGKL3HQX5BFBKAP3TZ6GO3WYA/).
+[^ronse]: [La Libre/Belga, 13/12/2026](https://www.lalibre.be/dernieres-depeches/2026/12/13/chute-du-gouvernement-la-n-va-ne-soutiendra-pas-une-motion-de-dissolution-mardi-a-ronse-chef-de-groupe-n-va-ETC6B6IH75BWBJZQ4M2ON45PMY/) et [L'Avenir/Belga, 13/12/2026, 13h42](https://www.lavenir.net/actu/belgique/politique/2026/12/13/chute-du-gouvernement-la-n-va-ne-soutiendra-pas-une-motion-de-dissolution-la-confiance-pourra-peut-etre-remonter-selon-le-cdv-XEQXG76AYVDKVHYN5PM5ASOO7A/).
+[^vp]: [La Libre/Belga, 13/12/2026, 13h45](https://www.lalibre.be/dernieres-depeches/2026/12/13/chute-du-gouvernement-la-confiance-peut-peut-etre-revenir-v-van-peteghem-H7SGO24F75GCPCFPNHPBY3KYLM/).
+[^rtbfk]: [RTBF, 13/12/2026 : « De Wever II, le retour » ou élections anticipées ?](https://kiosknews.app/article/a5ccb2ea4edc885e), repris par KioskNews.
+[^vrt13]: Titres du [direct de la VRT, 13/12/2026](https://www.vrt.be/vrtnws/nl/liveblog/bouchez-als-je-het-land-wil-ruineren-moet-je-zeker-verkiezing~1796023339820/), en néerlandais. Le contenu n'était pas lisible par nos outils.
+[^quin]: [RTBF, 13/12/2026](https://www.rtbf.be/article/direct-crise-gouvernementale-pour-bernard-quintin-il-reste-18-jours-pour-trouver-une-solution-et-ce-dernier-milliard-11829437). Le titre prête aussi à Bernard Quintin l'idée qu'« il reste 18 jours pour trouver une solution et ce dernier milliard ». Nous n'avons pas pu lire le passage correspondant.
+[^bruzz]: [BRUZZ, 13/12/2026](https://www.bruzz.be/actua/politiek/na-val-van-de-regering-de-wever-kan-immense-opdracht-nog-tot-een-goed-einde-brengen-2026-12-13), en néerlandais, sur des propos tenus samedi soir.
+[^cour]: [L'Avenir, 13/12/2026](https://www.lavenir.net/regions/luxembourg/2026/12/13/si-on-doit-revoter-ce-ne-sera-certainement-pas-avant-le-15-mars-parce-quil-y-a-les-vacances-de-printemps-selon-le-depute-philippe-courard-ps-Q26B675JXFHVNBH7JLUF32X7EI/).
+[^rouss]: [La DH, 12/12/2026, 18h37](https://www.dhnet.be/actu/belgique/2026/12/12/prendre-ses-responsabilites-signifie-parfois-aussi-oser-dire-non-conner-rousseau-revient-sur-la-chute-du-gouvernement-arizona-4ZXG6LAOFFAGHFOJWBDULECX3E/), d'après une story Instagram de Conner Rousseau.

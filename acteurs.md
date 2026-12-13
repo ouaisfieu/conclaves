@@ -30,13 +30,14 @@ description: "Distribution, répliques, attaques et les cinq actes de la crise b
   <div class="attaque"><span class="de">Frédéric De Gucht (Anders)</span><span class="fleche" aria-label="vise">→</span><span class="vers">La coalition</span><q>Honteux</q><small>7 décembre, X · <a href="https://www.lalibre.be/belgique/politique-belge/2026/12/07/direct-le-conclave-de-la-derniere-chance-debute-ce-lundi-apres-une-nouvelle-mise-en-garde-de-conner-rousseau-je-vais-le-repeter-4YXLZBP3L5CWNL47OOMESQBCIY/">source</a></small></div>
 </div>
 
-<h2>Les cinq actes</h2>
+<h2>Les six actes</h2>
 <div class="actes">
   <div class="acte"><b>I</b><strong>La farde blanche</strong><small>21 sept. – 15 oct.</small><p>De Wever propose 14 milliards de pistes. Bouchez fait tomber la TVA.</p></div>
   <div class="acte"><b>II</b><strong>La démission</strong><small>2 – 6 nov.</small><p>L'offre finale échoue. Le Roi tient la démission en suspens.</p></div>
   <div class="acte"><b>III</b><strong>Le belgicain ringard</strong><small>16 – 18 nov.</small><p>Vandenbroucke attaque. De Wever l'écarte des discussions.</p></div>
   <div class="acte"><b>IV</b><strong>La chaise vide</strong><small>25 – 30 nov.</small><p>Vooruit pose ses conditions, Rousseau boycotte la réunion.</p></div>
-  <div class="acte maintenant"><b>V</b><strong>Porte close</strong><small>7 déc. →</small><p>Cinq présidents, un lieu secret, 24 jours avant l'ultimatum.</p></div>
+  <div class="acte"><b>V</b><strong>Porte close</strong><small>7 – 12 déc.</small><p>Cinq présidents, quatre journées, un vote raté à la Chambre, pas d'accord.</p></div>
+  <div class="acte maintenant"><b>VI</b><strong>La chute</strong><small>12 déc. →</small><p>Le Roi accepte la démission. La majorité parle déjà d'un « De Wever II ».</p></div>
 </div>
 <p><a href="{{ '/recit/' | relative_url }}">Lire le récit complet →</a></p>
 
@@ -50,13 +51,17 @@ description: "Distribution, répliques, attaques et les cinq actes de la crise b
 
 ## Les portraits
 
-### Bart De Wever (N-VA), le Premier ministre sous ultimatum
+### Bart De Wever (N-VA), le Premier ministre démissionnaire
 
-Premier ministre depuis 2025, il a déjà présenté sa démission au Roi le 2 novembre, qui l'a tenue en suspens. Le 3 décembre, à la Chambre, il annonce un conclave « au finish » et prévient que sans accord au 1er janvier, ce sera « la fin de ce gouvernement », en renvoyant la responsabilité à ses partenaires ([L'Avenir/Belga, 3/12](https://lavenir.net/actu/belgique/politique/2026/12/03/crise-gouvernementale-la-reunion-a-demarre-tous-les-partis-de-larizona-ont-repondu-a-lappel-de-de-wever-57CTU6RLU5AFPHCEBIFS3QQ2MM)).
+**Depuis le 12 décembre**, il expédie les affaires courantes : le Roi a accepté la démission de son gouvernement, présentée après l'échec du conclave. Dans un message aux Belges, il dit vouloir s'expliquer « après des mois de silence » : « la volonté politique d'y parvenir a fait défaut » ([L'Avenir, 12/12](https://www.lavenir.net/actu/belgique/politique/2026/12/12/crise-politique-en-belgique-voici-le-message-du-premier-ministre-bart-de-wever-aux-belges-apres-avoir-presente-sa-demission-au-roi-philippe-WBQIFCF2YJFZBEG5ZJW3A7R7OQ/)). Dès le lendemain, ses anciens partenaires du MR, du CD&V et des Engagés parlent d'un « De Wever II » ([Les dernières nouvelles]({{ '/actualites/' | relative_url }})).
+
+Premier ministre depuis 2025, il avait déjà présenté sa démission au Roi le 2 novembre, qui l'avait tenue en suspens. Le 3 décembre, à la Chambre, il annonce un conclave « au finish » et prévient que sans accord au 1er janvier, ce sera « la fin de ce gouvernement », en renvoyant la responsabilité à ses partenaires ([L'Avenir/Belga, 3/12](https://lavenir.net/actu/belgique/politique/2026/12/03/crise-gouvernementale-la-reunion-a-demarre-tous-les-partis-de-larizona-ont-repondu-a-lappel-de-de-wever-57CTU6RLU5AFPHCEBIFS3QQ2MM)).
 
 Sa méthode est contestée depuis le début. Dès sa note de septembre, un membre de la majorité confie à la DH : <span class="tag rumeur">propos anonymes</span> « Ce que j'y ai vu était hallucinant. Je ne suis pas certain que le Premier ministre ait la volonté d'aboutir » ([DH, 21/9](https://www.dhnet.be/actu/belgique/2026/09/21/coup-de-froid-dans-arizona-a-lamorce-des-negociations-budgetaires-on-se-demande-si-bart-de-wever-a-envie-daboutir-3DV3RIRDZZG7HOSE73MOIYXSO4/)). Après la journée du 3 décembre, la VRT titre que « la critique grandit au sein du gouvernement » contre lui, « surtout sur son rôle de manager » (titre seul consulté : [VRT, 3/12](https://vrt.be/vrtnws/nl/2026/12/03/binnen-de-regering-groeit-de-kritiek-op-premier-bart-de-wever)).
 
 ### Conner Rousseau (Vooruit), de la « bromance » au bunker
+
+**Le 12 décembre**, il dit non au dernier tableau du Premier ministre et quitte la table le premier, vers 1h45. Le soir, sur Instagram, il s'en explique : la proposition s'attaquait « lourdement » à l'indexation des salaires et la contribution des millionnaires était « une nouvelle fois remise en question ». « Prendre ses responsabilités signifie parfois aussi oser dire non » ([La DH, 12/12](https://www.dhnet.be/actu/belgique/2026/12/12/prendre-ses-responsabilites-signifie-parfois-aussi-oser-dire-non-conner-rousseau-revient-sur-la-chute-du-gouvernement-arizona-4ZXG6LAOFFAGHFOJWBDULECX3E/)). Le lendemain, Vooruit est le seul parti de l'ancienne majorité à ne pas se positionner sur la suite.
 
 Rousseau et De Wever ont longtemps formé un tandem : accord sur les questions identitaires, partage du pouvoir au fédéral, en Flandre et à Anvers. La RTBF parle d'une « bromance » devenue « défiance » ([RTBF, novembre 2026](https://www.rtbf.be/article/vooruit-n-va-de-la-bromance-a-la-defiance-11818030)). L'éditorialiste Karel Verhoeven y décrit un parti qui « se renferme dans son bunker ». En arrière-plan : Vooruit recule dans les sondages et Raoul Hedebouw (PTB) y dépasse Rousseau en popularité.
 
