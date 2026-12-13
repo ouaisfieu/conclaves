@@ -15,7 +15,8 @@ ecarts:
     b_nom: "Vooruit"
     b_val: 400
     compromis: ""
-    note: "De Wever a évoqué un plafond de 500 M€ fin novembre."
+    derniere: ""
+    note: "De Wever a évoqué un plafond de 500 M€ fin novembre. Dernière offre, selon Mahdi : pas de saut d'index, réforme renvoyée aux partenaires sociaux, sans montant publié."
   - titre: "Contribution des millionnaires"
     max: 1300
     a_nom: "N-VA"
@@ -23,36 +24,47 @@ ecarts:
     b_nom: "Vooruit"
     b_val: 1100
     compromis: ""
-    note: "Et la forme : taxe sur les comptes-titres ou impôt sur la fortune."
+    derniere: 1200
+    note: "Et la forme : taxe sur les comptes-titres ou impôt sur la fortune. Dernière offre du Premier ministre, selon Mahdi : 1,2 milliard demandé aux « épaules les plus larges », un périmètre plus large que les seuls millionnaires. Vooruit l'a refusée."
 
 dossiers:
   - nom: Économie sur l'indexation
     au_depart: "De Wever : 1,1 milliard, ramené vers 500 millions. Vooruit : 400 millions maximum."
-    statut: ouvert
+    statut: reporte
+    dernier_etat: "Pas de saut d'index ; réforme de l'indexation renvoyée aux partenaires sociaux, avec un impact budgétaire « strictement limité » (Mahdi, via Belga). Vooruit y voit au contraire une attaque « lourde » contre l'indexation."
+    dernier_source: "https://www.21news.be/sammy-mahdi-devoile-la-proposition-de-de-wever/"
     decision: ""
     source: ""
 
   - nom: Contribution des millionnaires
     au_depart: "N-VA : taxe comptes-titres progressive dès 750.000 € (environ 600 millions). Vooruit : impôt sur les grandes fortunes (environ 1,1 milliard)."
-    statut: ouvert
+    statut: reporte
+    dernier_etat: "1,2 milliard demandé aux « épaules les plus larges », dont une taxe progressive sur les comptes-titres à partir d'un million (Mahdi, via Belga ; L'Avenir confirme le montant). Vooruit jugeait la contribution « remise en question »."
+    dernier_source: "https://www.21news.be/sammy-mahdi-devoile-la-proposition-de-de-wever/"
     decision: ""
     source: ""
 
   - nom: Précompte mobilier
     au_depart: "Passage de 30 à 33 %, mais trois variantes circulent : au-delà de 20.000 € ou de 25.000 € de revenus mobiliers par an, ou pour les patrimoines de plus d'un million. Aucune n'est confirmée."
-    statut: ouvert
+    statut: reporte
+    dernier_etat: "Jusqu'à 33 % sur les gros revenus mobiliers, selon Mahdi via Belga ; « pour certains contribuables », selon L'Avenir. Le seuil exact n'est pas publié."
+    dernier_source: "https://www.21news.be/sammy-mahdi-devoile-la-proposition-de-de-wever/"
     decision: ""
     source: ""
 
   - nom: Compensation des 700 millions
     au_depart: "Santé et malades de longue durée (De Wever) ou subsides aux entreprises (Vooruit)."
-    statut: ouvert
+    statut: reporte
+    dernier_etat: "Norme de croissance des soins de santé de 3 % au-delà de l'indexation, hausse modérée du ticket modérateur (Mahdi, via Belga). Vooruit juge les économies dans les soins « trop importantes »."
+    dernier_source: "https://www.21news.be/sammy-mahdi-devoile-la-proposition-de-de-wever/"
     decision: ""
     source: ""
 
   - nom: Montant total et marge au-delà de 8,4 milliards
     au_depart: "10 milliards visés ; CD&V et Les Engagés évoquent 13 à 14 milliards pour financer de nouvelles dépenses."
-    statut: ouvert
+    statut: reporte
+    dernier_etat: "10 milliards d'ici 2029 visés, dont un milliard pour soutenir l'économie (Mahdi, via Belga ; L'Avenir). Le gouvernement est tombé sans accord."
+    dernier_source: "https://www.21news.be/sammy-mahdi-devoile-la-proposition-de-de-wever/"
     decision: ""
     source: ""
 
@@ -62,6 +74,15 @@ dossiers:
 #    quoi: "Les présidents se séparent sans accord, reprise mardi à 10h."
 #    source: "https://..."
 journal:
+  - quand: "13 décembre, soir"
+    quoi: "Positions du dimanche, selon la RTBF. Bouchez (MR) contre des élections, pour « peut-être un Bart De Wever II ». Magnette (PS) : « Qu'ils assument leur échec. Qu'il y ait donc des élections. » Hedebouw (PTB) redoute « 500 à 600 jours de crise ». Verougstraete (Engagés) contre. Vooruit ne se positionne pas."
+    source: "https://kiosknews.app/article/a5ccb2ea4edc885e"
+  - quand: "13 décembre, midi"
+    quoi: "Sur la VRT, Vincent Van Peteghem (CD&V) : « S'il y a de nouveau un gouvernement, ce sera un Bart De Wever 2. » Axel Ronse (N-VA) annonce que son parti ne soutiendra pas une motion de dissolution mardi."
+    source: "https://www.lalibre.be/dernieres-depeches/2026/12/13/chute-du-gouvernement-la-n-va-ne-soutiendra-pas-une-motion-de-dissolution-mardi-a-ronse-chef-de-groupe-n-va-ETC6B6IH75BWBJZQ4M2ON45PMY/"
+  - quand: "12 décembre, 18h37"
+    quoi: "Conner Rousseau s'explique sur Instagram : la proposition s'attaquait « lourdement » à l'indexation, coupait trop dans les soins de santé et remettait en question la contribution des millionnaires. « Prendre ses responsabilités signifie parfois aussi oser dire non. »"
+    source: "https://www.dhnet.be/actu/belgique/2026/12/12/prendre-ses-responsabilites-signifie-parfois-aussi-oser-dire-non-conner-rousseau-revient-sur-la-chute-du-gouvernement-arizona-4ZXG6LAOFFAGHFOJWBDULECX3E/"
   - quand: "12 décembre, 18h55"
     quoi: "Message de Bart De Wever aux Belges : « Après des mois de silence », il dit vouloir s'expliquer. L'objectif était de « dix milliards d'euros d'ici 2029 », mais « la volonté politique d'y parvenir a fait défaut ». Il ne nomme aucun parti et ne parle pas d'élections."
     source: "https://www.lavenir.net/actu/belgique/politique/2026/12/12/crise-politique-en-belgique-voici-le-message-du-premier-ministre-bart-de-wever-aux-belges-apres-avoir-presente-sa-demission-au-roi-philippe-WBQIFCF2YJFZBEG5ZJW3A7R7OQ/"

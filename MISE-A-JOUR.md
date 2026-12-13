@@ -7,7 +7,7 @@ Tout se modifie directement sur GitHub (bouton crayon sur le fichier), sans rien
 C'est le premier fichier à toucher. Il change l'en-tête de l'accueil « En direct » et le bandeau des autres pages.
 
 ```yaml
-etat: en_cours          # en_attente | en_cours | accord | echec
+etat: en_cours          # en_attente | en_cours | accord | echec | affaires_courantes
 titre: "Conclave Arizona : nuit blanche à Bruxelles"
 message: >-
   Les présidents se sont séparés à 23h sans accord. Reprise mardi à 10h.
@@ -15,7 +15,7 @@ identifie: 9            # milliards déjà identifiés (jauge)
 mis_a_jour: "7 décembre 2026, 23h30"
 ```
 
-La couleur du bandeau suit `etat` : jaune (en attente), bleu (en cours), vert (accord), rouge (échec).
+La couleur du bandeau suit `etat` : jaune (en attente), bleu (en cours), vert (accord), rouge (échec ou affaires courantes).
 
 ## 2. Les décisions : `_data/decisions.yml`
 

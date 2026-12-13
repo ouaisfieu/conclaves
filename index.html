@@ -9,10 +9,11 @@ description: "Le conclave budgétaire de l'Arizona en direct : compte à rebours
   {%- when "en_cours" -%}{%- assign libelle = "Conclave en cours" -%}
   {%- when "accord" -%}{%- assign libelle = "Accord conclu" -%}
   {%- when "echec" -%}{%- assign libelle = "Échec du conclave" -%}
+  {%- when "affaires_courantes" -%}{%- assign libelle = "Gouvernement en affaires courantes" -%}
   {%- else -%}{%- assign libelle = "Avant l'ouverture" -%}
 {%- endcase -%}
 {%- assign tranches = 0 -%}
-{%- for x in d.dossiers -%}{%- if x.statut != "ouvert" -%}{%- assign tranches = tranches | plus: 1 -%}{%- endif -%}{%- endfor -%}
+{%- for x in d.dossiers -%}{%- if x.statut == "accord" -%}{%- assign tranches = tranches | plus: 1 -%}{%- endif -%}{%- endfor -%}
 {%- assign pct = s.identifie | times: 100 | divided_by: s.objectif -%}
 {%- assign fin = "2026-12-31 23:59:59 +0100" | date: "%s" | plus: 0 -%}
 {%- assign maintenant = site.time | date: "%s" | plus: 0 -%}
@@ -27,7 +28,7 @@ description: "Le conclave budgétaire de l'Arizona en direct : compte à rebours
 
   <div class="tuiles">
     <div class="tuile">
-      <p class="t-lab">Avant l'ultimatum du 31 décembre</p>
+      <p class="t-lab">Avant le 1er janvier, sans budget 2027</p>
       <p class="t-val"><span id="jours" data-fin="2026-12-31T23:59:59+01:00">{{ jours }}</span> <small>jours</small></p>
     </div>
     <div class="tuile">
@@ -59,7 +60,12 @@ description: "Le conclave budgétaire de l'Arizona en direct : compte à rebours
         {%- assign pc = e.compromis | times: 100.0 | divided_by: e.max %}
         <div class="pt c" style="left: {{ pc }}%">Accord · {{ e.compromis }} M€<i></i></div>
         {%- endif %}
+        {%- if e.derniere and e.derniere != "" %}
+        {%- assign pd = e.derniere | times: 100.0 | divided_by: e.max %}
+        <div class="pt d" style="left: {{ pd }}%"><i></i></div>
+        {%- endif %}
       </div>
+      {%- if e.derniere and e.derniere != "" %}<p class="n-legende"><i aria-hidden="true"></i>Dernière offre du Premier ministre : {{ e.derniere }} M€</p>{% endif %}
       <p class="n-note">Écart : <b>{{ ecart }} millions d'euros</b>. {{ e.note }}</p>
     </div>
   {%- endfor %}
@@ -67,7 +73,7 @@ description: "Le conclave budgétaire de l'Arizona en direct : compte à rebours
 
   <div class="d-cols">
     <div>
-      <h2>Les cinq dossiers</h2>
+      <h2>Les dossiers, gelés par la chute</h2>
       <div class="dossiers-liste">
       {%- for x in d.dossiers %}
         {%- case x.statut -%}
@@ -80,6 +86,7 @@ description: "Le conclave budgétaire de l'Arizona en direct : compte à rebours
           <summary>{{ x.nom }} <span class="badge {{ x.statut }}">{{ lib }}</span></summary>
           <div class="d-corps">
             <p><strong>Au départ.</strong> {{ x.au_depart }}</p>
+            {% if x.dernier_etat and x.dernier_etat != "" %}<p><strong>Dernière proposition, 11-12 décembre.</strong> {{ x.dernier_etat }}{% if x.dernier_source and x.dernier_source != "" %} <a href="{{ x.dernier_source }}">Source</a>{% endif %}</p>{% endif %}
             {% if x.decision != "" %}<p><strong>Décision.</strong> {{ x.decision }}{% if x.source != "" %} <a href="{{ x.source }}">Source</a>{% endif %}</p>{% endif %}
           </div>
         </details>
@@ -101,7 +108,7 @@ description: "Le conclave budgétaire de l'Arizona en direct : compte à rebours
     <a href="{{ '/acteurs/' | relative_url }}"><span class="k">Les personnages</span><strong>Qui s'en prend à qui</strong><span>Distribution, répliques et les cinq actes de la crise.</span></a>
     <a href="{{ '/dossiers/' | relative_url }}"><span class="k">Dossiers</span><strong>Tout le détail</strong><span>Contexte, chronologie, mesures sur la table, comparaison avec septembre, sources.</span></a>
     <a href="{{ '/comprendre/' | relative_url }}"><span class="k">Comprendre</span><strong>L'index, les 10 milliards, le conclave</strong><span>Les mécanismes expliqués avec des chiffres officiels, plus un lexique.</span></a>
-    <a href="{{ '/actualites/' | relative_url }}"><span class="k">Actualités · 12 décembre, 19h30</span><strong>Le Roi accepte la démission</strong><span>Le communiqué, les coulisses de la dernière nuit, les réactions et ce qui vient maintenant.</span></a>
+    <a href="{{ '/actualites/' | relative_url }}"><span class="k">Actualités · 13 décembre, 23h30</span><strong>« De Wever II » ou élections ?</strong><span>La majorité sortante parle de relance, la gauche d'élections, la N-VA refuse la dissolution. Et samedi : le Palais, les coulisses, les réactions.</span></a>
     <a href="{{ '/analyses/chute/' | relative_url }}"><span class="k">Analyse · 12 décembre, midi</span><strong>Pourquoi le conclave a échoué</strong><span>Deux refus, une confiance brisée, un Roi qui doit trancher : notre lecture de la crise, et ce que nous avions mal lu.</span></a>
     <a href="{{ '/analyses/sortie-de-crise/' | relative_url }}"><span class="k">Analyse · 12 décembre</span><strong>Et maintenant ?</strong><span>Affaires courantes, majorité alternative, élections anticipées : les scénarios de sortie de crise, sources à l'appui.</span></a>
   </div>

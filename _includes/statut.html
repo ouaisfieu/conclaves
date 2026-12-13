@@ -3,6 +3,7 @@
   {%- when "en_cours" -%}{%- assign libelle = "Conclave en cours" -%}
   {%- when "accord" -%}{%- assign libelle = "Accord conclu" -%}
   {%- when "echec" -%}{%- assign libelle = "Échec du conclave" -%}
+  {%- when "affaires_courantes" -%}{%- assign libelle = "Gouvernement en affaires courantes" -%}
   {%- else -%}{%- assign libelle = "Avant l'ouverture" -%}
 {%- endcase -%}
 <a class="fil statut-{{ s.etat }}" href="{{ '/' | relative_url }}">

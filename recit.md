@@ -175,7 +175,7 @@ En début de soirée, personne n'a quitté la table. On parle de l'index[^dh11].
 
 On apprend après coup que le Premier ministre avait prévenu. La veille du vote sur Annelies Verlinden, il avait fait savoir aux présidents qu'il comptait sur tout le monde, et que quiconque ne voterait pas devait l'avertir avant midi. Bouchez n'a pas voté. Selon VTM, Mahdi était furieux[^consigne].
 
-Vendredi, De Wever met sur la table un projet d'accord-cadre et demande à chacun s'il peut le soutenir. Selon plusieurs sources, deux partis disent non : Vooruit, et le MR[^nonnon]. Les deux partis qui se sont le plus affrontés depuis septembre, l'un pour protéger l'index et taxer les millionnaires, l'autre contre de nouveaux impôts, se retrouvent du même côté. Les raisons du MR ne sont pas publiques.
+Vendredi, De Wever met sur la table un projet d'accord-cadre et laisse trois choix : oui, non, ou une réponse le lendemain midi. Samedi matin, plusieurs sources disent que deux partis ont dit non : Vooruit, et le MR[^nonnon]. L'après-midi, d'autres récits corrigent : Rousseau a dit non tout de suite et il est parti, et Bouchez n'aurait pas eu le temps de répondre[^coul]. Toutes ces versions viennent de sources anonymes.
 
 La séance dure plus de dix heures. Samedi vers 1h45, Conner Rousseau sort le premier. Les autres suivent un quart d'heure plus tard. Mahdi : « Nous avons surtout parlé du budget. » Bouchez, en néerlandais : « Ça n'a pas de sens, il est tard. » Aucune nouvelle réunion n'est fixée[^fin12].
 
@@ -185,14 +185,26 @@ Le matin, les vice-Premiers reçoivent un SMS. « Cher collègue, hier malheureu
 
 Le 2 novembre, le Roi avait tenu une première démission en suspens. Le Premier ministre s'était ensuite donné jusqu'au 1er janvier. Il restait dix-neuf jours.
 
-<div class="encadre" markdown="1">
-**Ce qu'il faudra regarder.** L'arbitrage entre l'index et les millionnaires. L'endroit où seront trouvés les 600 à 700 millions manquants, dans les subsides aux entreprises ou dans la santé. Le sort de la marge au-delà de 8,4 milliards, que le CD&V et Les Engagés voudraient dépenser. La réaction des syndicats, qui ont défilé le 23 novembre, et de la FEB. Et, de toute façon, une entrée en 2027 sous douzièmes provisoires.
+## <span class="num">Chapitre XI</span> « Ce sera un De Wever 2 » {#de-wever-2}
 
-Les décisions seront suivies [en direct sur l'accueil]({{ '/' | relative_url }}).
+À 13h, Bart De Wever entre au Palais. Il en ressort près de deux heures plus tard, sans un mot. Le communiqué tombe vers 15h : le Roi accepte la démission et charge le gouvernement d'expédier les affaires courantes. Cette fois, il n'y a ni suspens ni consultations[^roi].
+
+L'après-midi, Sammy Mahdi raconte ce que contenait le dernier tableau : 1,2 milliard demandé aux plus aisés, une taxe sur les comptes-titres, pas de saut d'index, pas de jour de congé supprimé[^mahdi]. « Tout simplement irresponsable », dit-il de l'échec. Le soir, Conner Rousseau répond sur Instagram que le texte s'attaquait « lourdement » à l'indexation des salaires. « Prendre ses responsabilités signifie parfois aussi oser dire non »[^rouss]. Les deux hommes décrivent le même document, que personne n'a publié.
+
+Puis le Premier ministre parle, par écrit. « Je vous dois donc des explications. Après des mois de silence, je souhaite vous les fournir. » Il ne nomme personne. « La volonté politique d'y parvenir a fait défaut. » Et il termine sur une phrase qui laisse la porte ouverte : « L'histoire nous enseigne qu'une crise profonde marque aussi toujours un tournant »[^dwmsg].
+
+Dimanche, la porte s'entrouvre. Sur la VRT, le vice-Premier CD&V Vincent Van Peteghem : « S'il y a de nouveau un gouvernement, ce sera un Bart De Wever 2 »[^vp]. Georges-Louis Bouchez dit la même chose, ou presque : « peut-être un Bart De Wever II, le retour ». La N-VA annonce qu'elle ne votera pas la dissolution. Paul Magnette réclame des élections : « Qu'ils assument leur échec. » Vooruit se tait[^rtbfk].
+
+Le gouvernement est tombé. Ceux qui l'ont fait tomber, eux, parlent déjà de le refaire.
+
+<div class="encadre" markdown="1">
+**Ce qu'il faudra regarder.** La séance de la Chambre de mardi et la motion de dissolution, que la N-VA ne votera pas. Une éventuelle initiative du Palais. La position de Vooruit, sans qui un « De Wever II » n'a pas de majorité. Et, de toute façon, une entrée en 2027 sous douzièmes provisoires.
+
+La suite est suivie [en direct sur l'accueil]({{ '/' | relative_url }}) et dans [Les dernières nouvelles]({{ '/actualites/' | relative_url }}).
 </div>
 
 <div class="encadre prudence" markdown="1">
-**Comment ce récit a été écrit.** Il s'appuie sur la presse belge consultée du 7 au 12 décembre 2026, citée en notes. Les confidences non attribuées sont signalées comme telles : elles disent l'ambiance, mais servent aussi souvent à affaiblir un adversaire. Plusieurs articles flamands n'étaient pas accessibles en entier. Une partie du contexte vient de documents de l'auteur du site. [Sources et méthode]({{ '/sources/' | relative_url }}).
+**Comment ce récit a été écrit.** Il s'appuie sur la presse belge consultée du 7 au 13 décembre 2026, citée en notes. Les confidences non attribuées sont signalées comme telles : elles disent l'ambiance, mais servent aussi souvent à affaiblir un adversaire. Plusieurs articles flamands n'étaient pas accessibles en entier. Une partie du contexte vient de documents de l'auteur du site. [Sources et méthode]({{ '/sources/' | relative_url }}).
 </div>
 
 [^vdb]: Propos tenus sur la VRT le 16 novembre 2026, rapportés par [21News, 17/11](https://www.21news.be/rien-ne-va-plus-dans-larizona-vandenbroucke-traite-bouchez-de-belgicain-ringard/). En néerlandais : « oubollige belgicist ».
@@ -245,5 +257,13 @@ Les décisions seront suivies [en direct sur l'accueil]({{ '/' | relative_url }}
 [^fin12]: [La Libre/Belga, 12/12](https://www.lalibre.be/belgique/politique-belge/2026/12/12/crise-gouvernementale-la-quatrieme-journee-de-conclave-sest-achevee-sans-accord-4GJP62P2AJENZKM3V5M3QWHQEE/) et [P-Magazine, 12/12](https://p-magazine.com/nl/articles/tien-uur-vergaderen-geen-akkoord-en-een-dikke-middenvinger-arizona-gaat-het-weekend-in) pour les citations, traduites du néerlandais.
 [^sms]: [DH/Belga, 12/12, 11h05](https://www.dhnet.be/actu/belgique/2026/12/12/face-a-labsence-daccord-budgetaire-le-premier-ministre-remet-la-demission-du-gouvernement-au-roi-EYHYI3NISZGOZDDIA3T2GPKAPU/) et [RTBF, 12/12](https://rtbf.be/article/bart-de-wever-se-rend-au-palais-a-13h-la-chute-du-gouvernement-federal-11829166).
 [^reac]: [La Libre, 12/12, 12h03](https://www.lalibre.be/belgique/politique-belge/2026/12/12/irresponsabilite-immense-honte-a-vous-les-reactions-politiques-se-multiplient-apres-lannonce-de-la-demission-du-gouvernement-de-wever-IXSBVDC3SNFE7JNO5NEWULYHOU/).
+
+[^coul]: [21News, 12/12, 13h27](https://www.21news.be/exclusif-le-non-de-rousseau-les-blocages-des-engages-et-le-sms-de-de-wever-le-recit-de-la-derniere-soiree-de-larizona/) et [La DH, 12/12, 15h14](https://dhnet.be/actu/belgique/2026/12/12/demission-par-sms-vetos-des-engages-nouveau-refus-de-vooruit-etc-les-coulisses-dune-derniere-soiree-de-negociations-chaotique-X7RFER7QMFAHDCX2PVXPAAJEZY).
+[^roi]: [L'Avenir, 12/12, 15h05](https://www.lavenir.net/actu/belgique/politique/2026/12/12/crise-gouvernementale-en-belgique-le-roi-philippe-a-accepte-la-demission-du-premier-ministre-bart-de-wever-ROTP2CBASFAZRKH2D7KR43X65E/).
+[^mahdi]: [21News/Belga, 12/12, 16h05](https://www.21news.be/sammy-mahdi-devoile-la-proposition-de-de-wever/).
+[^rouss]: [La DH, 12/12, 18h37](https://www.dhnet.be/actu/belgique/2026/12/12/prendre-ses-responsabilites-signifie-parfois-aussi-oser-dire-non-conner-rousseau-revient-sur-la-chute-du-gouvernement-arizona-4ZXG6LAOFFAGHFOJWBDULECX3E/).
+[^dwmsg]: [L'Avenir, 12/12, 18h55](https://www.lavenir.net/actu/belgique/politique/2026/12/12/crise-politique-en-belgique-voici-le-message-du-premier-ministre-bart-de-wever-aux-belges-apres-avoir-presente-sa-demission-au-roi-philippe-WBQIFCF2YJFZBEG5ZJW3A7R7OQ/).
+[^vp]: [La Libre/Belga, 13/12, 13h45](https://www.lalibre.be/dernieres-depeches/2026/12/13/chute-du-gouvernement-la-confiance-peut-peut-etre-revenir-v-van-peteghem-H7SGO24F75GCPCFPNHPBY3KYLM/).
+[^rtbfk]: [RTBF, 13/12, repris par KioskNews](https://kiosknews.app/article/a5ccb2ea4edc885e).
 
 </div>

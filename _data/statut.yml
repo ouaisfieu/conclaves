@@ -4,20 +4,20 @@
 # situation évolue (voir MISE-A-JOUR.md).
 # ─────────────────────────────────────────────────────────────
 
-# en_attente | en_cours | accord | echec
-etat: echec
+# en_attente | en_cours | accord | echec | affaires_courantes
+etat: affaires_courantes
 
 # Titre de l'accueil : la question du moment.
-titre: "Le Roi accepte la démission : le gouvernement De Wever en affaires courantes"
+titre: "Gouvernement en affaires courantes : « De Wever II » ou élections ?"
 
 # Texte court (une ou deux phrases).
 message: >-
-  Après l'échec du conclave, le Roi a accepté samedi vers 15h la démission du gouvernement De Wever, qui expédie les affaires courantes.
-  Dans un message aux Belges, le Premier ministre estime que « la volonté politique » a fait défaut. Une autre majorité ou des élections anticipées restent possibles ; rien n'est décidé.
+  Le Roi a accepté samedi la démission du gouvernement De Wever, qui expédie les affaires courantes. Dimanche, le MR, le CD&V et Les Engagés ont parlé d'une relance, un « De Wever II » ; le PS réclame des élections ; la N-VA ne votera pas la dissolution mardi.
+  Vooruit ne s'est pas positionné. Aucune initiative du Palais n'est annoncée.
 
 # Montant déjà identifié sur l'objectif, en milliards (affiché en jauge).
 identifie: 8
 objectif: 10
 
 # Date et heure de la dernière mise à jour (heure de Bruxelles).
-mis_a_jour: "12 décembre 2026, 19h30"
+mis_a_jour: "13 décembre 2026, 23h30"

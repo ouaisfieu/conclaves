@@ -176,6 +176,19 @@ Pour la mise à jour du 9 décembre à 9h, nous avons cherché en français et e
 
 **Sources inaccessibles à nos outils :** le direct de la VRT (bloqué), les articles complets de De Standaard, De Tijd et HLN (accès payant ou bloqué), Knack, Le Vif et Trends (erreur d'accès), Le Soir (chapô seulement). Leur contenu ne nous est connu que lorsqu'un autre média le cite.
 
+## Recherche du 13 décembre : le dimanche des positions {#recherche-13-decembre}
+
+| Élément | Statut |
+|---|---|
+| La N-VA ne soutiendra pas une motion de dissolution mardi (Axel Ronse) | **Confirmé** (Belga via La Libre et L'Avenir ; La DH) |
+| Van Peteghem : « ce sera un Bart De Wever 2 » | **Confirmé** (Belga via La Libre et L'Avenir ; La DH) |
+| Positions de Bouchez, Magnette, Hedebouw, Leroy, Verougstraete, Mahdi, Francken | **Une source** (RTBF, reprise par KioskNews). Bouchez et Magnette concordent avec des titres du direct de la VRT |
+| Propos de Bouchez (« ruiner le pays »), De Roover, Sinardet sur la VRT | **Titres seuls** |
+| Quintin : « 18 jours » et « dernier milliard » | **Titre seul** de la RTBF ; le passage n'a pas été lu |
+| Auteur de la motion de dissolution | **Inconnu** |
+| Scrutin pas avant le 15 mars | **Avis** d'un député PS (Philippe Courard), pas un fait |
+| Récit de Rousseau sur Instagram | **Confirmé** (La DH, La Libre) |
+
 ## Vérification d'un document transmis le 12 décembre au soir {#verification-12-decembre}
 
 L'auteur du site nous a transmis un document de synthèse, « Crise du Gouvernement Belge », avec 43 sources. Il demandait de croiser chaque information. Nous n'avons rien repris tel quel. Une de ses sources est un autre site de l'auteur (ouaisfieu.github.io/novembre) : nous ne la comptons jamais comme confirmation.
