@@ -12,6 +12,9 @@ Les événements les plus récents sont en haut.
 
 | Date | Événement |
 |---|---|
+| **17 décembre** | À la Chambre, De Wever propose une déclaration de révision de la Constitution pour aller vers des élections, sans exclure un dernier accord ; le MR refuse. Les douzièmes provisoires de janvier à mars sont votés |
+| **15 décembre** | La Chambre refuse d'entendre le Premier ministre avant jeudi ; la motion sur Annelies Verlinden n'est pas votée |
+| **14 décembre** | Rousseau soupçonne une manœuvre de pression ; la N-VA, le MR, le CD&V et Les Engagés se disent prêts à reprendre l'Arizona |
 | **13 décembre** | Le gouvernement expédie les affaires courantes. Le MR, le CD&V et Les Engagés évoquent un « De Wever II », le PS réclame des élections, la N-VA annonce qu'elle ne votera pas la dissolution ; Vooruit ne se positionne pas |
 | **12 décembre** | Fin de la quatrième journée vers 1h45, sans accord ; Vooruit et le MR refusent le projet d'accord-cadre ; Bart De Wever présente la démission du gouvernement au Roi à 13h ; vers 15h, le Roi l'accepte et le gouvernement passe en affaires courantes |
 | **11 décembre** | Quatrième journée à partir de 15h, sous la tension de l'affaire Verlinden ; Vooruit juge la proposition encore insuffisante ; le budget européen est renvoyé à fin janvier |

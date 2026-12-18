@@ -1,12 +1,63 @@
 ---
 layout: dossier
-title: "Les dernières nouvelles : De Wever II ou élections ?"
+title: "Les dernières nouvelles : vers des élections ?"
 permalink: /actualites/
-description: "Le gouvernement De Wever est en affaires courantes. Dimanche, la majorité sortante parle d'un « De Wever II », l'opposition de gauche réclame des élections, la N-VA refuse la dissolution. Samedi : le communiqué du Palais, les coulisses, les réactions."
-chapo: "Le Roi a accepté samedi la démission du gouvernement De Wever, qui expédie les affaires courantes. Dimanche, les partis se sont positionnés : la majorité sortante, sauf Vooruit, parle d'un « De Wever II », le PS réclame des élections, et la N-VA ne votera pas la dissolution. Voici ce que l'on sait, source par source."
+description: "Le 17 décembre, Bart De Wever ouvre la voie à des élections par une déclaration de révision de la Constitution (article 195), sans exclure une dernière relance. Le MR s'y oppose, Vooruit y voit le choix des urnes. La semaine du 14 au 18 décembre, puis le week-end de la chute."
+chapo: "Une semaine après la chute, le Premier ministre démissionnaire a choisi sa voie : préparer des élections par une déclaration de révision de la Constitution, « le plus tôt sera le mieux », tout en laissant une porte ouverte. Le MR refuse, Vooruit applaudit, le CD&V s'y résigne. Voici la semaine, jour par jour, source par source."
 ---
 
-<p class="meta">Point au dimanche 13 décembre 2026, 23h30. La partie sur samedi date du 12 décembre, 19h30.</p>
+<p class="meta">Point au vendredi 18 décembre 2026, 11h. Les parties sur le week-end datent du 12 et du 13 décembre.</p>
+
+## La semaine du 14 au 18 décembre
+
+<span class="tag fait">Faits</span>
+
+### Lundi 14 : Vooruit souffle le chaud et le froid
+
+- **Conner Rousseau** maintient ses deux exigences, l'index et une taxe sur les millionnaires. Il dit avoir été pris de court par la démission, alors qu'il était prêt à continuer à négocier, et soupçonne une manœuvre : « Je ne peux qu'espérer que sa démission auprès du Roi ne soit pas une manière de remettre une pression énorme sur Vooruit. » Selon La Libre, il reste ouvert à un « De Wever II », à ses conditions[^ll14v].
+- **La N-VA, le MR, le CD&V et Les Engagés** se disent prêts à reprendre l'Arizona. Georges-Louis Bouchez juge cette voie « la plus réaliste » et estime qu'il « aurait peut-être été préférable de ne pas démissionner ». Dans une vidéo, il accuse l'opposition, « sentant l'odeur du sang et se voyant déjà ministre dans un prochain gouvernement », d'exalter les foules pour de nouvelles élections[^ll14].
+- **L'opposition** parle de « cirque politique » (Raoul Hedebouw) et de « gouvernement zombie » (Anders). Le groupe PS dépose une motion pour exiger la présence du Premier ministre à la Chambre mardi[^ll14].
+- **Un sondage express** de DPG Media pour HLN : 74 % des Flamands jugent que De Wever a été assez patient avec ses partenaires, 71 % ne trouvent pas sa démission scandaleuse, et Vooruit est désigné comme principal responsable de l'échec[^ll14v][^ll14].
+- **Les Régions s'inquiètent.** Le ministre-président wallon Adrien Dolimont demande un comité de concertation urgent sur la situation budgétaire fédérale[^ll14].
+
+### Mardi 15 : la Chambre refuse d'entendre De Wever
+
+- **Cinq motions** de l'opposition exigeant la présence immédiate du Premier ministre sont rejetées. La majorité sortante, Vooruit compris, vote contre, avec Anders et Jean-Marie Dedecker. De Wever répondra jeudi. Raoul Hedebouw : « C'est dégoûtant ! » Pierre-Yves Dermagne (PS) : « C'est du jamais-vu ! » Sarah Schlitz (Ecolo) : « C'est n'importe quoi ! »[^dh15]
+- **La motion de soutien à Annelies Verlinden**, restée en suspens depuis le vote raté du 10 décembre, n'est pas soumise au vote : le gouvernement est tombé entre-temps[^lav15].
+- **Pas de vote de dissolution.** Nous n'avons trouvé aucune trace d'un vote sur une motion de dissolution, que la N-VA avait annoncé ne pas soutenir.
+
+### Mercredi 16 : « en route vers de nouvelles élections »
+
+- **Valerie Van Peel** (N-VA) défend le bilan de l'Arizona. Selon 21News, qui la paraphrase, elle invoque le contexte international, chiffre à environ 10 milliards l'effort encore nécessaire, et rejette l'accusation d'avoir voulu pénaliser les malades graves[^vp16].
+- **Yvan Verougstraete** (Les Engagés), le soir : « La réalité nous amène à reconnaître que nous sommes en route vers de nouvelles élections. » Mais : « Il ne faut jamais dire jamais. Rien n'est encore sûr, mais nous devons nous y préparer »[^ver16].
+
+### Jeudi 17 : De Wever ouvre la voie des urnes
+
+- **Le discours.** Pour la première fois depuis sa démission, le Premier ministre répond aux députés. « Aujourd'hui, nous nous trouvons bel et bien dans un purgatoire politique. » Il dit n'avoir pas vu sur tous les bancs la « maturité » nécessaire à un « De Wever II ». « C'est finalement à la population qu'il revient de se prononcer à nouveau »[^n2117][^pm17][^rtbf195].
+- **La méthode : l'article 195, pas l'article 46.** Il propose une déclaration de révision de la Constitution, qui dissout automatiquement les Chambres une fois publiée. « Cela me semble être, en ce moment, la voie la plus indiquée pour, le cas échéant, aller vers les élections. » Les experts constitutionnels du gouvernement s'y pencheront. « Cela ne doit pas durer longtemps. En ce qui me concerne, le plus tôt sera le mieux. » Il n'exclut pas pour autant un dernier accord budgétaire au sein de la majorité[^rtbf195][^n2117][^llenterrer].
+- **Les lectures divergent dans l'ancienne majorité.** Vooruit : « Le Premier ministre a décidé de franchir le pas vers des élections » ; sa cheffe de groupe Melissa Depraetere juge cette piste « l'évidence même ». Sammy Mahdi (CD&V) estime la probabilité d'élections « très, très haute ». Maxime Prévot : « La perspective, c'est effectivement celle des élections », sans exclure un compromis tardif. Georges-Louis Bouchez refuse : « il faut d'abord un budget », et les fêtes « doivent servir à ramener Vooruit à la table »[^ll17][^dh17][^llenterrer][^pasur].
+- **L'opposition.** Paul Magnette : « Enfin, nous avons une réponse », la « seule issue logique ». Raoul Hedebouw : « Maintenant, place aux élections. » Alexia Bertrand (Anders) qualifie les élections de « choléra » pour le pays et le budget. François De Smet (DéFI) reproche au Premier ministre de ne pas avoir dit clairement qu'on allait aux élections[^rtreac]. Ecolo demande au gouvernement de « quitter le pouvoir rapidement »[^ll17].
+- **Les douzièmes provisoires** pour janvier à mars 2027 sont adoptés en séance plénière, par la majorité sortante contre l'opposition[^bx12].
+
+### Vendredi 18
+
+Au moment d'écrire, vendredi matin, nous n'avons pas trouvé de fait nouveau. 21News annonçait pour ce jour de nouvelles projections macroéconomiques de la Banque nationale[^n2117] : nous ne les avons pas encore lues.
+
+<div class="encadre" markdown="1">
+**Comment fonctionne l'article 195.** Il faut une déclaration de révision adoptée séparément par la Chambre, le Sénat et le gouvernement (formellement, le Roi). Selon la RTBF, les deux assemblées votent à la majorité simple, pas à la majorité absolue[^rtbf195]. Les articles qui figurent sur les trois listes pourront être révisés par le Parlement suivant. La publication de la déclaration dissout les Chambres, et les élections ont lieu dans les 40 jours. Selon la RTBF, citant des experts, un scrutin serait possible à la mi-mars[^pasur]. C'est la voie utilisée par le gouvernement Michel, déjà en affaires courantes, en 2019[^bx2019].
+</div>
+
+### Notre lecture
+
+<span class="tag analyse">Analyse</span>
+
+**Le veto des 76 voix ne joue plus.** Dimanche, nous écrivions que les partis opposés à la dissolution pesaient 67 sièges, et que la règle des 76 voix de l'article 46 leur donnait un veto de fait. En choisissant l'article 195, le Premier ministre contourne cette règle : une majorité simple suffit dans chaque assemblée. Nous n'avions pas assez mis en avant cette voie, pourtant classique.
+
+**Le blocage peut venir du gouvernement lui-même.** Une déclaration de révision doit aussi être adoptée par le gouvernement, qui décide au consensus. Le MR y siège. Si Georges-Louis Bouchez maintient son refus, la question de savoir comment un gouvernement en affaires courantes tranche entre ses membres se posera. Nous ne savons pas comment elle serait résolue.
+
+**De Wever garde deux fers au feu.** Il prépare les élections et laisse ouverte une relance. Cela met la pression sur Vooruit, comme le soupçonne Rousseau, et sur le MR, qui ne veut pas des urnes. C'est une lecture, pas un fait établi.
+
+**Ce qui reste incertain** : le calendrier réel de la déclaration de révision, la position du MR au sein du gouvernement, et une éventuelle relance pendant les fêtes.
 
 ## Dimanche 13 décembre : « De Wever II » ou élections ?
 
@@ -27,7 +78,7 @@ chapo: "Le Roi a accepté samedi la démission du gouvernement De Wever, qui exp
 **Deux versions des raisons du refus de Vooruit.** Selon Sammy Mahdi, le dernier tableau ne prévoyait ni saut d'index ni suppression d'un jour de congé, et renvoyait la réforme de l'indexation aux partenaires sociaux avec un impact limité[^mahdi]. Selon Conner Rousseau, il s'attaquait « lourdement » à l'indexation des salaires[^rouss]. Les deux ne sont pas forcément contradictoires : un impact « limité » peut rester lourd aux yeux de Vooruit. Mais le texte n'a pas été publié, et chacun défend sa version.
 </div>
 
-### Notre lecture
+### Notre lecture du dimanche
 
 <span class="tag analyse">Analyse</span>
 
@@ -173,11 +224,11 @@ Deux récits publiés samedi après-midi, par 21News (13h27) et La DH (15h14), �
 
 ## Ce qu'il faut regarder
 
-- La **séance de la Chambre** de la semaine prochaine, et un éventuel texte d'assentiment à la dissolution.
-- Les **premières explications** de Conner Rousseau et de Georges-Louis Bouchez.
-- Une **initiative du Palais** malgré le communiqué : audiences, mission.
-- Le **vote en plénière des douzièmes provisoires** pour janvier à mars.
-- Les **marchés et les agences de notation**, lundi.
+- Le **projet de déclaration de révision** de la Constitution, et la position du MR au gouvernement, qui doit l'approuver.
+- Une **relance de dernière minute** pendant les fêtes, que réclame Georges-Louis Bouchez, et la réponse de Vooruit.
+- La **date d'un scrutin**, possible vers la mi-mars selon la RTBF.
+- Les **projections de la Banque nationale** et la réaction des agences de notation.
+- Le **comité de concertation** demandé par la Wallonie.
 
 <div class="encadre prudence" markdown="1">
 **Limites de cette page.**
@@ -189,6 +240,7 @@ Deux récits publiés samedi après-midi, par 21News (13h27) et La DH (15h14), �
 - Les coulisses de la dernière nuit reposent sur des sources anonymes, et contredisent en partie les informations du matin.
 - La mise à jour de 19h30 s'appuie en partie sur un document transmis par l'auteur du site. Nous n'en avons repris que ce que nous avons pu retrouver dans d'autres sources. Le détail est dans [Sources]({{ '/sources/' | relative_url }}#verification-12-decembre).
 - Le Vif, Knack et TVL n'étaient pas lisibles par nos outils.
+- Du 14 au 18 décembre, les directs de La Libre, de La DH et de la VRT n'étaient lisibles qu'en partie, sans horodatage le plus souvent. La citation de Bouchez « Je dirai non demain et encore le mois prochain », titre d'un direct de La DH, n'a pas pu être lue dans son contexte et n'est pas reprise.
 - Dimanche, les directs de la RTBF et de La DH n'étaient lisibles qu'en partie, sans horodatage. Plusieurs positions viennent d'un article de la RTBF repris par KioskNews. Les propos de Bouchez, De Roover et Sinardet cités d'après la VRT viennent de titres seuls.
 </div>
 
@@ -227,3 +279,19 @@ Deux récits publiés samedi après-midi, par 21News (13h27) et La DH (15h14), �
 [^bruzz]: [BRUZZ, 13/12/2026](https://www.bruzz.be/actua/politiek/na-val-van-de-regering-de-wever-kan-immense-opdracht-nog-tot-een-goed-einde-brengen-2026-12-13), en néerlandais, sur des propos tenus samedi soir.
 [^cour]: [L'Avenir, 13/12/2026](https://www.lavenir.net/regions/luxembourg/2026/12/13/si-on-doit-revoter-ce-ne-sera-certainement-pas-avant-le-15-mars-parce-quil-y-a-les-vacances-de-printemps-selon-le-depute-philippe-courard-ps-Q26B675JXFHVNBH7JLUF32X7EI/).
 [^rouss]: [La DH, 12/12/2026, 18h37](https://www.dhnet.be/actu/belgique/2026/12/12/prendre-ses-responsabilites-signifie-parfois-aussi-oser-dire-non-conner-rousseau-revient-sur-la-chute-du-gouvernement-arizona-4ZXG6LAOFFAGHFOJWBDULECX3E/), d'après une story Instagram de Conner Rousseau.
+[^ll14v]: [La Libre, 14/12/2026, 18h32](https://www.lalibre.be/belgique/politique-belge/2026/12/14/un-gouvernement-de-wever-ii-ou-un-retour-aux-urnes-vooruit-souffle-le-chaud-et-le-froid-le-flou-est-total-CN3L7KE6QBGP5B545NFVWFTEZE/).
+[^ll14]: [La Libre, direct du 14/12/2026](https://www.lalibre.be/belgique/politique-belge/2026/12/14/direct-le-comportement-de-bart-de-wever-pointe-du-doigt-par-conner-rousseau-tu-vas-refuser-ce-que-je-vais-mettre-sur-la-table-QFGPXY7GRFDAPBWDFWXJLJFWIM/).
+[^dh15]: [La DH, direct du 15/12/2026](https://www.dhnet.be/actu/belgique/2026/12/15/direct-les-langues-se-delient-sein-du-gouvernement-de-wever-lindecence-de-certains-na-pas-de-limite-Q5QADPV4SJGRVKI42SOLV2E25U/).
+[^lav15]: [L'Avenir/Belga, 15/12/2026, 15h36](https://www.lavenir.net/actu/belgique/2026/12/15/la-chambre-commence-par-les-votes-reportes-et-assouplit-le-conge-pour-motif-imperieux-la-motion-sur-la-ministre-de-la-justice-tombe-a-leau-QUHI6O4DAZEC7AYY5VGK3UQAW4/).
+[^vp16]: [21News, 16/12/2026, 15h46](https://www.21news.be/crise-gouvernementale-valerie-van-peel-n-va-defend-le-bilan-de-larizona-et-denonce-lechec-des-negociations/).
+[^ver16]: [21News, 17/12/2026, 0h08](https://www.21news.be/chute-du-gouvernement-nous-sommes-en-route-vers-de-nouvelles-elections-affirme-yvan-verougstraete/).
+[^n2117]: [21News, 17/12/2026, 15h10](https://www.21news.be/bart-de-wever-prepare-la-voie-vers-des-elections-anticipees-sans-exclure-une-nouvelle-majorite/).
+[^pm17]: [Paris Match Belgique, 17/12/2026, 14h55](https://www.parismatch.be/actualites/politique/2026/12/17/chute-du-gouvernement-devant-la-chambre-bart-de-wever-propose-des-elections-anticipees-RY63QOZK6BHZ5LUCTI5BZO66NU/).
+[^rtbf195]: [RTBF, 17/12/2026 : pourquoi Bart De Wever veut-il passer par l'article 195 ?](https://www.rtbf.be/article/bart-de-wever-annonce-l-activation-de-l-article-195-de-la-constitution-etape-vers-des-elections-que-dit-il-11831710).
+[^llenterrer]: [La Libre, 17/12/2026, 18h57 : « Même pour enterrer le gouvernement, l'Arizona ne parvient pas à se mettre d'accord »](https://www.lalibre.be/belgique/politique-belge/2026/12/17/meme-pour-enterrer-le-gouvernement-larizona-ne-parvient-pas-a-se-mettre-daccord-4DIA4QH4VBBLZJNTV6IEZOSC34/).
+[^ll17]: [La Libre, direct du 17/12/2026](https://lalibre.be/belgique/politique-belge/2026/12/17/direct-vers-de-nouvelles-elections-bart-de-wever-va-prendre-la-parole-a-la-chambre-pour-la-premiere-fois-depuis-sa-demission-FT5GU3FUYBH5ZNQAJN26E72KZY).
+[^dh17]: [La DH, direct du 17/12/2026](https://www.dhnet.be/actu/belgique/2026/12/17/direct-premiere-prise-de-parole-de-bart-de-wever-a-la-chambre-depuis-sa-demission-ce-sera-une-surprise-K57DADWOOZAITGHE5R2HGKAFVQ/).
+[^pasur]: [RTBF, 17-18/12/2026 : « De nouvelles élections ? Pas si sûr… »](https://www.rtbf.be/article/de-nouvelles-elections-pas-si-sur-11832075).
+[^rtreac]: [RTBF, 17/12/2026 : « Choléra », « quel échec », « seule issue logique »](https://www.rtbf.be/article/cholera-quel-echec-seule-issue-logique-le-monde-politique-reagit-au-discours-vers-les-elections-de-bart-de-wever-11831770).
+[^bx12]: [BX1, 17/12/2026, 18h54](https://bx1.be/categories/politique/la-chambre-adopte-la-premiere-tranche-de-douziemes-provisoires-pour-2027/).
+[^bx2019]: [BX1, 19/3/2019](https://bx1.be/categories/news/le-gouvernement-pourrait-bloquer-une-revision-de-la-constitution/).
