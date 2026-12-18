@@ -8,16 +8,16 @@
 etat: affaires_courantes
 
 # Titre de l'accueil : la question du moment.
-titre: "Gouvernement en affaires courantes : « De Wever II » ou élections ?"
+titre: "De Wever ouvre la voie à des élections, le MR résiste"
 
 # Texte court (une ou deux phrases).
 message: >-
-  Le Roi a accepté samedi la démission du gouvernement De Wever, qui expédie les affaires courantes. Dimanche, le MR, le CD&V et Les Engagés ont parlé d'une relance, un « De Wever II » ; le PS réclame des élections ; la N-VA ne votera pas la dissolution mardi.
-  Vooruit ne s'est pas positionné. Aucune initiative du Palais n'est annoncée.
+  Le 17 décembre, Bart De Wever propose de préparer des élections par une déclaration de révision de la Constitution (article 195), « le plus tôt sera le mieux », sans exclure un dernier accord. Vooruit y voit le choix des urnes, le CD&V et Les Engagés s'y résignent, le MR refuse.
+  Les douzièmes provisoires pour janvier à mars sont votés. Un scrutin serait possible vers la mi-mars ; rien n'est décidé.
 
 # Montant déjà identifié sur l'objectif, en milliards (affiché en jauge).
 identifie: 8
 objectif: 10
 
 # Date et heure de la dernière mise à jour (heure de Bruxelles).
-mis_a_jour: "13 décembre 2026, 23h30"
+mis_a_jour: "18 décembre 2026, 11h"

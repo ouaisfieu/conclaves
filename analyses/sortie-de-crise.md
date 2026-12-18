@@ -11,6 +11,10 @@ chapo: "Bart De Wever a remis la démission de son gouvernement au Roi. Que peut
 <p class="meta">Écrit le samedi 12 décembre 2026, en début d'après-midi, pendant l'audience au Palais. La décision du Roi n'était pas connue au moment de la rédaction. Cette page sera mise à jour.</p>
 
 <div class="encadre" markdown="1">
+**Mise à jour du 18 décembre : la voie de l'article 195.** Le 17 décembre, Bart De Wever a proposé de préparer des élections par une déclaration de révision de la Constitution (article 195), et non par l'assentiment de la Chambre prévu à l'article 46. Cette voie demande l'accord de la Chambre et du Sénat à la majorité simple, et celui du gouvernement. Elle contourne donc le veto des 76 voix que nous décrivons plus bas, mais pas un éventuel blocage au sein du gouvernement, où siège le MR, qui refuse. Un scrutin serait possible vers la mi-mars. Le scénario 6 (élections anticipées) devient le plus probable, sans être acquis. Détails dans [Les dernières nouvelles]({{ '/actualites/' | relative_url }}).
+</div>
+
+<div class="encadre" markdown="1">
 **Mise à jour du 13 décembre, 23h30 : vers un « De Wever II » ?** Dimanche, le MR, le CD&V et Les Engagés ont plaidé pour une relance avec le même Premier ministre, un « De Wever II », et contre des élections. La N-VA a annoncé qu'elle ne votera pas une motion de dissolution mardi. Le PS réclame des élections, le PTB les juge risquées, Vooruit ne s'est pas positionné. Cela confirme le veto de fait que nous décrivons plus bas : les partis opposés ou réticents pèsent 67 sièges. Un « De Wever II » relève de notre scénario 2 (une mission royale) puis d'une majorité retrouvée : il faudrait un nouvel accord, une prestation de serment et un vote de confiance. Détails dans [Les dernières nouvelles]({{ '/actualites/' | relative_url }}).
 </div>
 

@@ -197,14 +197,26 @@ Dimanche, la porte s'entrouvre. Sur la VRT, le vice-Premier CD&V Vincent Van Pet
 
 Le gouvernement est tombé. Ceux qui l'ont fait tomber, eux, parlent déjà de le refaire.
 
+## <span class="num">Chapitre XII</span> Le purgatoire {#purgatoire}
+
+Lundi, Conner Rousseau ne ferme pas la porte. Mais il dit tout haut ce que d'autres pensent : « Je ne peux qu'espérer que sa démission auprès du Roi ne soit pas une manière de remettre une pression énorme sur Vooruit »[^ll14v]. Georges-Louis Bouchez, lui, pense qu'il « aurait peut-être été préférable de ne pas démissionner »[^ll14].
+
+Mardi, l'opposition veut entendre le Premier ministre. La majorité sortante refuse, Vooruit compris. « C'est dégoûtant ! », lance Raoul Hedebouw[^dh15]. Mercredi soir, Yvan Verougstraete lâche ce que tout le monde sent venir : « Nous sommes en route vers de nouvelles élections »[^ver16].
+
+Jeudi, Bart De Wever monte enfin à la tribune. « Aujourd'hui, nous nous trouvons bel et bien dans un purgatoire politique. » Il n'a pas vu, dit-il, la « maturité » nécessaire sur tous les bancs. Il propose d'aller vers les urnes par la voie la plus classique, une déclaration de révision de la Constitution. « Le plus tôt sera le mieux »[^n2117].
+
+Il laisse pourtant une porte entrouverte, un dernier accord, et chacun y lit ce qu'il veut. Vooruit entend le choix des élections. Bouchez entend qu'il faut « d'abord un budget »[^llenterrer]. Même pour enterrer leur gouvernement, les cinq ne sont pas d'accord.
+
+Le soir même, la Chambre vote les douzièmes provisoires pour janvier, février et mars[^bx12]. La Belgique entrera en 2027 sans budget, comme prévu depuis des semaines. Seule la suite a changé.
+
 <div class="encadre" markdown="1">
-**Ce qu'il faudra regarder.** La séance de la Chambre de mardi et la motion de dissolution, que la N-VA ne votera pas. Une éventuelle initiative du Palais. La position de Vooruit, sans qui un « De Wever II » n'a pas de majorité. Et, de toute façon, une entrée en 2027 sous douzièmes provisoires.
+**Ce qu'il faudra regarder.** La rédaction de la déclaration de révision, et l'attitude du MR au sein du gouvernement, qui doit l'approuver. Une relance de dernière minute pendant les fêtes, que réclame Bouchez. La date d'un scrutin, possible vers la mi-mars. Et le premier trimestre 2027, sous douzièmes provisoires.
 
 La suite est suivie [en direct sur l'accueil]({{ '/' | relative_url }}) et dans [Les dernières nouvelles]({{ '/actualites/' | relative_url }}).
 </div>
 
 <div class="encadre prudence" markdown="1">
-**Comment ce récit a été écrit.** Il s'appuie sur la presse belge consultée du 7 au 13 décembre 2026, citée en notes. Les confidences non attribuées sont signalées comme telles : elles disent l'ambiance, mais servent aussi souvent à affaiblir un adversaire. Plusieurs articles flamands n'étaient pas accessibles en entier. Une partie du contexte vient de documents de l'auteur du site. [Sources et méthode]({{ '/sources/' | relative_url }}).
+**Comment ce récit a été écrit.** Il s'appuie sur la presse belge consultée du 7 au 18 décembre 2026, citée en notes. Les confidences non attribuées sont signalées comme telles : elles disent l'ambiance, mais servent aussi souvent à affaiblir un adversaire. Plusieurs articles flamands n'étaient pas accessibles en entier. Une partie du contexte vient de documents de l'auteur du site. [Sources et méthode]({{ '/sources/' | relative_url }}).
 </div>
 
 [^vdb]: Propos tenus sur la VRT le 16 novembre 2026, rapportés par [21News, 17/11](https://www.21news.be/rien-ne-va-plus-dans-larizona-vandenbroucke-traite-bouchez-de-belgicain-ringard/). En néerlandais : « oubollige belgicist ».
@@ -265,5 +277,13 @@ La suite est suivie [en direct sur l'accueil]({{ '/' | relative_url }}) et dans 
 [^dwmsg]: [L'Avenir, 12/12, 18h55](https://www.lavenir.net/actu/belgique/politique/2026/12/12/crise-politique-en-belgique-voici-le-message-du-premier-ministre-bart-de-wever-aux-belges-apres-avoir-presente-sa-demission-au-roi-philippe-WBQIFCF2YJFZBEG5ZJW3A7R7OQ/).
 [^vp]: [La Libre/Belga, 13/12, 13h45](https://www.lalibre.be/dernieres-depeches/2026/12/13/chute-du-gouvernement-la-confiance-peut-peut-etre-revenir-v-van-peteghem-H7SGO24F75GCPCFPNHPBY3KYLM/).
 [^rtbfk]: [RTBF, 13/12, repris par KioskNews](https://kiosknews.app/article/a5ccb2ea4edc885e).
+
+[^ll14v]: [La Libre, 14/12, 18h32](https://www.lalibre.be/belgique/politique-belge/2026/12/14/un-gouvernement-de-wever-ii-ou-un-retour-aux-urnes-vooruit-souffle-le-chaud-et-le-froid-le-flou-est-total-CN3L7KE6QBGP5B545NFVWFTEZE/).
+[^ll14]: [La Libre, direct du 14/12](https://www.lalibre.be/belgique/politique-belge/2026/12/14/direct-le-comportement-de-bart-de-wever-pointe-du-doigt-par-conner-rousseau-tu-vas-refuser-ce-que-je-vais-mettre-sur-la-table-QFGPXY7GRFDAPBWDFWXJLJFWIM/).
+[^dh15]: [La DH, direct du 15/12](https://www.dhnet.be/actu/belgique/2026/12/15/direct-les-langues-se-delient-sein-du-gouvernement-de-wever-lindecence-de-certains-na-pas-de-limite-Q5QADPV4SJGRVKI42SOLV2E25U/).
+[^ver16]: [21News, 17/12, 0h08](https://www.21news.be/chute-du-gouvernement-nous-sommes-en-route-vers-de-nouvelles-elections-affirme-yvan-verougstraete/).
+[^n2117]: [21News, 17/12, 15h10](https://www.21news.be/bart-de-wever-prepare-la-voie-vers-des-elections-anticipees-sans-exclure-une-nouvelle-majorite/).
+[^llenterrer]: [La Libre, 17/12, 18h57](https://www.lalibre.be/belgique/politique-belge/2026/12/17/meme-pour-enterrer-le-gouvernement-larizona-ne-parvient-pas-a-se-mettre-daccord-4DIA4QH4VBBLZJNTV6IEZOSC34/).
+[^bx12]: [BX1, 17/12, 18h54](https://bx1.be/categories/politique/la-chambre-adopte-la-premiere-tranche-de-douziemes-provisoires-pour-2027/).
 
 </div>

@@ -176,6 +176,21 @@ Pour la mise à jour du 9 décembre à 9h, nous avons cherché en français et e
 
 **Sources inaccessibles à nos outils :** le direct de la VRT (bloqué), les articles complets de De Standaard, De Tijd et HLN (accès payant ou bloqué), Knack, Le Vif et Trends (erreur d'accès), Le Soir (chapô seulement). Leur contenu ne nous est connu que lorsqu'un autre média le cite.
 
+## Recherche du 18 décembre : la semaine du 14 au 18 {#recherche-18-decembre}
+
+| Élément | Statut |
+|---|---|
+| Discours de De Wever le 17 : article 195, « le plus tôt sera le mieux », « purgatoire politique » | **Confirmé** (RTBF, Paris Match, 21News, La Libre) |
+| Article 195 : majorité simple dans chaque assemblée | **Une source** (RTBF). Cohérent avec la pratique, non vérifié dans le texte constitutionnel pour cette mise à jour |
+| Réactions du 17 (Vooruit, Mahdi, Prévot, Bouchez, Magnette, Hedebouw, Bertrand, De Smet) | **Confirmé** (La Libre, RTBF, La DH) |
+| Rejet le 15 de cinq motions exigeant la présence du Premier ministre | **Confirmé** (La DH) ; le décompte des voix n'est pas publié dans nos sources |
+| Vote d'une motion de dissolution le 15 | **Aucune trace trouvée** |
+| Douzièmes provisoires votés en plénière le 17 | **Confirmé** (BX1, La Libre) |
+| Sondage DPG Media/HLN : 74 % jugent De Wever assez patient | **Confirmé** (La Libre, deux articles) ; le chiffre de 46 % désignant Vooruit vient d'un seul direct |
+| Bouchez : « Je dirai non demain et encore le mois prochain » | **Titre seul** (La DH) ; non repris |
+| Projections de la Banque nationale du 18 décembre | **Non trouvées** au moment de publier |
+| Mise à jour du 13 décembre : « veto de fait » des 76 voix | **Incomplet** : voir Nos angles morts |
+
 ## Recherche du 13 décembre : le dimanche des positions {#recherche-13-decembre}
 
 | Élément | Statut |

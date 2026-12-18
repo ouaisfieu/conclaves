@@ -47,7 +47,7 @@ Bart De Wever a lié son maintien à un accord avant le 31 décembre. Sa démiss
 
 - **Affaires courantes.** Le gouvernement démissionnaire continue à gérer le quotidien, sans pouvoir prendre de décisions nouvelles. Les douzièmes provisoires peuvent être prolongés.
 - **Une relance ou une autre majorité.** Le MR, le CD&V et Les Engagés parlent d'un « De Wever II » avec les mêmes partis, ce qui suppose le retour de Vooruit. Anders s'est dit prêt à remplacer Vooruit, mais l'Arizona sans Vooruit n'aurait que 76 sièges sur 150, et Les Engagés ont refusé.
-- **Des élections anticipées.** Possibles, mais il faut que 76 députés acceptent la dissolution. La N-VA a déjà dit non. Elles sont rares en Belgique, et sans garantie de clarifier la situation.
+- **Des élections anticipées.** Le 17 décembre, Bart De Wever a proposé d'y aller par une déclaration de révision de la Constitution (article 195), qui demande une majorité simple à la Chambre et au Sénat et l'accord du gouvernement. Le MR s'y oppose. Un scrutin serait possible vers la mi-mars.
 
 Les conséquences possibles de chacun de ces chemins sont détaillées dans [Après la démission : les scénarios de sortie de crise]({{ '/analyses/sortie-de-crise/' | relative_url }}), avec les règles constitutionnelles, les précédents et l'arithmétique de la Chambre.
 
