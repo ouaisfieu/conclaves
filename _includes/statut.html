@@ -4,11 +4,12 @@
   {%- when "accord" -%}{%- assign libelle = "Accord conclu" -%}
   {%- when "echec" -%}{%- assign libelle = "Échec du conclave" -%}
   {%- when "affaires_courantes" -%}{%- assign libelle = "Gouvernement en affaires courantes" -%}
+  {%- when "clos" -%}{%- assign libelle = "Suivi clos le " | append: s.cloture -%}
   {%- else -%}{%- assign libelle = "Avant l'ouverture" -%}
 {%- endcase -%}
-<a class="fil statut-{{ s.etat }}" href="{{ '/' | relative_url }}">
+<a class="fil statut-{{ s.etat }}" href="{% if s.etat == "clos" %}{{ '/cloture/' | relative_url }}{% else %}{{ '/' | relative_url }}{% endif %}">
   <span class="pastille" aria-hidden="true"></span>
   <strong>{{ libelle }}</strong>
   <span class="fil-msg">{{ s.message }}</span>
-  <span class="fil-lien">Suivre en direct</span>
+  <span class="fil-lien">{% if s.etat == "clos" %}Lire la note de clôture{% else %}Suivre en direct{% endif %}</span>
 </a>

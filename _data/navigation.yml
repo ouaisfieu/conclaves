@@ -1,6 +1,6 @@
 # Menu principal (en haut de chaque page)
 principal:
-  - titre: En direct
+  - titre: Accueil
     url: /
   - titre: Le récit
     url: /recit/
@@ -15,15 +15,18 @@ principal:
 
 # Pages de fond, listées sur /dossiers/ et en pied de page
 dossiers:
+  - titre: "Note de clôture"
+    url: /cloture/
+    resume: "Le suivi s'arrête le 27 décembre 2026. Où en est la Belgique, ce qui reste ouvert, ce que nous avons bien et mal vu."
   - titre: "Les dernières nouvelles"
     url: /actualites/
-    resume: "De Wever ouvre la voie à des élections par l'article 195, le MR résiste. La semaine du 14 au 18 décembre, puis le week-end de la chute."
+    resume: "Le MR bloque la voie des urnes, le PS refuse une réforme de l'État, le Roi parle d'un « échec collectif ». Du 12 au 27 décembre."
   - titre: Le contexte
     url: /contexte/
     resume: "Une facture qui double en neuf mois, la dette, les agences de notation, l'Europe, la défense, la rue."
   - titre: La chronologie
     url: /chronologie/
-    resume: "Dix-huit étapes, de l'engagement de juillet à la porte close du 7 décembre."
+    resume: "De l'engagement de juillet au Noël sans budget, les étapes de la crise."
   - titre: Ce qui est sur la table
     url: /sur-la-table/
     resume: "Le format du conclave, les cinq points de blocage et les mesures déjà discutées."

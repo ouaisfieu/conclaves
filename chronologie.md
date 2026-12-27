@@ -12,6 +12,10 @@ Les événements les plus récents sont en haut.
 
 | Date | Événement |
 |---|---|
+| **24 décembre** | Dans son discours de Noël, le Roi parle d'un « échec collectif » qui « aurait pu être évité » |
+| **22 décembre** | Bouchez plaide toujours pour une relance et un budget ; Magnette refuse une déclaration de révision préparant une réforme de l'État |
+| **21 décembre** | Première réunion des experts des cinq partis sur la déclaration de révision : le MR la bloque. Jan Jambon sonde Bouchez sur une relance de l'Arizona |
+| **18 décembre** | La Banque nationale projette un déficit de 6,4 % du PIB en 2029 à politique inchangée |
 | **17 décembre** | À la Chambre, De Wever propose une déclaration de révision de la Constitution pour aller vers des élections, sans exclure un dernier accord ; le MR refuse. Les douzièmes provisoires de janvier à mars sont votés |
 | **15 décembre** | La Chambre refuse d'entendre le Premier ministre avant jeudi ; la motion sur Annelies Verlinden n'est pas votée |
 | **14 décembre** | Rousseau soupçonne une manœuvre de pression ; la N-VA, le MR, le CD&V et Les Engagés se disent prêts à reprendre l'Arizona |
