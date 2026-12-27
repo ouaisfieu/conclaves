@@ -37,7 +37,7 @@ description: "Distribution, répliques, attaques et les cinq actes de la crise b
   <div class="acte"><b>III</b><strong>Le belgicain ringard</strong><small>16 – 18 nov.</small><p>Vandenbroucke attaque. De Wever l'écarte des discussions.</p></div>
   <div class="acte"><b>IV</b><strong>La chaise vide</strong><small>25 – 30 nov.</small><p>Vooruit pose ses conditions, Rousseau boycotte la réunion.</p></div>
   <div class="acte"><b>V</b><strong>Porte close</strong><small>7 – 12 déc.</small><p>Cinq présidents, quatre journées, un vote raté à la Chambre, pas d'accord.</p></div>
-  <div class="acte maintenant"><b>VI</b><strong>La chute</strong><small>12 déc. →</small><p>Le Roi accepte la démission. Une semaine plus tard, De Wever ouvre la voie des urnes.</p></div>
+  <div class="acte maintenant"><b>VI</b><strong>La chute</strong><small>12-27 déc.</small><p>Le Roi accepte la démission. De Wever ouvre la voie des urnes, le MR la bloque. Noël sans budget.</p></div>
 </div>
 <p><a href="{{ '/recit/' | relative_url }}">Lire le récit complet →</a></p>
 

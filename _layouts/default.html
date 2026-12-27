@@ -37,7 +37,7 @@
     <div class="cadre large pied-in">
       <div>
         <p class="pied-titre">Conclave Arizona</p>
-        <p>Un site sur la crise budgétaire belge de 2026. Mise à jour : {{ site.data.statut.mis_a_jour }}.</p>
+        <p>Un site sur la crise budgétaire belge de 2026. {% if site.data.statut.etat == "clos" %}Suivi clos le {{ site.data.statut.cloture }} : le site reste en ligne comme archive et n'est plus mis à jour. <a href="{{ '/cloture/' | relative_url }}">Note de clôture</a>.{% else %}Mise à jour : {{ site.data.statut.mis_a_jour }}.{% endif %}</p>
         <p>Les citations sont sourcées en notes. Les sources engagées et les propos anonymes sont signalés. <a href="{{ '/sources/' | relative_url }}">Sources et méthode</a>.</p>
       </div>
       <div>

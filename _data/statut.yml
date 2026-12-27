@@ -1,23 +1,27 @@
 # ─────────────────────────────────────────────────────────────
-# STATUT DU CONCLAVE : alimente l'accueil « En direct » et le
-# bandeau des autres pages. Premier fichier à modifier quand la
-# situation évolue (voir MISE-A-JOUR.md).
+# STATUT DU CONCLAVE : alimente l'accueil et le bandeau des
+# autres pages (voir MISE-A-JOUR.md).
+# Le suivi est clos depuis le 27 décembre 2026 (etat: clos).
 # ─────────────────────────────────────────────────────────────
 
-# en_attente | en_cours | accord | echec | affaires_courantes
-etat: affaires_courantes
+# en_attente | en_cours | accord | echec | affaires_courantes | clos
+etat: clos
+
+# Date de clôture du suivi, affichée dans le bandeau et le pied de page.
+# Vider ce champ et changer `etat` pour rouvrir le suivi.
+cloture: "27 décembre 2026"
 
 # Titre de l'accueil : la question du moment.
-titre: "De Wever ouvre la voie à des élections, le MR résiste"
+titre: "Édition finale : la Belgique entre en 2027 sans budget ni élections fixées"
 
 # Texte court (une ou deux phrases).
 message: >-
-  Le 17 décembre, Bart De Wever propose de préparer des élections par une déclaration de révision de la Constitution (article 195), « le plus tôt sera le mieux », sans exclure un dernier accord. Vooruit y voit le choix des urnes, le CD&V et Les Engagés s'y résignent, le MR refuse.
-  Les douzièmes provisoires pour janvier à mars sont votés. Un scrutin serait possible vers la mi-mars ; rien n'est décidé.
+  Le gouvernement De Wever expédie les affaires courantes. Le 21 décembre, le MR a bloqué la déclaration de révision de la Constitution qui ouvrirait la voie des urnes ; le PS refuse d'y préparer une réforme de l'État. Le Roi parle d'un « échec collectif ».
+  Les douzièmes provisoires couvrent janvier à mars. Ce site a clos son suivi le 27 décembre.
 
 # Montant déjà identifié sur l'objectif, en milliards (affiché en jauge).
 identifie: 8
 objectif: 10
 
 # Date et heure de la dernière mise à jour (heure de Bruxelles).
-mis_a_jour: "18 décembre 2026, 11h"
+mis_a_jour: "27 décembre 2026, 12h"

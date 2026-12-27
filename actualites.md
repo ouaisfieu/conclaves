@@ -1,14 +1,70 @@
 ---
 layout: dossier
-title: "Les dernières nouvelles : vers des élections ?"
+title: "Les dernières nouvelles : Noël en affaires courantes"
 permalink: /actualites/
-description: "Le 17 décembre, Bart De Wever ouvre la voie à des élections par une déclaration de révision de la Constitution (article 195), sans exclure une dernière relance. Le MR s'y oppose, Vooruit y voit le choix des urnes. La semaine du 14 au 18 décembre, puis le week-end de la chute."
-chapo: "Une semaine après la chute, le Premier ministre démissionnaire a choisi sa voie : préparer des élections par une déclaration de révision de la Constitution, « le plus tôt sera le mieux », tout en laissant une porte ouverte. Le MR refuse, Vooruit applaudit, le CD&V s'y résigne. Voici la semaine, jour par jour, source par source."
+description: "Édition finale du 27 décembre 2026. Le MR bloque la déclaration de révision de la Constitution qui ouvrirait la voie des urnes, le PS refuse d'y préparer une réforme de l'État, le Roi parle d'un « échec collectif ». Du 18 au 27 décembre, puis la semaine du 14 au 17 et le week-end de la chute."
+chapo: "Le 17 décembre, Bart De Wever proposait d'aller vers des élections. Dix jours plus tard, rien n'est décidé : le MR bloque, le PS pose ses conditions, une relance de l'Arizona reste évoquée, et la Belgique entre en 2027 sans budget. Voici les derniers jours que suit ce site, source par source."
 ---
 
-<p class="meta">Point au vendredi 18 décembre 2026, 11h. Les parties sur le week-end datent du 12 et du 13 décembre.</p>
+<p class="meta">Édition finale, dimanche 27 décembre 2026, midi. Les parties plus anciennes datent du 12 au 18 décembre.</p>
 
-## La semaine du 14 au 18 décembre
+<div class="encadre" markdown="1">
+**Ce site est clos.** Cette mise à jour du 27 décembre est la dernière. Le site reste en ligne comme archive, mais il ne suivra pas la suite de la crise. Pourquoi nous arrêtons, et ce qui reste ouvert : [la note de clôture]({{ '/cloture/' | relative_url }}).
+</div>
+
+## Du 18 au 27 décembre : la voie des urnes bloquée
+
+<span class="tag fait">Faits</span>
+
+### Vendredi 18 : la Banque nationale sonne l'alarme
+
+- **Les projections de la Banque nationale**, à politique inchangée : un déficit d'environ 4,7 % du PIB en 2026, 5,1 % en 2027, puis 6,4 % en 2029, surtout à cause de la hausse des charges d'intérêts. Selon ses calculs, l'effort de 10 milliards visé par l'Arizona n'aurait fait que stabiliser le déficit autour de 5 % en 2029. La DH prête à son gouverneur, Pierre Wunsch, cette phrase en titre : « Ça fait plusieurs années que je le dis, on a une politique budgétaire qui n'est pas soutenable »[^bnb].
+- **La question communautaire s'invite.** « La semaine dernière, nous étions au bord du gouffre, et maintenant il est soudain question de réforme de l'État : comment ça ? », titre la VRT[^vrt18]. Une déclaration de révision dresse la liste des articles de la Constitution que le Parlement suivant pourra modifier. C'est là que se joue, pour plusieurs partis, une future réforme de l'État.
+
+### Samedi 19 et dimanche 20 : la préparation
+
+- Selon des sources gouvernementales citées par Belga, les experts des cabinets doivent examiner **lundi un projet de déclaration de révision**. La date du dimanche 14 mars circule pour un scrutin[^ll20].
+- **Vooruit ferme la porte à une relance.** Le vice-Premier Frank Vandenbroucke juge une résurrection de l'Arizona aussi crédible qu'un « OVNI au-dessus de la rue de la Loi », dans De Morgen (propos traduits). Sur VTM, Conner Rousseau évoque une majorité à cinq après des élections : N-VA, PS, Vooruit, CD&V et Les Engagés[^ll20][^n2121].
+- **Un passage en force est-il possible ?** Sur la VRT, le politologue Bart Maddens (KU Leuven) avance qu'en théorie, le volet gouvernemental de la déclaration pourrait être pris par un arrêté royal signé du Roi et du seul Premier ministre. L'exigence d'un consensus ne figure nulle part dans la Constitution, selon lui[^ll20][^n2121].
+- La commission compétente de la Chambre examinera la révision de la Constitution **le 6 janvier** après-midi, à la demande du Vlaams Belang[^ll20].
+
+### Lundi 21 : le MR bloque
+
+- **Les experts institutionnels des cinq partis** se réunissent pour la première fois[^lav22]. Selon la VRT, citée par le Brussels Times, le MR y bloque la proposition d'ouvrir une déclaration de révision[^bt23]. Le cabinet du vice-Premier MR David Clarinval confirme à La Libre que le parti refuse une déclaration[^ll21].
+- Les dates du 14 ou du 21 mars circulent. Le constitutionnaliste Marc Verdussen (UCLouvain) rappelle que la pratique a changé en 2010 : une déclaration adoptée par un gouvernement démissionnaire peut désormais être plus large qu'auparavant[^ll21].
+- **En coulisses, une relance.** Pour le compte du Premier ministre, Jan Jambon (N-VA) sonde Georges-Louis Bouchez sur ce que le MR accepterait pour relancer l'Arizona. Selon De Standaard, une hausse de la TVA de 21 % à 22 % est évoquée. La date de la rencontre diffère selon les sources : lundi d'après De Standaard, cité par la RTBF, mardi matin d'après L'Avenir[^rtbf22][^lav22][^n2123].
+
+### Mardi 22 : « on doit faire un budget »
+
+- **Georges-Louis Bouchez**, en conférence de presse : le MR privilégie toujours la relance du gouvernement et l'élaboration d'un budget, pour éviter toute une année 2027 sous douzièmes provisoires. « On doit faire un budget. » Les contacts continuent pendant la trêve, et aucun lien n'est rompu, dit-il. Il refuse un nouveau démantèlement de l'État fédéral et esquive la question de la TVA[^rtbf22][^ll22].
+- **Les Engagés** n'excluent pas une révision de la Constitution, mais sans grande réforme de l'État[^rtbf22].
+- **Paul Magnette** exclut de soutenir une déclaration de révision qui préparerait une réforme de l'État. Dans la presse économique, il attribue l'échec du gouvernement à son programme de droite, pas aux structures du pays[^rtbf22][^bt23].
+- **L'arithmétique.** Selon le Brussels Times, sans le MR ni le PS, il ne resterait comme appoint que le Vlaams Belang, ce qui heurte le cordon sanitaire, ou le PTB[^bt23].
+
+### Jeudi 24 : le Roi et l'« échec collectif »
+
+- **Le discours de Noël du roi Philippe.** « Nous clôturons l'année dans un climat de grande incertitude politique. » « Cet échec collectif aurait pu être évité », dit-il, si l'intérêt général et la recherche du compromis l'avaient emporté sur les intérêts partisans. « Je déplore vivement que nous en soyons arrivés là. » Si des élections anticipées s'avèrent nécessaires, il souhaite qu'elles mènent vite à un gouvernement de plein exercice : « Je suis bien sûr prêt à y contribuer. » Et : « Nous ne pouvons en effet nous permettre une crise prolongée »[^roi][^roibx][^roilav].
+- Le discours a dû être réécrit en urgence. Comme tout discours du Roi, il est couvert par le Premier ministre, rappellent les experts cités par La DH[^dhroi].
+- **Une relance pendant les fêtes ?** Les informations se contredisent. HLN titre qu'en dehors d'une rencontre qui a fuité, il n'y a eu aucun appel à Vooruit ni à Anders, et que, sans « miracle de Noël », De Wever n'a plus que deux issues[^hln24]. Business AM écrit au contraire que le Premier ministre explore discrètement une relance et pourrait donner une dernière chance à Vooruit[^bam24]. Nous n'avons lu ni l'un ni l'autre article en entier.
+- **Ce que bloquent les affaires courantes.** La Libre recense neuf réformes de l'emploi suspendues tant qu'aucun gouvernement de plein exercice n'existe : chèques-repas à 12 euros, annualisation du temps de travail, enregistrement du temps de travail prévu au 1er janvier, réforme de la norme salariale et de l'indexation, entre autres[^ll24].
+
+### Du 25 au 27
+
+Nous n'avons trouvé aucun fait nouveau pendant ces trois jours de fêtes, au moment de clore ce site, le dimanche 27 décembre à midi.
+
+### Notre lecture, à la clôture
+
+<span class="tag analyse">Analyse</span>
+
+**Le blocage que nous évoquions s'est produit.** Le 18 décembre, nous écrivions que le veto pouvait venir du gouvernement lui-même, où siège le MR. C'est ce qui s'est passé le 21. Deux voies restent théoriques : un arrêté royal sans consensus, que juge possible Bart Maddens mais qui romprait avec la pratique, ou l'article 46, qui exige 76 voix à la Chambre. À notre connaissance, aucune n'a été tentée.
+
+**Une crise budgétaire devient une crise institutionnelle.** Parce qu'une déclaration de révision prépare les réformes de la législature suivante, la question des élections est devenue celle de la réforme de l'État. Le MR et le PS, opposés sur presque tout, se retrouvent pour refuser cette perspective. C'est exactement ce que Georges-Louis Bouchez dit vouloir éviter : ajouter une crise institutionnelle à la crise budgétaire.
+
+**Personne ne peut forcer l'issue.** Le MR peut retarder des élections, mais pas relancer l'Arizona sans Vooruit. Vooruit peut refuser une relance, mais pas imposer des élections. Le Premier ministre démissionnaire tient les deux fils, sans majorité assurée pour aucun. C'est une lecture, pas un fait établi.
+
+**Ce qui est sûr au 27 décembre** : la Belgique entre en 2027 sans budget, avec un gouvernement en affaires courantes et des douzièmes provisoires jusqu'à fin mars. Aucune date d'élection n'est fixée.
+
+## La semaine du 14 au 17 décembre
 
 <span class="tag fait">Faits</span>
 
@@ -39,15 +95,11 @@ chapo: "Une semaine après la chute, le Premier ministre démissionnaire a chois
 - **L'opposition.** Paul Magnette : « Enfin, nous avons une réponse », la « seule issue logique ». Raoul Hedebouw : « Maintenant, place aux élections. » Alexia Bertrand (Anders) qualifie les élections de « choléra » pour le pays et le budget. François De Smet (DéFI) reproche au Premier ministre de ne pas avoir dit clairement qu'on allait aux élections[^rtreac]. Ecolo demande au gouvernement de « quitter le pouvoir rapidement »[^ll17].
 - **Les douzièmes provisoires** pour janvier à mars 2027 sont adoptés en séance plénière, par la majorité sortante contre l'opposition[^bx12].
 
-### Vendredi 18
-
-Au moment d'écrire, vendredi matin, nous n'avons pas trouvé de fait nouveau. 21News annonçait pour ce jour de nouvelles projections macroéconomiques de la Banque nationale[^n2117] : nous ne les avons pas encore lues.
-
 <div class="encadre" markdown="1">
 **Comment fonctionne l'article 195.** Il faut une déclaration de révision adoptée séparément par la Chambre, le Sénat et le gouvernement (formellement, le Roi). Selon la RTBF, les deux assemblées votent à la majorité simple, pas à la majorité absolue[^rtbf195]. Les articles qui figurent sur les trois listes pourront être révisés par le Parlement suivant. La publication de la déclaration dissout les Chambres, et les élections ont lieu dans les 40 jours. Selon la RTBF, citant des experts, un scrutin serait possible à la mi-mars[^pasur]. C'est la voie utilisée par le gouvernement Michel, déjà en affaires courantes, en 2019[^bx2019].
 </div>
 
-### Notre lecture
+### Notre lecture du 18 décembre
 
 <span class="tag analyse">Analyse</span>
 
@@ -222,13 +274,16 @@ Deux récits publiés samedi après-midi, par 21News (13h27) et La DH (15h14), �
 
 **Ce que les élections supposent.** Il faut 76 voix pour dissoudre. Les partis qui réclament ouvertement des élections n'en ont pas autant. Il faudra donc qu'une partie de l'ancienne majorité les accepte. Le détail des règles, des précédents et des chiffres est dans [Après la démission : les scénarios de sortie de crise]({{ '/analyses/sortie-de-crise/' | relative_url }}).
 
-## Ce qu'il faut regarder
+## Ce qui reste ouvert à la clôture
 
-- Le **projet de déclaration de révision** de la Constitution, et la position du MR au gouvernement, qui doit l'approuver.
-- Une **relance de dernière minute** pendant les fêtes, que réclame Georges-Louis Bouchez, et la réponse de Vooruit.
-- La **date d'un scrutin**, possible vers la mi-mars selon la RTBF.
-- Les **projections de la Banque nationale** et la réaction des agences de notation.
-- Le **comité de concertation** demandé par la Wallonie.
+- La **commission de la Chambre du 6 janvier** sur la révision de la Constitution.
+- Le **refus du MR** au gouvernement, et la réponse du Premier ministre : passer outre, ou chercher une autre voie.
+- Une **relance de l'Arizona**, avec ou sans hausse de la TVA, et la réponse de Vooruit.
+- La **date d'un éventuel scrutin** : le 14 ou le 21 mars circulent, rien n'est fixé.
+- **Fin mars**, l'épuisement des douzièmes provisoires votés, et la réaction des agences de notation et de la Commission européenne.
+- Le **comité de concertation** demandé par la Wallonie le 14 décembre, dont nous n'avons pas retrouvé la suite.
+
+Ce site ne suivra pas ces questions. Voir [la note de clôture]({{ '/cloture/' | relative_url }}).
 
 <div class="encadre prudence" markdown="1">
 **Limites de cette page.**
@@ -240,6 +295,8 @@ Deux récits publiés samedi après-midi, par 21News (13h27) et La DH (15h14), �
 - Les coulisses de la dernière nuit reposent sur des sources anonymes, et contredisent en partie les informations du matin.
 - La mise à jour de 19h30 s'appuie en partie sur un document transmis par l'auteur du site. Nous n'en avons repris que ce que nous avons pu retrouver dans d'autres sources. Le détail est dans [Sources]({{ '/sources/' | relative_url }}#verification-12-decembre).
 - Le Vif, Knack et TVL n'étaient pas lisibles par nos outils.
+- Du 18 au 27 décembre, plusieurs articles (HLN, De Standaard, De Morgen, De Tijd, Business AM) n'étaient lisibles qu'en résumé, ou connus par d'autres médias qui les citent. Les propos de Frank Vandenbroucke et le titre de la VRT sont traduits du néerlandais. Une page de synthèse générée automatiquement, trouvée pendant nos recherches, a été écartée.
+- L'absence de fait entre le 25 et le 27 décembre reflète ce que nos recherches ont trouvé, pas forcément l'absence de tout événement.
 - Du 14 au 18 décembre, les directs de La Libre, de La DH et de la VRT n'étaient lisibles qu'en partie, sans horodatage le plus souvent. La citation de Bouchez « Je dirai non demain et encore le mois prochain », titre d'un direct de La DH, n'a pas pu être lue dans son contexte et n'est pas reprise.
 - Dimanche, les directs de la RTBF et de La DH n'étaient lisibles qu'en partie, sans horodatage. Plusieurs positions viennent d'un article de la RTBF repris par KioskNews. Les propos de Bouchez, De Roover et Sinardet cités d'après la VRT viennent de titres seuls.
 </div>
@@ -295,3 +352,21 @@ Deux récits publiés samedi après-midi, par 21News (13h27) et La DH (15h14), �
 [^rtreac]: [RTBF, 17/12/2026 : « Choléra », « quel échec », « seule issue logique »](https://www.rtbf.be/article/cholera-quel-echec-seule-issue-logique-le-monde-politique-reagit-au-discours-vers-les-elections-de-bart-de-wever-11831770).
 [^bx12]: [BX1, 17/12/2026, 18h54](https://bx1.be/categories/politique/la-chambre-adopte-la-premiere-tranche-de-douziemes-provisoires-pour-2027/).
 [^bx2019]: [BX1, 19/3/2019](https://bx1.be/categories/news/le-gouvernement-pourrait-bloquer-une-revision-de-la-constitution/).
+
+[^bnb]: [La DH, 18/12/2026, 14h16](https://www.dhnet.be/actu/belgique/2026/12/18/ca-fait-plusieurs-annees-que-je-le-dis-on-a-une-politique-budgetaire-qui-nest-pas-soutenable-alerte-le-gouverneur-de-la-banque-nationale-NWA7IHXFKBEABERX7FIYUUHYCE/).
+[^vrt18]: Titre de la [VRT, 18/12/2026](https://www.vrt.be/vrtnws/nl/2026/12/18/politieke-crisis-stand-van-zaken/), en néerlandais, traduit. L'article n'était pas lisible par nos outils.
+[^ll20]: [La Libre/Belga, 20/12/2026, 17h40, mis à jour le 21/12](https://www.lalibre.be/belgique/politique-belge/2026/12/20/bientot-une-revision-de-la-constitution-les-experts-gouvernementaux-se-concerteront-lundi-QIUSMGFY7JGLDLGTQ45YS7GCXU/) et [La DH, 20/12/2026](https://www.dhnet.be/actu/belgique/2026/12/20/vers-une-revision-de-la-constitution-les-experts-des-cabinets-ministeriaux-se-pencheront-sur-la-question-des-lundi-YCCOSZBDCJGZJCEFUBPTJOZS5M/).
+[^n2121]: [21News, 21/12/2026, 14h42](https://www.21news.be/les-belges-aux-urnes-le-14-mars-les-preparatifs-saccelerent-bouchez-pourrait-contrarier-les-plans-de-de-wever/).
+[^ll21]: [La Libre, 21/12/2026, 18h15](https://www.lalibre.be/belgique/politique-belge/2026/12/21/suite-au-blocage-du-mr-une-majorite-alternative-pourrait-etre-necessaire-pour-reviser-la-constitution-et-acter-le-retour-aux-urnes-MT5NVHGVBNH7VKLOFFYZX4WPEE/).
+[^bt23]: [Brussels Times, 23/12/2026](https://www.brusselstimes.com/2460534/francophone-parties-reject-de-wevers-path-to-belgian-elections), en anglais.
+[^lav22]: [L'Avenir, 22/12/2026, mis à jour à 22h39](https://www.lavenir.net/actu/belgique/politique/2026/12/22/crise-politique-larizona-ii-ou-le-casse-tete-communautaire-R7T65OWYBRG47LOE7Q4BN6CDMI/).
+[^rtbf22]: [RTBF, 22/12/2026, 16h03](https://www.rtbf.be/article/chute-du-gouvernement-le-mr-privilegie-toujours-la-relance-du-gouvernement-11833877).
+[^ll22]: [La Libre/Belga, 22/12/2026, 16h35](https://www.lalibre.be/dernieres-depeches/2026/12/22/chute-du-gouvernement-le-mr-privilegie-toujours-la-relance-du-gouvernement-ONT46V6Y4JB5DNITSC4QNGRIUU/).
+[^n2123]: [21News, 23/12/2026, 13h55](https://www.21news.be/crise-federale-la-treve-de-noel-pourrait-elle-sauver-larizona/).
+[^roi]: [RTBF, 24/12/2026, 13h](https://rtbf.be/article/echec-collectif-aurait-pu-etre-evite-dans-son-discours-de-noel-le-roi-ne-menage-pas-les-partis-au-pouvoir-au-federal-11834503).
+[^roibx]: [BX1, 24/12/2026, 13h](https://bx1.be/categories/news/le-discours-de-noel-du-roi-philippe-marque-par-la-chute-de-larizona-cet-echec-collectif-aurait-pu-etre-evite).
+[^roilav]: [L'Avenir, 24/12/2026](https://www.lavenir.net/actu/belgique/2026/12/24/le-roi-philippe-sur-la-crise-politique-dans-son-discours-a-loccasion-de-noel-et-du-nouvel-an-je-deplore-vivement-que-nous-en-soyons-arrives-la-FZKIAHHPIFH4XJHPAOXODDUVCM/).
+[^dhroi]: [La DH, 22/12/2026, mis à jour le 24/12](https://www.dhnet.be/actu/belgique/2026/12/22/belgique-en-crise-le-discours-du-roi-a-ete-chamboule-en-urgence-et-sest-transforme-en-veritable-casse-tete-cette-annee-2DIO2CZZURD6VBPKXOFYJBCPAA/). Article en partie payant.
+[^hln24]: Titre de HLN du 24/12/2026, connu par [un agrégateur](https://newsagentdata.com/news/a/1480582476-e-n-gelekte-ontmoeting-maar-geen-telefoontjes-naar-vooruit), en néerlandais, traduit. Article non consulté.
+[^bam24]: [Business AM, 24/12/2026, 15h16](https://fr.businessam.be/pendant-les-vacances-de-noel-de-wever-tente-de-sauver-le-gouvernement-federal-et-pourrait-donner-une-derniere-chance-au-parti-vooruit). Article payant : seul le résumé était lisible.
+[^ll24]: [La Libre, 24/12/2026](https://www.lalibre.be/belgique/2026/12/24/emploi-les-reformes-qui-seront-bloquees-si-larizona-ne-redecolle-pas-BLKKQKRQ6BC6ZFYQBNWEZGRC7I/).

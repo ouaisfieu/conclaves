@@ -28,7 +28,7 @@ Le conclave de décembre est la reprise du conclave ouvert fin septembre, qui a 
 | **Soins de santé** | Près d'un tiers de l'effort : norme limitée à la croissance économique, statut BIM selon les revenus (550 millions), malades de longue durée, impôt des sociétés pour les mutualités | Plus de 3 milliards contestés début novembre ; Vooruit refuse toute nouvelle coupe et propose de toucher aux subsides aux entreprises |
 | **Plus fortunés** | Régime VVPR bis, résidences secondaires ; pas d'impôt sur les fortunes (une piste à 500 millions écartée) | Taxe sur les comptes-titres par personne dès 750.000 € (600 millions) contre 1,1 milliard voulu par Vooruit ; précompte mobilier de 30 à 33 % à l'étude |
 | **Veto principal** | Le MR (TVA, recettes au-delà d'un neuvième de l'effort) ; Les Engagés et Vooruit sur la santé | Vooruit (index, millionnaires) ; le MR reste opposé à toute nouvelle recette |
-| **Issue** | Échec le 10 octobre, puis rejet de l'offre finale le 2 novembre et démission suspendue | En cours |
+| **Issue** | Échec le 10 octobre, puis rejet de l'offre finale le 2 novembre et démission suspendue | Échec le 12 décembre : démission acceptée, gouvernement en affaires courantes, élections ou relance en suspens au 27 décembre |
 
 </div>
 

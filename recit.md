@@ -10,7 +10,7 @@ description: "Cinq présidents de parti, un huis clos, 24 jours avant l'ultimatu
     <p class="surtitre">Récit · Belgique · Décembre 2026</p>
     <h1>Le dernier conclave</h1>
     <p class="chapo">Cinq présidents de parti, un huis clos, 24 jours avant l'ultimatum. Comment une coalition qui avait trouvé 8 milliards s'est déchirée pour les deux derniers.</p>
-    <p class="meta">Lecture : 14 minutes · Écrit le 7 décembre 2026 avant l'ouverture du conclave, chapitre VI ajouté le 8 décembre, chapitre VII le 9 décembre, chapitre VIII le 10 décembre, chapitre IX dans la nuit du 11 au 12 décembre, chapitre X le 12 décembre à midi</p>
+    <p class="meta">Lecture : 15 minutes · Écrit le 7 décembre 2026 avant l'ouverture du conclave, chapitre VI ajouté le 8 décembre, chapitre VII le 9 décembre, chapitre VIII le 10 décembre, chapitre IX dans la nuit du 11 au 12 décembre, chapitre X le 12 décembre à midi, chapitres XI à XIII du 13 au 27 décembre. Récit clos le 27 décembre 2026</p>
   </div>
 </header>
 
@@ -209,14 +209,24 @@ Il laisse pourtant une porte entrouverte, un dernier accord, et chacun y lit ce 
 
 Le soir même, la Chambre vote les douzièmes provisoires pour janvier, février et mars[^bx12]. La Belgique entrera en 2027 sans budget, comme prévu depuis des semaines. Seule la suite a changé.
 
-<div class="encadre" markdown="1">
-**Ce qu'il faudra regarder.** La rédaction de la déclaration de révision, et l'attitude du MR au sein du gouvernement, qui doit l'approuver. Une relance de dernière minute pendant les fêtes, que réclame Bouchez. La date d'un scrutin, possible vers la mi-mars. Et le premier trimestre 2027, sous douzièmes provisoires.
+## <span class="num">Chapitre XIII</span> Un échec collectif {#echec-collectif}
 
-La suite est suivie [en direct sur l'accueil]({{ '/' | relative_url }}) et dans [Les dernières nouvelles]({{ '/actualites/' | relative_url }}).
+Le lundi 21 décembre, les experts des cinq partis se retrouvent pour écrire la déclaration qui doit ouvrir la voie des urnes. Le MR la bloque dès la première réunion[^bt23r]. Au même moment, pour le compte du Premier ministre, Jan Jambon sonde Georges-Louis Bouchez : que faudrait-il au MR pour relancer l'Arizona ? On reparle d'une hausse de la TVA[^lav22r].
+
+« On doit faire un budget », répète Bouchez le lendemain[^rtbf22r]. À gauche, Paul Magnette ferme l'autre porte : pas de déclaration qui préparerait une réforme de l'État[^rtbf22r]. Le budget a fait tomber le gouvernement. C'est maintenant la Constitution qui empêche d'en sortir.
+
+Le 24 décembre, le Roi prend la parole. « Cet échec collectif aurait pu être évité. » Et : « Je déplore vivement que nous en soyons arrivés là »[^roinoel]. Les mots sont mesurés, le reproche est clair, et il vise tout le monde.
+
+Puis viennent les fêtes. Pas de miracle de Noël, pas de date d'élection. Le 1er janvier, la Belgique entrera en 2027 sans budget, avec un gouvernement qui expédie les affaires courantes et des douzièmes provisoires jusqu'à fin mars.
+
+Le récit s'arrête ici. Le conclave qu'il racontait est fini depuis le 12 décembre. Ce qui commence est une autre histoire.
+
+<div class="encadre" markdown="1">
+**Fin du récit.** Ce site a clos son suivi le 27 décembre 2026. Ce qui restait ouvert à cette date est rassemblé dans [la note de clôture]({{ '/cloture/' | relative_url }}). Le détail des derniers jours est dans [Les dernières nouvelles]({{ '/actualites/' | relative_url }}).
 </div>
 
 <div class="encadre prudence" markdown="1">
-**Comment ce récit a été écrit.** Il s'appuie sur la presse belge consultée du 7 au 18 décembre 2026, citée en notes. Les confidences non attribuées sont signalées comme telles : elles disent l'ambiance, mais servent aussi souvent à affaiblir un adversaire. Plusieurs articles flamands n'étaient pas accessibles en entier. Une partie du contexte vient de documents de l'auteur du site. [Sources et méthode]({{ '/sources/' | relative_url }}).
+**Comment ce récit a été écrit.** Il s'appuie sur la presse belge consultée du 7 au 27 décembre 2026, citée en notes. Les confidences non attribuées sont signalées comme telles : elles disent l'ambiance, mais servent aussi souvent à affaiblir un adversaire. Plusieurs articles flamands n'étaient pas accessibles en entier. Une partie du contexte vient de documents de l'auteur du site. [Sources et méthode]({{ '/sources/' | relative_url }}).
 </div>
 
 [^vdb]: Propos tenus sur la VRT le 16 novembre 2026, rapportés par [21News, 17/11](https://www.21news.be/rien-ne-va-plus-dans-larizona-vandenbroucke-traite-bouchez-de-belgicain-ringard/). En néerlandais : « oubollige belgicist ».
@@ -285,5 +295,9 @@ La suite est suivie [en direct sur l'accueil]({{ '/' | relative_url }}) et dans 
 [^n2117]: [21News, 17/12, 15h10](https://www.21news.be/bart-de-wever-prepare-la-voie-vers-des-elections-anticipees-sans-exclure-une-nouvelle-majorite/).
 [^llenterrer]: [La Libre, 17/12, 18h57](https://www.lalibre.be/belgique/politique-belge/2026/12/17/meme-pour-enterrer-le-gouvernement-larizona-ne-parvient-pas-a-se-mettre-daccord-4DIA4QH4VBBLZJNTV6IEZOSC34/).
 [^bx12]: [BX1, 17/12, 18h54](https://bx1.be/categories/politique/la-chambre-adopte-la-premiere-tranche-de-douziemes-provisoires-pour-2027/).
+[^bt23r]: [Brussels Times, 23/12/2026](https://www.brusselstimes.com/2460534/francophone-parties-reject-de-wevers-path-to-belgian-elections), en anglais, citant la VRT, et [La Libre, 21/12/2026, 18h15](https://www.lalibre.be/belgique/politique-belge/2026/12/21/suite-au-blocage-du-mr-une-majorite-alternative-pourrait-etre-necessaire-pour-reviser-la-constitution-et-acter-le-retour-aux-urnes-MT5NVHGVBNH7VKLOFFYZX4WPEE/).
+[^lav22r]: [L'Avenir, 22/12/2026](https://www.lavenir.net/actu/belgique/politique/2026/12/22/crise-politique-larizona-ii-ou-le-casse-tete-communautaire-R7T65OWYBRG47LOE7Q4BN6CDMI/), citant De Standaard.
+[^rtbf22r]: [RTBF, 22/12/2026, 16h03](https://www.rtbf.be/article/chute-du-gouvernement-le-mr-privilegie-toujours-la-relance-du-gouvernement-11833877).
+[^roinoel]: [RTBF, 24/12/2026, 13h](https://rtbf.be/article/echec-collectif-aurait-pu-etre-evite-dans-son-discours-de-noel-le-roi-ne-menage-pas-les-partis-au-pouvoir-au-federal-11834503) et [L'Avenir, 24/12/2026](https://www.lavenir.net/actu/belgique/2026/12/24/le-roi-philippe-sur-la-crise-politique-dans-son-discours-a-loccasion-de-noel-et-du-nouvel-an-je-deplore-vivement-que-nous-en-soyons-arrives-la-FZKIAHHPIFH4XJHPAOXODDUVCM/).
 
 </div>

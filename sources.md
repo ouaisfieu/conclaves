@@ -176,6 +176,25 @@ Pour la mise à jour du 9 décembre à 9h, nous avons cherché en français et e
 
 **Sources inaccessibles à nos outils :** le direct de la VRT (bloqué), les articles complets de De Standaard, De Tijd et HLN (accès payant ou bloqué), Knack, Le Vif et Trends (erreur d'accès), Le Soir (chapô seulement). Leur contenu ne nous est connu que lorsqu'un autre média le cite.
 
+## Recherche du 27 décembre : du 18 au 27, et clôture {#recherche-27-decembre}
+
+| Élément | Statut |
+|---|---|
+| Projections de la Banque nationale du 18 décembre | **Confirmé** (La DH) ; le rapport de la BNB n'a pas été lu directement |
+| Première réunion des experts le 21 et blocage du MR | **Confirmé** (L'Avenir, La Libre ; Brussels Times citant la VRT) ; refus confirmé par le cabinet Clarinval selon La Libre |
+| Rencontre entre Jan Jambon et Georges-Louis Bouchez | **Confirmé** (RTBF citant De Standaard, L'Avenir, 21News) ; **date divergente** : lundi 21 ou mardi 22 |
+| Hausse de la TVA de 21 % à 22 % évoquée | **Une source d'origine** (De Standaard), reprise par L'Avenir et 21News |
+| Bouchez le 22 : « On doit faire un budget » | **Confirmé** (RTBF, La Libre/Belga) |
+| Magnette refuse une déclaration préparant une réforme de l'État | **Confirmé** (RTBF, Brussels Times). La formule « une réforme de l'État se fera sans nous » n'apparaît, à notre connaissance, que dans un média anglophone (Brussels Signal) et n'est pas reprise |
+| Vandenbroucke et l'« OVNI au-dessus de la rue de la Loi » | **Confirmé** (La Libre/Belga, 21News) ; propos traduits de De Morgen |
+| Maddens : un arrêté royal sans consensus serait possible | **Confirmé** (La Libre/Belga, 21News) ; opinion d'un politologue, pas un fait juridique établi |
+| Majorité requise pour une déclaration de révision | **Divergence** : majorité simple selon la RTBF (17/12), 76 voix selon le Brussels Times (23/12). Non tranché |
+| Discours de Noël du Roi | **Confirmé** (RTBF, BX1, L'Avenir) |
+| De Wever tente une relance pendant les fêtes | **Non établi** : résumé seul d'un article payant (Business AM), contredit par un titre de HLN |
+| Neuf réformes de l'emploi bloquées | **Une source** (La Libre, 24/12) |
+| Synthèse de pollar.news sur la crise | **Écartée** : texte généré automatiquement, sans source par affirmation |
+| Du 25 au 27 décembre | **Aucun fait trouvé** |
+
 ## Recherche du 18 décembre : la semaine du 14 au 18 {#recherche-18-decembre}
 
 | Élément | Statut |

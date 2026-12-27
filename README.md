@@ -1,5 +1,7 @@
 # Conclave budgétaire Arizona (décembre 2026)
 
+**Le suivi est clos depuis le 27 décembre 2026** : le site reste en ligne comme archive (voir `cloture.md`).
+
 Site statique en français sur le conclave budgétaire de la coalition Arizona : contexte, chronologie, points de blocage, comparaison avec le conclave de fin septembre 2026, suivi des décisions, incertitudes et sources.
 
 Le site est construit avec Jekyll, que GitHub Pages compile automatiquement : aucune étape de build n'est nécessaire.
@@ -25,6 +27,7 @@ jekyll serve
 | Fichier | Contenu |
 |---|---|
 | `index.html` | Accueil « En direct » : compte à rebours, curseurs, dossiers, fil |
+| `cloture.md` | La note de clôture du 27 décembre 2026 |
 | `recit.md` | Le long-read « Le dernier conclave », sources en notes |
 | `acteurs.md` | Les personnages : distribution, attaques, cinq actes, portraits |
 | `comprendre/` | Explicateurs : l'index, les 10 milliards, la méthode du conclave, lexique |

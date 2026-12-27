@@ -8,7 +8,11 @@ description: "Suspens royal, mission d'information, affaires courantes, majorit�
 chapo: "Bart De Wever a remis la démission de son gouvernement au Roi. Que peut-il se passer ensuite ? Nous avons rassemblé les règles, les précédents belges, l'arithmétique de la Chambre et les positions connues des partis, scénario par scénario. Avec, pour chacun, ce qui le rend possible et ce qui le bloque."
 ---
 
-<p class="meta">Écrit le samedi 12 décembre 2026, en début d'après-midi, pendant l'audience au Palais. La décision du Roi n'était pas connue au moment de la rédaction. Cette page sera mise à jour.</p>
+<p class="meta">Écrit le samedi 12 décembre 2026, en début d'après-midi, pendant l'audience au Palais. La décision du Roi n'était pas connue au moment de la rédaction. Dernière mise à jour le 27 décembre 2026, à la clôture du site.</p>
+
+<div class="encadre" markdown="1">
+**Mise à jour finale du 27 décembre : la voie des urnes bloquée.** Le 21 décembre, le MR a bloqué au sein du gouvernement la préparation de la déclaration de révision de la Constitution. Le PS refuse d'y préparer une réforme de l'État. C'est le blocage gouvernemental que nous évoquions le 18. Deux voies restent théoriques : un arrêté royal sans consensus, que juge possible le politologue Bart Maddens, ou l'article 46, qui exige 76 voix à la Chambre. Au 27 décembre, aucun scénario ne l'a emporté : le gouvernement reste en affaires courantes, le scénario 6 (élections anticipées) dépend du MR, et une relance de l'Arizona reste évoquée. Ce site ne suivra pas la suite. Détails dans [Les dernières nouvelles]({{ '/actualites/' | relative_url }}) et [la note de clôture]({{ '/cloture/' | relative_url }}).
+</div>
 
 <div class="encadre" markdown="1">
 **Mise à jour du 18 décembre : la voie de l'article 195.** Le 17 décembre, Bart De Wever a proposé de préparer des élections par une déclaration de révision de la Constitution (article 195), et non par l'assentiment de la Chambre prévu à l'article 46. Cette voie demande l'accord de la Chambre et du Sénat à la majorité simple, et celui du gouvernement. Elle contourne donc le veto des 76 voix que nous décrivons plus bas, mais pas un éventuel blocage au sein du gouvernement, où siège le MR, qui refuse. Un scrutin serait possible vers la mi-mars. Le scénario 6 (élections anticipées) devient le plus probable, sans être acquis. Détails dans [Les dernières nouvelles]({{ '/actualites/' | relative_url }}).

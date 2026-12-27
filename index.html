@@ -1,7 +1,7 @@
 ---
 layout: default
-title: En direct
-description: "Le conclave budgétaire de l'Arizona en direct : compte à rebours, points de blocage, dossiers et fil des négociations."
+title: Édition finale
+description: "Édition finale du 27 décembre 2026 : le conclave budgétaire de l'Arizona, son échec, la chute du gouvernement De Wever et la bataille des élections. Points de blocage, dossiers et fil des événements."
 ---
 {%- assign s = site.data.statut -%}
 {%- assign d = site.data.decisions -%}
@@ -10,6 +10,7 @@ description: "Le conclave budgétaire de l'Arizona en direct : compte à rebours
   {%- when "accord" -%}{%- assign libelle = "Accord conclu" -%}
   {%- when "echec" -%}{%- assign libelle = "Échec du conclave" -%}
   {%- when "affaires_courantes" -%}{%- assign libelle = "Gouvernement en affaires courantes" -%}
+  {%- when "clos" -%}{%- assign libelle = "Suivi clos le " | append: s.cloture -%}
   {%- else -%}{%- assign libelle = "Avant l'ouverture" -%}
 {%- endcase -%}
 {%- assign tranches = 0 -%}
@@ -25,11 +26,19 @@ description: "Le conclave budgétaire de l'Arizona en direct : compte à rebours
   </div>
   <h1>{{ s.titre }}</h1>
   <p class="d-msg">{{ s.message }}</p>
+  {%- if s.etat == "clos" %}
+  <p class="d-cloture">Ce site n'est plus mis à jour depuis le {{ s.cloture }}. Il reste en ligne comme archive, et chaque page est datée. <a href="{{ '/cloture/' | relative_url }}">Pourquoi nous arrêtons, et ce qui reste ouvert</a>.</p>
+  {%- endif %}
 
   <div class="tuiles">
     <div class="tuile">
+      {%- if s.etat == "clos" %}
+      <p class="t-lab">Budget 2027 · douzièmes jusqu'à fin mars</p>
+      <p class="t-val">Aucun</p>
+      {%- else %}
       <p class="t-lab">Avant le 1er janvier, sans budget 2027</p>
       <p class="t-val"><span id="jours" data-fin="2026-12-31T23:59:59+01:00">{{ jours }}</span> <small>jours</small></p>
+      {%- endif %}
     </div>
     <div class="tuile">
       <p class="t-lab">Déjà identifié sur {{ s.objectif }} milliards</p>
@@ -104,11 +113,12 @@ description: "Le conclave budgétaire de l'Arizona en direct : compte à rebours
   </div>
 
   <div class="d-suite">
-    <a href="{{ '/recit/' | relative_url }}"><span class="k">Le récit · 12 min</span><strong>Le dernier conclave</strong><span>Comment une coalition qui avait trouvé 8 milliards s'est déchirée pour les deux derniers.</span></a>
+    <a href="{{ '/cloture/' | relative_url }}"><span class="k">27 décembre · Clôture</span><strong>Note de clôture</strong><span>Pourquoi ce site s'arrête, où en est la Belgique, ce qui reste ouvert, ce que nous avons bien et mal vu.</span></a>
+    <a href="{{ '/recit/' | relative_url }}"><span class="k">Le récit · 15 min</span><strong>Le dernier conclave</strong><span>Comment une coalition qui avait trouvé 8 milliards s'est déchirée pour les deux derniers.</span></a>
     <a href="{{ '/acteurs/' | relative_url }}"><span class="k">Les personnages</span><strong>Qui s'en prend à qui</strong><span>Distribution, répliques et les cinq actes de la crise.</span></a>
     <a href="{{ '/dossiers/' | relative_url }}"><span class="k">Dossiers</span><strong>Tout le détail</strong><span>Contexte, chronologie, mesures sur la table, comparaison avec septembre, sources.</span></a>
     <a href="{{ '/comprendre/' | relative_url }}"><span class="k">Comprendre</span><strong>L'index, les 10 milliards, le conclave</strong><span>Les mécanismes expliqués avec des chiffres officiels, plus un lexique.</span></a>
-    <a href="{{ '/actualites/' | relative_url }}"><span class="k">Actualités · 18 décembre</span><strong>Vers des élections ?</strong><span>De Wever ouvre la voie de l'article 195, le MR résiste, Vooruit applaudit. La semaine du 14 au 18 décembre, jour par jour.</span></a>
+    <a href="{{ '/actualites/' | relative_url }}"><span class="k">Actualités · 27 décembre</span><strong>Noël en affaires courantes</strong><span>Le MR bloque la voie des urnes, le PS refuse une réforme de l'État, le Roi parle d'un « échec collectif ». Du 12 au 27 décembre, jour par jour.</span></a>
     <a href="{{ '/analyses/chute/' | relative_url }}"><span class="k">Analyse · 12 décembre, midi</span><strong>Pourquoi le conclave a échoué</strong><span>Deux refus, une confiance brisée, un Roi qui doit trancher : notre lecture de la crise, et ce que nous avions mal lu.</span></a>
     <a href="{{ '/analyses/sortie-de-crise/' | relative_url }}"><span class="k">Analyse · 12 décembre</span><strong>Et maintenant ?</strong><span>Affaires courantes, majorité alternative, élections anticipées : les scénarios de sortie de crise, sources à l'appui.</span></a>
   </div>

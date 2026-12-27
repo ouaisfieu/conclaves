@@ -1,5 +1,7 @@
 # Mettre le site à jour pendant le conclave
 
+> **Le suivi est clos depuis le 27 décembre 2026.** Dans `_data/statut.yml`, `etat: clos` et `cloture: "27 décembre 2026"` affichent un bandeau gris « Suivi clos », un lien vers la note de clôture (`cloture.md`) et une mention dans le pied de page. Pour rouvrir le suivi, remettre `etat` à une autre valeur et vider `cloture`.
+
 Tout se modifie directement sur GitHub (bouton crayon sur le fichier), sans rien installer. Chaque modification enregistrée sur `main` republie le site en une ou deux minutes.
 
 ## 1. L'état du conclave : `_data/statut.yml`
@@ -7,7 +9,7 @@ Tout se modifie directement sur GitHub (bouton crayon sur le fichier), sans rien
 C'est le premier fichier à toucher. Il change l'en-tête de l'accueil « En direct » et le bandeau des autres pages.
 
 ```yaml
-etat: en_cours          # en_attente | en_cours | accord | echec | affaires_courantes
+etat: en_cours          # en_attente | en_cours | accord | echec | affaires_courantes | clos
 titre: "Conclave Arizona : nuit blanche à Bruxelles"
 message: >-
   Les présidents se sont séparés à 23h sans accord. Reprise mardi à 10h.
@@ -15,7 +17,7 @@ identifie: 9            # milliards déjà identifiés (jauge)
 mis_a_jour: "7 décembre 2026, 23h30"
 ```
 
-La couleur du bandeau suit `etat` : jaune (en attente), bleu (en cours), vert (accord), rouge (échec ou affaires courantes).
+La couleur du bandeau suit `etat` : jaune (en attente), bleu (en cours), vert (accord), rouge (échec ou affaires courantes), gris (suivi clos).
 
 ## 2. Les décisions : `_data/decisions.yml`
 
